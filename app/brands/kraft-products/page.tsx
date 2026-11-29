@@ -41,12 +41,12 @@ const products = [
   },
   {
     name: "KRAFT Mesh",
-    image: "/images/products/kraft/mesh/Mesh.jpg",
+    image: "/images/products/kraft/mesh/mesh.jpg",
     link: "/products/kraft-mesh",
   },
   {
-    name: "KRAFT Metal Ceiling Panels",
-    image: "/images/products/kraft/metal ceiling panels/panels.jpg",
+    name: "KRAFT Metal Ceiling panels",
+    image: "/images/products/kraft/metal-ceiling-panels/panels.jpg",
     link: "/products/kraft-metal-ceiling-panels",
   },
   {
@@ -90,10 +90,11 @@ export default function KraftProductsPage() {
                 className="group overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-lg transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl"
               >
                 <img
-                  src={product.image}
-                  alt={product.name}
-                  className="h-64 w-full object-cover"
-                />
+  src={product.image}
+  alt={product.name}
+  className="w-full h-auto"
+  loading="lazy"
+/>
 
                 <div className="flex min-h-[110px] items-center justify-center p-5">
   <h3 className="text-center text-xl font-bold leading-tight text-sky-900">

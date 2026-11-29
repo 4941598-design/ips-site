@@ -212,6 +212,165 @@ export default function KraftFortisPage() {
                 <h2 className="mb-6 text-4xl font-bold text-sky-900">
                   Базова комплектація підвісної системи KRAFT Fortis
                 </h2>
+                <section>
+  <h2 className="mb-6 text-4xl font-bold text-sky-900">
+    Порівняння KRAFT Fortis та KRAFT Nova
+  </h2>
+
+  <p className="mb-8 text-lg leading-8 text-slate-700">
+    Детальне порівняння технічних параметрів, несучої здатності та сфер
+    застосування двох лінійок Т-профілю KRAFT для швидкого та точного
+    підбору підвісної системи під вимоги проєкту.
+  </p>
+
+  <div className="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">
+    <table className="w-full border-collapse">
+      <thead>
+        <tr className="bg-sky-900 text-white">
+          <th className="border border-slate-300 p-4 text-left">
+            Параметр
+          </th>
+          <th className="border border-slate-300 p-4 text-left">
+            KRAFT Fortis
+          </th>
+          <th className="border border-slate-300 p-4 text-left">
+            KRAFT Nova
+          </th>
+        </tr>
+      </thead>
+
+      <tbody className="text-slate-700">
+        <tr>
+          <td className="border border-slate-300 p-4 font-semibold">
+            Призначення
+          </td>
+          <td className="border border-slate-300 p-4">
+            Посилена система для високих навантажень і відповідальних
+            об'єктів.
+          </td>
+          <td className="border border-slate-300 p-4">
+            Базова система для стандартних легких стель.
+          </td>
+        </tr>
+
+        <tr className="bg-slate-50">
+          <td className="border border-slate-300 p-4 font-semibold">
+            Типи профілю
+          </td>
+          <td className="border border-slate-300 p-4">
+            Т-24 та Т-15.
+          </td>
+          <td className="border border-slate-300 p-4">
+            Тільки Т-24.
+          </td>
+        </tr>
+
+        <tr>
+          <td className="border border-slate-300 p-4 font-semibold">
+            Максимальне навантаження
+          </td>
+          <td className="border border-slate-300 p-4">
+            До 12 кг/м².
+          </td>
+          <td className="border border-slate-300 p-4">
+            До 4,5 кг/м².
+          </td>
+        </tr>
+
+        <tr className="bg-slate-50">
+          <td className="border border-slate-300 p-4 font-semibold">
+            Конструкція замка
+          </td>
+          <td className="border border-slate-300 p-4">
+            Посилений цільновирубний замок.
+          </td>
+          <td className="border border-slate-300 p-4">
+            Стандартний цільновирубний замок.
+          </td>
+        </tr>
+
+        <tr>
+          <td className="border border-slate-300 p-4 font-semibold">
+            Пожежний компенсатор
+          </td>
+          <td className="border border-slate-300 p-4">
+            Є.
+          </td>
+          <td className="border border-slate-300 p-4">
+            Є.
+          </td>
+        </tr>
+
+        <tr className="bg-slate-50">
+          <td className="border border-slate-300 p-4 font-semibold">
+            Колірна гама
+          </td>
+          <td className="border border-slate-300 p-4">
+            RAL + текстури дерева KRAFT Wood.
+          </td>
+          <td className="border border-slate-300 p-4">
+            Базові кольори RAL або фарбування за RAL.
+          </td>
+        </tr>
+
+        <tr>
+          <td className="border border-slate-300 p-4 font-semibold">
+            Сумісність з освітленням
+          </td>
+          <td className="border border-slate-300 p-4">
+            KRAFT T‑Led та LED‑панелі 600×600.
+          </td>
+          <td className="border border-slate-300 p-4">
+            Стандартні LED‑панелі 600×600.
+          </td>
+        </tr>
+
+        <tr className="bg-slate-50">
+          <td className="border border-slate-300 p-4 font-semibold">
+            Ціновий сегмент
+          </td>
+          <td className="border border-slate-300 p-4">
+            Середній / Преміум.
+          </td>
+          <td className="border border-slate-300 p-4">
+            Економ.
+          </td>
+        </tr>
+
+        <tr>
+          <td className="border border-slate-300 p-4 font-semibold">
+            Рекомендовані об'єкти
+          </td>
+          <td className="border border-slate-300 p-4">
+            ТРЦ, медичні заклади, аеропорти, бізнес‑центри,
+            важкі та вологостійкі стелі.
+          </td>
+          <td className="border border-slate-300 p-4">
+            Офіси, магазини, навчальні та адміністративні будівлі.
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div className="mt-8 rounded-2xl bg-slate-50 p-6">
+    <h3 className="mb-4 text-2xl font-semibold text-sky-900">
+      Короткий орієнтир для вибору
+    </h3>
+
+    <p className="mb-4 text-lg leading-8 text-slate-700">
+      <strong>Обирайте KRAFT Fortis</strong>, якщо використовуються
+      важкі мінеральні, гіпсові або металеві плити, касети Грильято GLK,
+      лінійні світильники KRAFT T‑Led або необхідний профіль Т‑15.
+    </p>
+
+    <p className="text-lg leading-8 text-slate-700">
+      <strong>Обирайте KRAFT Nova</strong>, якщо потрібне економічне
+      рішення для стандартних легких стельових плит без значного
+      навантаження на каркас.
+    </p>
+  </div>
+</section>
 
                 <div className="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">
                   <table className="w-full border-collapse">
