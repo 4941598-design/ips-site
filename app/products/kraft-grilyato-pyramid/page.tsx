@@ -1,0 +1,251 @@
+export default function KraftGrilyatoPyramidPage() {
+  return (
+    <main className="bg-white">
+      <section className="py-20">
+        <div className="mx-auto max-w-7xl px-6">
+          <div className="mb-8">
+            <p className="text-sm font-semibold uppercase tracking-[0.3em] text-amber-500">
+              KRAFT
+            </p>
+
+            <h1 className="mt-3 text-5xl font-bold text-sky-900">
+              Пірамідальний Грильято
+            </h1>
+
+            <p className="mt-6 max-w-5xl text-lg leading-8 text-slate-700">
+              Дизайнерська решітчаста підвісна стеля з Y-подібними
+              профілями, що створюють виразний 3D-ефект та ефективно
+              приховують інженерні комунікації у застельовому просторі.
+            </p>
+          </div>
+
+          <div className="grid gap-12 lg:grid-cols-[500px_1fr] lg:items-start">
+            <div>
+              <img
+                src="/images/products/kraft/grilyato-pyramid/grilyato-pyramid.jpg"
+                alt="Підвісна стеля KRAFT Пірамідальний Грильято"
+                className="w-full rounded-3xl shadow-xl"
+              />
+            </div>
+
+            <div className="space-y-10">
+              <section>
+                <h2 className="mb-4 text-4xl font-bold text-sky-900">
+                  Опис продукту
+                </h2>
+
+                <p className="mb-4 text-lg leading-8 text-slate-700">
+                  KRAFT Пірамідальний Грильято — це дизайнерська
+                  підвісна решітчаста стеля, утворена Y-подібними
+                  металевими профілями, які формують комірки у вигляді
+                  перевернутої усіченої піраміди. Завдяки скошеним під
+                  кутом 45° граням профілю стеля набуває виразного
+                  об'єму та краще приховує застельовий простір і
+                  інженерні комунікації. 【1-279e64】
+                </p>
+
+                <p className="text-lg leading-8 text-slate-700">
+                  Система поєднує сучасну естетику, надійність та
+                  пожежну безпеку, тому широко використовується в
+                  торговельно-розважальних центрах, бізнес-центрах,
+                  ресторанах, автосалонах, аеропортах, спортивних
+                  комплексах, медичних закладах та інших громадських
+                  просторах. 【1-279e64】
+                </p>
+              </section>
+
+              <section>
+                <h2 className="mb-4 text-4xl font-bold text-sky-900">
+                  Технічні характеристики
+                </h2>
+
+                <ul className="space-y-3 text-lg leading-8 text-slate-700">
+                  <li>
+                    <strong>Матеріал профілю:</strong> оцинкована сталь з
+                    полімерним покриттям.
+                  </li>
+
+                  <li>
+                    <strong>Товщина металу:</strong> 0,23–0,27 мм.
+                  </li>
+
+                  <li>
+                    <strong>Геометрія профілю:</strong> Y-подібний профіль
+                    із кутом нахилу граней 45°.
+                  </li>
+
+                  <li>
+                    <strong>Висота профілю:</strong> 44 мм.
+                  </li>
+
+                  <li>
+                    <strong>Ширина нижньої бази:</strong> 9 мм.
+                  </li>
+
+                  <li>
+                    <strong>Ширина верхньої частини:</strong> 22 мм.
+                  </li>
+
+                  <li>
+                    <strong>Розміри комірок:</strong> 75×75, 86×86,
+                    100×100, 120×120, 150×150, 200×200 мм.
+                  </li>
+
+                  <li>
+                    <strong>Перекриття застельового простору:</strong>
+                    від 55%.
+                  </li>
+
+                  <li>
+                    <strong>Колірна гамма:</strong> стандартні кольори
+                    RAL, будь-який колір за шкалою RAL та текстура
+                    дерева KRAFT Wood.
+                  </li>
+
+                  <li>
+                    <strong>Вологостійкість:</strong> до 100% RH.
+                  </li>
+
+                  <li>
+                    <strong>Клас пожежної безпеки:</strong>
+                    НГ / Євроклас A1.
+                  </li>
+                </ul>
+              </section>
+
+              <section>
+                <h2 className="mb-4 text-4xl font-bold text-sky-900">
+                  Ключові переваги системи
+                </h2>
+
+                <div className="space-y-6">
+                  <div>
+                    <h3 className="mb-2 text-2xl font-semibold text-sky-800">
+                      Максимальне маскування комунікацій
+                    </h3>
+
+                    <p className="text-lg leading-8 text-slate-700">
+                      Завдяки розширеній верхній частині профілю система
+                      значно ефективніше приховує застельовий простір,
+                      ніж класичне грильято з аналогічним розміром
+                      комірки. 【1-279e64】
+                    </p>
+                  </div>
+
+                  <div>
+                    <h3 className="mb-2 text-2xl font-semibold text-sky-800">
+                      Виразний 3D-ефект
+                    </h3>
+
+                    <p className="text-lg leading-8 text-slate-700">
+                      Пірамідальні грані створюють додаткову глибину,
+                      об'єм та красиву гру світла на поверхні стелі. 【1-279e64】
+                    </p>
+                  </div>
+
+                  <div>
+                    <h3 className="mb-2 text-2xl font-semibold text-sky-800">
+                      Економія бюджету
+                    </h3>
+
+                    <p className="text-lg leading-8 text-slate-700">
+                      Дає можливість використовувати більші комірки при
+                      збереженні високого рівня закритості стельового
+                      простору. 【1-279e64】
+                    </p>
+                  </div>
+
+                  <div>
+                    <h3 className="mb-2 text-2xl font-semibold text-sky-800">
+                      Пожежна безпека
+                    </h3>
+
+                    <p className="text-lg leading-8 text-slate-700">
+                      Негорюча конструкція не перешкоджає роботі систем
+                      вентиляції, димовидалення та пожежогасіння. 【1-279e64】
+                    </p>
+                  </div>
+
+                  <div>
+                    <h3 className="mb-2 text-2xl font-semibold text-sky-800">
+                      Зручний доступ до мереж
+                    </h3>
+
+                    <p className="text-lg leading-8 text-slate-700">
+                      Модулі легко демонтуються для обслуговування
+                      електрики, вентиляції, кондиціонування та інших
+                      інженерних систем. 【1-279e64】
+                    </p>
+                  </div>
+
+                  <div>
+                    <h3 className="mb-2 text-2xl font-semibold text-sky-800">
+                      Інтеграція освітлення
+                    </h3>
+
+                    <p className="text-lg leading-8 text-slate-700">
+                      Сумісна зі світильниками KRAFT LED, а також з
+                      вбудованими та підвісними системами освітлення. 【1-279e64】
+                    </p>
+                  </div>
+                </div>
+              </section>
+
+              <section>
+                <h2 className="mb-4 text-4xl font-bold text-sky-900">
+                  Сфери застосування
+                </h2>
+
+                <div className="space-y-6">
+                  <div>
+                    <h3 className="mb-2 text-2xl font-semibold text-sky-800">
+                      Торгівля та ритейл
+                    </h3>
+
+                    <p className="text-lg leading-8 text-slate-700">
+                      Торговельно-розважальні центри, супермаркети,
+                      бутики, шоуруми та автосалони. 【1-279e64】
+                    </p>
+                  </div>
+
+                  <div>
+                    <h3 className="mb-2 text-2xl font-semibold text-sky-800">
+                      Бізнес-простори
+                    </h3>
+
+                    <p className="text-lg leading-8 text-slate-700">
+                      Бізнес-центри, офіси open space, банки,
+                      коворкінги та готелі. 【1-279e64】
+                    </p>
+                  </div>
+
+                  <div>
+                    <h3 className="mb-2 text-2xl font-semibold text-sky-800">
+                      HoReCa та розваги
+                    </h3>
+
+                    <p className="text-lg leading-8 text-slate-700">
+                      Ресторани, кафе, кінотеатри, фуд-корти,
+                      спортивні комплекси та фітнес-клуби. 【1-279e64】
+                    </p>
+                  </div>
+
+                  <div>
+                    <h3 className="mb-2 text-2xl font-semibold text-sky-800">
+                      Інфраструктурні об'єкти
+                    </h3>
+
+                    <p className="text-lg leading-8 text-slate-700">
+                      Аеропорти, вокзали, медичні заклади, навчальні
+                      заклади та громадські простори. 【1-279e64】
+                    </p>
+                  </div>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  );
+}
