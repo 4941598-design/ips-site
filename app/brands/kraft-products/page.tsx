@@ -45,7 +45,7 @@ const products = [
     link: "/products/kraft-mesh",
   },
   {
-    name: "KRAFT Metal Ceiling panels",
+    name: "KRAFT Metal Ceiling Panels",
     image: "/images/products/kraft/metal-ceiling-panels/panels.jpg",
     link: "/products/kraft-metal-ceiling-panels",
   },
@@ -59,8 +59,8 @@ const products = [
 export default function KraftProductsPage() {
   return (
     <main className="bg-white">
-      <section className="bg-slate-900 py-32 text-white">
-        <div className="mx-auto max-w-4xl px-6 text-center">
+      <section className="bg-slate-900 py-48 text-white">
+        <div className="mx-auto max-w-4xl px-6 text-center xl:relative xl:left-96">
           <p className="text-xs font-semibold uppercase tracking-[0.35em] text-amber-400">
             KRAFT
           </p>
@@ -69,7 +69,7 @@ export default function KraftProductsPage() {
             Каталог KRAFT
           </h1>
 
-          <p className="mt-6 text-lg text-slate-300">
+          <p className="mx-auto mt-6 max-w-4xl px-6 text-center xl:relative xl:left-0">
             Металеві стельові системи, грильято, рейкові конструкції,
             освітлення та дизайнерські рішення KRAFT.
           </p>
@@ -78,35 +78,32 @@ export default function KraftProductsPage() {
 
       <section className="py-20">
         <div className="mx-auto max-w-7xl px-6">
-          <h2 className="mb-12 text-center text-3xl font-bold text-sky-900">
-            Продукція KRAFT
-          </h2>
+          
 
           <div className="grid gap-8 md:grid-cols-2 xl:grid-cols-4">
             {products.map((product) => (
               <a
                 key={product.name}
                 href={product.link}
-                className="group overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-lg transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl"
+                className="group block overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-lg transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl"
               >
                 <img
-  src={product.image}
-  alt={product.name}
-  className="w-full h-auto"
-  loading="lazy"
-/>
+                  src={product.image}
+                  alt={product.name}
+                  className="h-64 w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  loading="lazy"
+                />
 
-                <div className="flex min-h-[110px] items-center justify-center p-5">
-  <h3 className="text-center text-xl font-bold leading-tight text-sky-900">
-    <span className="block">KRAFT</span>
-    <span className="block text-lg font-semibold mt-1">
-      {product.name.replace("KRAFT ", "")}
-    </span>
-  </h3>
-</div>
+                <div className="p-6">
+                  <h3 className="text-center text-xl font-bold text-sky-900">
+                    {product.name}
+                  </h3>
+                </div>
               </a>
             ))}
           </div>
+
+          
         </div>
       </section>
     </main>
