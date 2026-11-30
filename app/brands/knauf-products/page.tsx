@@ -31,43 +31,52 @@ export const metadata: Metadata = {
 
 export default function KnaufProductsPage() {
   const products = [
-    {
-      name: "Armstrong Plain",
-      href: "/products/Armstrong-Plain",
-    },
-    {
-      name: "Armstrong Retail",
-      href: "/products/Armstrong-Retail",
-    },
-    {
-      name: "Armstrong Sahara Tegular",
-      href: "/products/Armstrong-Sahara-Tegular",
-    },
-    {
-      name: "CleanSpace Essential",
-      href: "/products/cleanspace-essential",
-    },
-    {
-      name: "KCS AMF Ecomin Filigran",
-      href: "/products/KCS-AMF-ECOMIN-Filigran",
-    },
-    {
-      name: "KCS AMF Ecomin Orbit",
-      href: "/products/KCS-AMF-Ecomin-Orbit",
-    },
-    {
-      name: "KCS AMF Ecomin Planet",
-      href: "/products/KCS-AMF-Ecomin-Planet",
-    },
-    {
-      name: "KCS AMF Hygena Plain",
-      href: "/products/KCS-AMF-Hygena-Plain",
-    },
-    {
-      name: "KCS AMF Thermatex Antaris",
-      href: "/products/KCS-AMF-Thermatex-Antaris",
-    },
-  ];
+  {
+  name: "Armstrong Plain Board",
+  image: "/images/products/knauf/Armstrong-Plain/Armstrong-Plain.jpg",
+  href: "/products/Armstrong-Plain",
+},
+{
+  name: "Armstrong Plain Tegular 15/24",
+  image: "/images/products/knauf/Armstrong-Plain-Tegulars/Armstrong-Plain-Tegulars.jpg",
+  href: "/products/Armstrong-Plain-Tegulars",
+},
+  {
+    name: "Armstrong Retail",
+    image: "/images/products/knauf/Armstrong-Retail/Armstrong-Retail.jpg",
+    href: "/products/Armstrong-Retail",
+  },
+  {
+    name: "Armstrong Sahara Tegular",
+    image: "/images/products/knauf/Armstrong-Sahara-Tegular/Armstrong-Sahara-Tegular.jpg",
+    href: "/products/Armstrong-Sahara-Tegular",
+  },
+  {
+    name: "KCS AMF Ecomin Filigran",
+    image: "/images/products/knauf/KCS-AMF-ECOMIN-Filigran/KCS-AMF-ECOMIN-Filigran.jpg",
+    href: "/products/KCS-AMF-ECOMIN-Filigran",
+  },
+  {
+    name: "KCS AMF Ecomin Orbit",
+    image: "/images/products/knauf/KCS-AMF-Ecomin-Orbit/KCS-AMF-Ecomin-Orbit.jpg",
+    href: "/products/KCS-AMF-Ecomin-Orbit",
+  },
+  {
+    name: "KCS AMF Ecomin Planet",
+    image: "/images/products/knauf/KCS-AMF-Ecomin-Planet/KCS-AMF-Ecomin-Planet.jpg",
+    href: "/products/KCS-AMF-Ecomin-Planet",
+  },
+  {
+    name: "KCS AMF Hygena Plain",
+    image: "/images/products/knauf/KCS-AMF-Hygena-Plainу/KCS-AMF-Hygena-Plainу.jpg",
+    href: "/products/KCS-AMF-Hygena-Plain",
+  },
+  {
+    name: "KCS AMF Thermatex Antaris",
+    image: "/images/products/knauf/KCS-AMF-Thermatex-Antaris/KCS-AMF-Thermatex-Antaris.jpg",
+    href: "/products/KCS-AMF-Thermatex-Antaris",
+  },
+];
 
   return (
     <main className="bg-white">
@@ -92,18 +101,23 @@ export default function KnaufProductsPage() {
           <div className="grid gap-8 md:grid-cols-2 xl:grid-cols-3">
             {products.map((product) => (
               <Link
-                key={product.name}
-                href={product.href}
-                className="group flex h-[180px] w-[340px] flex-col justify-center rounded-3xl border border-slate-200 bg-white p-8 shadow-md transition-all duration-300 hover:-translate-y-2 hover:scale-[1.03] hover:border-sky-300 hover:shadow-2xl"
-              >
-                <h2 className="text-2xl font-bold text-sky-900 transition-colors duration-300 group-hover:text-sky-700">
-                  {product.name}
-                </h2>
+  key={product.name}
+  href={product.href}
+  className="group block w-[340px] overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-md transition-all duration-300 hover:-translate-y-2 hover:scale-[1.03] hover:border-sky-300 hover:shadow-2xl"
+>
+  <img
+    src={product.image}
+    alt={product.name}
+    className="h-60 w-full object-cover transition-transform duration-300 group-hover:scale-105"
+    loading="lazy"
+  />
 
-                <p className="mt-3 text-sm text-slate-500">
-                  Стельова система Knauf Ceiling Solutions
-                </p>
-              </Link>
+  <div className="flex h-[72px] items-center justify-center p-4">
+    <h2 className="text-center text-xl font-bold leading-tight text-sky-900">
+      {product.name}
+    </h2>
+  </div>
+</Link>
             ))}
           </div>
         </div>

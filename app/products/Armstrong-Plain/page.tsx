@@ -1,199 +1,166 @@
 import Image from "next/image";
 import type { Metadata } from "next";
- 
+
 export const metadata: Metadata = {
-title:
-"Стельова плита Armstrong Plain 600×600×15 мм | Board, Tegular 24, MicroLook",
-description:
-"Стельова плита Armstrong Plain 600×600×15 мм з гладкою білою поверхнею. Варіанти кромки Board, Tegular 24 та MicroLook. Вологостійкість до 95%, світловідбиття до 88%, клас пожежної безпеки КМ1.",
+  title:
+    "Стельова плита Armstrong Plain 600×600×15 мм | Knauf Ceiling Solutions",
+
+  description:
+    "Стельова плита Armstrong Plain 600×600×15 мм з гладкою білою поверхнею. Вологостійкість до 95%, світловідбиття до 88%, пожежна безпека A2-s1,d0. Технічні характеристики та сфери застосування.",
 };
- 
+
 export default function ArmstrongPlainPage() {
-const specifications = [
-["Бренд", "Armstrong (Knauf Ceiling Solutions)"],
-["Розмір", "600 × 600 мм"],
-["Фактичний розмір", "595 × 595 мм"],
-["Товщина", "15 мм"],
-["Матеріал", "Тверде мінеральне волокно"],
-["Поверхня", "Гладка без перфорації"],
-["Колір", "Білий (RAL 9010)"],
-["Світловідбиття", "87–88%"],
-["Вологостійкість", "До 95% RH"],
-["Звукопоглинання", "0,15–0,20"],
-["Звукоізоляція", "34–37 дБ"],
-["Теплопровідність", "0,052–0,060 Вт/(м·К)"],
-["Пожежна безпека", "A2-s1, d0 (КМ1)"],
-["Типи кромки", "Board / Tegular 24 / MicroLook"],
-["Підвісні системи", "Т-24, Т-15"],
-];
- 
-const advantages = [
-"Гладка біла поверхня без перфорації",
-"Світловідбиття до 88%",
-"Вологостійкість до 95% RH",
-"Висока довговічність та стабільність геометрії",
-"Клас пожежної безпеки A2-s1, d0 (КМ1)",
-"Простий монтаж та обслуговування",
-"Сумісність із системами Т-24 та Т-15",
-"Акустичний комфорт для робочих просторів",
-];
- 
-const applications = [
-"Офісні центри",
-"Бізнес-комплекси",
-"Конференц-зали",
-"Переговорні кімнати",
-"Торговельні центри",
-"Шоуруми",
-"Готелі",
-"Ресторани",
-"Навчальні заклади",
-"Медичні установи",
-"Адміністративні будівлі",
-];
- 
-return (
-<main className="container mx-auto px-4 py-10">
-<div className="grid lg:grid-cols-2 gap-10 items-center mb-16">
-<div>
-<h1 className="text-4xl font-bold mb-6">
-Стельова плита Armstrong Plain 600×600×15 мм
-</h1>
- 
-<p className="text-lg text-gray-700 mb-6">
-Armstrong Plain — серія високоякісних мінераловолокнистих плит для
-підвісних стель із гладкою білою поверхнею без перфорації. Плити
-поєднують сучасний дизайн, високу вологостійкість та відповідність
-сучасним вимогам пожежної безпеки.
-</p>
- 
-<p className="text-gray-700">
-Лінійка включає три варіанти кромки: Board, Tegular 24 та MicroLook.
-Це дозволяє реалізувати як класичні стельові рішення, так і сучасні
-дизайнерські інтер'єри з мінімально видимим каркасом.
-</p>
-</div>
- 
-<div className="relative h-[450px] rounded-xl overflow-hidden border">
-<Image
-src="/images/products/knauf/Armstrong-Plain.jpg"
-alt="Armstrong Plain"
-fill
-className="object-cover"
-/>
-</div>
-</div>
- 
-<section className="mb-16">
-<h2 className="text-3xl font-bold mb-6">Основні переваги</h2>
- 
-<div className="grid md:grid-cols-2 gap-4">
-{advantages.map((item) => (
-<div
-key={item}
-className="border rounded-lg p-4 bg-gray-50"
->
-✓ {item}
-</div>
-))}
-</div>
-</section>
- 
-<section className="mb-16">
-<h2 className="text-3xl font-bold mb-6">Варіанти кромки</h2>
- 
-<div className="grid md:grid-cols-3 gap-6">
-<div className="border rounded-xl p-6">
-<h3 className="font-semibold text-xl mb-3">Board</h3>
-<p>
-Пряма кромка для класичних підвісних стель. Формує рівну та
-акуратну поверхню.
-</p>
-</div>
- 
-<div className="border rounded-xl p-6">
-<h3 className="font-semibold text-xl mb-3">Tegular 24</h3>
-<p>
-Ступінчаста кромка для систем Т-24. Частково приховує каркас і
-створює виразний архітектурний рельєф.
-</p>
-</div>
- 
-<div className="border rounded-xl p-6">
-<h3 className="font-semibold text-xl mb-3">
-MicroLook (Tegular 15)
-</h3>
-<p>
-Рішення для дизайнерських систем Т-15 з мінімально видимим
-каркасом та преміальним виглядом стелі.
-</p>
-</div>
-</div>
-</section>
- 
-<section className="mb-16">
-<h2 className="text-3xl font-bold mb-6">
-Технічні характеристики
-</h2>
- 
-<div className="overflow-hidden border rounded-xl">
-<table className="w-full">
-<tbody>
-{specifications.map(([label, value]) => (
-<tr key={label} className="border-b">
-<td className="font-medium p-4 bg-gray-50 w-1/3">
-{label}
-</td>
-<td className="p-4">{value}</td>
-</tr>
-))}
-</tbody>
-</table>
-</div>
-</section>
- 
-<section className="mb-16">
-<h2 className="text-3xl font-bold mb-6">
-Сфери застосування
-</h2>
- 
-<div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-{applications.map((item) => (
-<div
-key={item}
-className="border rounded-lg p-4"
->
-{item}
-</div>
-))}
-</div>
-</section>
- 
-<section>
-<h2 className="text-3xl font-bold mb-6">Опис продукту</h2>
- 
-<div className="space-y-4 text-gray-700">
-<p>
-Armstrong Plain 600×600×15 мм від Knauf Ceiling Solutions є
-універсальним рішенням для облаштування підвісних стель у
-комерційних, адміністративних та громадських приміщеннях.
-</p>
- 
-<p>
-Завдяки гладкій поверхні без перфорації плита забезпечує сучасний
-мінімалістичний зовнішній вигляд та високий рівень світловідбиття,
-що сприяє покращенню освітленості приміщень і зниженню витрат на
-освітлення.
-</p>
- 
-<p>
-Вологостійкість до 95%, високі показники пожежної безпеки та
-довговічність роблять Armstrong Plain ефективним рішенням для
-офісів, навчальних закладів, медичних центрів, торговельних об'єктів
-та інших громадських просторів.
-</p>
-</div>
-</section>
-</main>
-);
+  const specifications = [
+    ["Бренд", "Armstrong (Knauf Ceiling Solutions)"],
+    ["Розмір", "600 × 600 мм"],
+    ["Фактичний розмір", "595 × 595 мм"],
+    ["Товщина", "15 мм"],
+    ["Матеріал", "Тверде мінеральне волокно"],
+    ["Поверхня", "Гладка без перфорації"],
+    ["Колір", "Білий (RAL 9010)"],
+    ["Світловідбиття", "87–88%"],
+    ["Вологостійкість", "До 95% RH"],
+    ["Звукопоглинання", "0,15–0,20"],
+    ["Звукоізоляція", "34–37 дБ"],
+    ["Теплопровідність", "0,052–0,060 Вт/(м·К)"],
+    ["Пожежна безпека", "A2-s1, d0 (КМ1)"],
+    ["Типи кромки", "Board / Tegular 24 / MicroLook"],
+    ["Підвісні системи", "Т-24, Т-15"],
+  ];
+
+  return (
+    <main className="bg-white">
+      <section className="py-12">
+        <div className="mx-auto max-w-7xl px-6">
+          <div className="overflow-hidden rounded-3xl border border-slate-200 shadow-md">
+            <Image
+              src="/images/products/knauf/Armstrong-Plain/Armstrong-Plain.jpg"
+              alt="Armstrong Plain"
+              width={1600}
+              height={900}
+              className="h-[450px] w-full object-cover"
+              priority
+            />
+          </div>
+
+          <div className="mx-auto mt-10 max-w-4xl">
+            <h1 className="text-5xl font-bold text-sky-900">
+              Стельова плита Armstrong Plain 600×600×15 мм
+            </h1>
+
+            <div className="mt-8 space-y-6 text-lg leading-8 text-slate-700">
+              <p>
+                Armstrong Plain 600×600×15 мм від Knauf Ceiling Solutions —
+                універсальна мінераловолокниста плита для підвісних стель,
+                призначена для громадських, комерційних та адміністративних
+                приміщень. Гладка біла поверхня без перфорації формує сучасний
+                мінімалістичний вигляд стелі та забезпечує високий рівень
+                світловідбиття.
+              </p>
+
+              <p>
+                Серія Armstrong Plain поєднує естетичний зовнішній вигляд,
+                довговічність та функціональність. Високий коефіцієнт
+                світловідбиття сприяє рівномірному розподілу світла у
+                приміщенні та допомагає зменшити витрати на освітлення. Завдяки
+                гладкій поверхні плити добре вписуються як у сучасні офісні
+                простори, так і в освітні, медичні або адміністративні об’єкти.
+              </p>
+
+              <p>
+                Матеріал характеризується вологостійкістю до 95% RH і відповідає
+                сучасним вимогам пожежної безпеки. Плити зберігають стабільну
+                геометрію навіть при тривалій експлуатації та забезпечують
+                зручний доступ до інженерних комунікацій у міжстельовому
+                просторі.
+              </p>
+
+              <p>
+                Лінійка Armstrong Plain доступна у виконанні Board, Tegular 24
+                та MicroLook, що дозволяє реалізовувати як класичні підвісні
+                стелі, так і сучасні дизайнерські рішення з мінімально видимим
+                каркасом.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="pb-12">
+        <div className="mx-auto max-w-7xl px-6">
+          <h2 className="mb-8 text-3xl font-bold text-sky-900">
+            Технічні характеристики
+          </h2>
+
+          <div className="overflow-hidden rounded-3xl border border-slate-200">
+            <table className="w-full">
+              <tbody>
+                {specifications.map(([label, value]) => (
+                  <tr key={label} className="border-b border-slate-200">
+                    <td className="w-1/3 bg-slate-50 p-4 font-medium">
+                      {label}
+                    </td>
+                    <td className="p-4">{value}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section className="pb-12">
+        <div className="mx-auto max-w-7xl px-6">
+          <h2 className="mb-8 text-3xl font-bold text-sky-900">
+            Сфери застосування
+          </h2>
+
+          <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+            {[
+              "Офісні центри",
+              "Бізнес-комплекси",
+              "Конференц-зали",
+              "Переговорні кімнати",
+              "Торговельні центри",
+              "Шоуруми",
+              "Готелі",
+              "Ресторани",
+              "Навчальні заклади",
+              "Медичні установи",
+              "Адміністративні будівлі",
+            ].map((item) => (
+              <div
+                key={item}
+                className="rounded-xl border border-slate-200 p-4 text-center"
+              >
+                {item}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="pb-20">
+        <div className="mx-auto max-w-4xl px-6 text-center">
+          <div className="rounded-3xl border border-slate-200 bg-slate-50 p-10">
+            <h2 className="text-3xl font-bold text-sky-900">
+              Потрібна консультація?
+            </h2>
+
+            <p className="mt-4 text-slate-600">
+              Допоможемо підібрати оптимальне рішення для вашого об'єкта та
+              підготуємо комерційну пропозицію.
+            </p>
+
+            <a
+              href="/contacts"
+              className="mt-6 inline-block rounded-xl bg-sky-900 px-8 py-4 font-semibold text-white transition hover:bg-sky-800"
+            >
+              Отримати консультацію
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+  );
 }
