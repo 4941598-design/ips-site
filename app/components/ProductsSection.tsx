@@ -17,10 +17,11 @@ export default function ProductsSection() {
     color: "bg-violet-100",
   },
   {
-    name: "Knauf CEILING Solutions",
-    type: "AMF, Armstrong-професійні стельові рішення",
-    color: "bg-orange-100",
-  },
+  name: "Knauf CEILING Solutions",
+  type: "AMF, Armstrong-професійні стельові рішення",
+  color: "bg-orange-100",
+  link: "/brands/knauf-products",
+},
   {
   name: "Kraft",
   type: "Архітектурні металеві системи",
