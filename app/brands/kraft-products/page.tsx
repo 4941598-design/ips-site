@@ -1,21 +1,37 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Продукція KRAFT – металеві стельові системи | IPS",
+  title:
+    "Каталог KRAFT | Металеві стельові системи, грильято та рейкові стелі",
 
   description:
-    "Каталог продукції KRAFT: Clip-In, Cube Rail, Fortis, Nova, Grilyato, Mesh, LED та інші металеві стельові системи для комерційних об'єктів.",
+    "Каталог продукції KRAFT: Clip-In, Fortis, Nova, кубоподібні рейки, Grilyato, Mesh, LED профілі та металеві стельові панелі. Архітектурні стельові системи для офісів, ТРЦ, аеропортів і громадських просторів.",
 
   keywords: [
     "KRAFT",
-    "KRAFT каталог",
-    "металеві стелі",
-    "clip-in",
-    "grilyato",
-    "mesh",
-    "cube rail",
+    "каталог KRAFT",
+    "металеві стельові системи",
+    "стеля KRAFT",
+    "KRAFT Clip-In",
+    "KRAFT Fortis",
+    "KRAFT Nova",
+    "KRAFT Grilyato",
+    "KRAFT Mesh",
+    "кубоподібна рейка",
+    "рейкова стеля",
+    "грильято",
+    "металеві підвісні стелі",
+    "архітектурні стелі",
     "стельові системи",
   ],
+
+  openGraph: {
+    title: "Каталог KRAFT",
+    description:
+      "Металеві стельові системи KRAFT: Clip-In, Nova, Fortis, Grilyato, Mesh, LED та інші архітектурні рішення.",
+    type: "website",
+  },
+
 };
 const products = [
   {
@@ -78,51 +94,47 @@ const products = [
 export default function KraftProductsPage() {
   return (
     <main className="bg-white">
-      <section className="bg-slate-900 py-48 text-white">
-        <div className="mx-auto max-w-4xl px-6 text-center xl:relative xl:left-96">
-          <p className="text-xs font-semibold uppercase tracking-[0.35em] text-amber-400">
-            KRAFT
-          </p>
+      <section className="py-12">
+  <div className="mx-auto flex flex-col items-center text-center">
+    <p className="text-sm font-semibold uppercase tracking-[0.35em] text-amber-500">
+      KRAFT
+    </p>
 
-          <h1 className="mt-3 text-5xl font-bold lg:text-6xl">
-            Каталог KRAFT
-          </h1>
+    <h1 className="mt-3 text-5xl font-bold text-sky-900">
+      Каталог KRAFT
+    </h1>
 
-          <p className="mx-auto mt-6 max-w-4xl px-6 text-center xl:relative xl:left-0">
-            Металеві стельові системи, грильято, рейкові конструкції,
-            освітлення та дизайнерські рішення KRAFT.
-          </p>
-        </div>
-      </section>
+    <p className="mt-4 max-w-2xl text-lg text-slate-600">
+      Металеві стельові системи, грильято, рейкові конструкції,
+      освітлення та дизайнерські рішення KRAFT.
+    </p>
+  </div>
+</section>
 
-      <section className="py-20">
-        <div className="mx-auto max-w-7xl px-6">
-          
-
-          <div className="grid gap-8 md:grid-cols-2 xl:grid-cols-4">
+      <section className="pb-20">
+        <div className="flex justify-center">
+          <div className="grid gap-8 md:grid-cols-2 xl:grid-cols-3">
             {products.map((product) => (
               <a
                 key={product.name}
                 href={product.link}
-                className="group block overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-lg transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl"
+                className="group block w-[340px] overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-md transition-all duration-300 hover:-translate-y-2 hover:scale-[1.03] hover:border-sky-300 hover:shadow-2xl"
               >
                 <img
                   src={product.image}
                   alt={product.name}
-                  className="h-64 w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  className="h-[220px] w-full object-cover transition-transform duration-300 group-hover:scale-105"
                   loading="lazy"
                 />
 
-                <div className="p-6">
-                  <h3 className="text-center text-xl font-bold text-sky-900">
-                    {product.name}
-                  </h3>
-                </div>
+                <div className="flex h-[72px] items-center justify-center p-4">
+  <h3 className="text-center text-xl font-bold leading-tight text-sky-900">
+    {product.name}
+  </h3>
+</div>
               </a>
             ))}
           </div>
-
-          
         </div>
       </section>
     </main>

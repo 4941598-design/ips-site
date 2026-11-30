@@ -41,27 +41,33 @@ export default function KnaufProductsPage() {
   ];
 
   return (
-    <main className="max-w-7xl mx-auto px-6 py-16">
-      <h1 className="text-5xl font-bold text-sky-900 mb-4">
+    <main className="mx-auto max-w-7xl px-6 py-16">
+      <h1 className="text-center text-5xl font-bold text-sky-900 mb-4">
         Knauf CEILING Solutions
       </h1>
 
-      <p className="text-slate-600 text-lg mb-12">
-        Каталог стельових рішень AMF та Armstrong.
+      <p className="mx-auto max-w-3xl text-center text-lg text-slate-600 mb-12">
+        Каталог стельових рішень AMF та Armstrong
       </p>
 
-      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-        {products.map((product) => (
-          <Link
-            key={product.name}
-            href={product.href}
-            className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm hover:shadow-lg transition-all"
-          >
-            <h2 className="text-xl font-semibold text-sky-900">
-              {product.name}
-            </h2>
-          </Link>
-        ))}
+      <div className="flex justify-center">
+        <div className="grid gap-8 md:grid-cols-2 xl:grid-cols-3">
+          {products.map((product) => (
+            <Link
+              key={product.name}
+              href={product.href}
+              className="group flex h-[180px] w-[340px] flex-col justify-center rounded-3xl border border-slate-200 bg-white p-8 shadow-md transition-all duration-300 hover:-translate-y-2 hover:scale-[1.03] hover:border-sky-300 hover:shadow-2xl"
+            >
+              <h2 className="text-2xl font-bold text-sky-900 transition-colors duration-300 group-hover:text-sky-700">
+                {product.name}
+              </h2>
+
+              <p className="mt-3 text-sm text-slate-500">
+                Стельова система Knauf Ceiling Solutions
+              </p>
+            </Link>
+          ))}
+        </div>
       </div>
     </main>
   );
