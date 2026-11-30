@@ -43,6 +43,8 @@ export default function HomePage() {
               <p className="mx-auto mt-10 max-w-4xl text-xl leading-9 text-slate-200">
   Комплексні рішення для лікарень, офісів,
   навчальних закладів, ресторанів та ТРЦ.
+   <br />
+   Консультація, розрахунок матеріалів, продаж.
 </p>
 
 <div className="mt-12">
