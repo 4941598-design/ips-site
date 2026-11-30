@@ -1,3 +1,22 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Бренди стельових систем та акустики | IPS",
+
+  description:
+    "IPS представляє бренди Rockfon, KRAFT, Knauf Ceiling Solutions та Heradesign. Акустичні стелі, металеві стельові системи та сучасні архітектурні рішення.",
+
+  keywords: [
+    "Rockfon",
+    "KRAFT",
+    "Knauf Ceiling Solutions",
+    "Heradesign",
+    "акустичні стелі",
+    "металеві стелі",
+    "стельові системи",
+    "бренди IPS",
+  ],
+};
 export default function BrandsPage() {
   const brands = [
     {

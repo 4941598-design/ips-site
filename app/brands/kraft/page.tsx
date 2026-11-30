@@ -1,3 +1,22 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "KRAFT – металеві стельові системи та архітектурні рішення | IPS",
+
+  description:
+    "KRAFT – металеві стельові системи, грильято, кубоподібні рейки, Mesh, Clip-In, LED-рішення та архітектурні конструкції для комерційних і громадських просторів.",
+
+  keywords: [
+    "KRAFT",
+    "металеві стелі",
+    "грильято",
+    "clip-in",
+    "mesh",
+    "cube rail",
+    "металеві стельові системи",
+    "KRAFT Україна",
+  ],
+};
 export default function KraftPage() {
   return (
     <main className="bg-white py-20 flex justify-center">

@@ -1,3 +1,20 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Heradesign – деревоволокнисті акустичні панелі | IPS",
+
+  description:
+    "Heradesign – акустичні панелі з деревного волокна для шкіл, офісів, спортивних та громадських просторів. Високе звукопоглинання та природний дизайн.",
+
+  keywords: [
+    "Heradesign",
+    "деревоволокнисті панелі",
+    "акустичні панелі",
+    "стельові панелі",
+    "Heradesign Україна",
+    "акустика для офісів",
+  ],
+};
 export default function HeradesignPage() {
   return (
     <main className="bg-white py-20 flex justify-center">

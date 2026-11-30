@@ -46,10 +46,10 @@ export default function ProductsPage() {
     href: "/products/cleanspace-essential",
   },
   {
-    name: "Heradesign",
-    category: "Деревоволокнисті панелі",
-    href: "/products/heradesign",
-  },
+  name: "Heradesign",
+  category: "Деревоволокнисті панелі",
+  href: "/brands/heradesign",
+},
   {
     name: "KRAFT Clip-In",
     category: "Металеві стелі",

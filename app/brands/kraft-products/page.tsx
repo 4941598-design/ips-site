@@ -1,3 +1,22 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Продукція KRAFT – металеві стельові системи | IPS",
+
+  description:
+    "Каталог продукції KRAFT: Clip-In, Cube Rail, Fortis, Nova, Grilyato, Mesh, LED та інші металеві стельові системи для комерційних об'єктів.",
+
+  keywords: [
+    "KRAFT",
+    "KRAFT каталог",
+    "металеві стелі",
+    "clip-in",
+    "grilyato",
+    "mesh",
+    "cube rail",
+    "стельові системи",
+  ],
+};
 const products = [
   {
     name: "KRAFT Clip-In",

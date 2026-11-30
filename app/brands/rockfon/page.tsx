@@ -1,3 +1,20 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Rockfon – акустичні стелі та рішення з кам'яної вати | IPS",
+
+  description:
+    "Rockfon — міжнародний виробник акустичних стельових систем із кам'яної вати. Рішення для офісів, лікарень, навчальних закладів та громадських просторів.",
+
+  keywords: [
+    "Rockfon",
+    "акустичні стелі",
+    "Rockfon Україна",
+    "стелі з кам'яної вати",
+    "акустичні рішення",
+    "підвісні стелі Rockfon",
+  ],
+};
 export default function RockfonPage() {
   return (
     <main className="bg-white py-20 flex justify-center">

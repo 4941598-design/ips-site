@@ -33,6 +33,7 @@ export default function SolutionsSection() {
       link: "/architects",
     },
   ];
+  
 
   return (
     <section className="bg-slate-50 pt-32 pb-24">
@@ -66,6 +67,26 @@ export default function SolutionsSection() {
             </Link>
           ))}
         </div>
+        <section className="pt-20 pb-10 bg-white">
+  <div className="mx-auto mt-16 flex justify-center">
+  <div className="mx-auto max-w-3xl text-center">
+    <h2 className="mx-auto max-w-3xl text-center text-3xl font-bold text-sky-900">
+      Стельові системи та акустичні рішення
+    </h2>
+
+    <p className="mx-auto mt-6 max-w-4xl text-center text-lg leading-8 text-slate-700">
+      IPS спеціалізується на постачанні стельових систем, 
+      акустичних рішень та архітектурного освітлення для офісів, 
+      лікарень, навчальних закладів, ресторанів і торговельних центрів. 
+      У каталозі представлені рішення Rockfon, KRAFT, Knauf Ceiling Solutions 
+      та Heradesign для сучасних комерційних, медичних і громадських просторів.
+    </p>
+
+    
+
+  </div>
+  </div>
+</section>
       </div>
     </section>
   );

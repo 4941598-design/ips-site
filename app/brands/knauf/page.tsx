@@ -1,3 +1,20 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Knauf Ceiling Solutions – стельові системи та акустичні рішення | IPS",
+
+  description:
+    "Knauf Ceiling Solutions — професійні стельові системи для офісів, медичних закладів, освітніх установ та громадських просторів. Сучасний дизайн, акустика та функціональність.",
+
+  keywords: [
+    "Knauf Ceiling Solutions",
+    "Knauf стелі",
+    "акустичні стелі",
+    "підвісні стелі",
+    "Knauf Україна",
+    "стельові системи",
+  ],
+};
 export default function KnaufPage() {
   return (
     <main className="bg-white py-20 flex justify-center">

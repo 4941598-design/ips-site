@@ -1,3 +1,22 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Продукція Rockfon – акустичні стелі та рішення | IPS",
+
+  description:
+    "Каталог продукції Rockfon: Sonar, Eclipse, Industrial, Blanka dB, Color-all, Contour та CleanSpace Essential. Акустичні рішення для офісів, лікарень і громадських просторів.",
+
+  keywords: [
+    "Rockfon",
+    "Rockfon Sonar",
+    "Rockfon Eclipse",
+    "Rockfon Industrial",
+    "Rockfon Blanka dB",
+    "акустичні стелі",
+    "акустичні панелі",
+    "Rockfon Україна",
+  ],
+};
 const products = [
   {
     name: "Rockfon Sonar",
