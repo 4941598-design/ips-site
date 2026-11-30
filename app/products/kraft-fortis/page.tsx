@@ -1,3 +1,20 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "KRAFT Fortis – підвісна система T-профілів | IPS",
+
+  description:
+    "KRAFT Fortis – підсилена підвісна система T-профілів для модульних стель. Підвищена несуча здатність, надійність та професійні рішення для комерційних об'єктів.",
+
+  keywords: [
+    "KRAFT Fortis",
+    "T-профіль",
+    "підвісна система",
+    "каркас для стелі",
+    "підвісні стелі",
+    "металеві стелі",
+  ],
+};
 export default function KraftFortisPage() {
   return (
     <main className="bg-white">

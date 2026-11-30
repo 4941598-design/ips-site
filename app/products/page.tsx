@@ -1,30 +1,111 @@
 export default function ProductsPage() {
   const products = [
-    {
-      name: "Rockfon Sonar",
-      category: "Акустичні стелі",
-    },
-    {
-      name: "Rockfon MediCare",
-      category: "Медичні стелі",
-    },
-    {
-      name: "Rockfon Eclipse",
-      category: "Архітектурна акустика",
-    },
-    {
-      name: "Heradesign",
-      category: "Деревоволокнисті панелі",
-    },
-    {
-      name: "Clip-In",
-      category: "Металеві стелі",
-    },
-    {
-      name: "Kraft Mesh",
-      category: "Архітектурна металева сітка",
-    },
-  ];
+  {
+    name: "Rockfon Sonar",
+    category: "Акустичні стелі",
+    href: "/products/rockfon-sonar",
+  },
+  {
+    name: "Rockfon MediCare",
+    category: "Медичні стелі",
+    href: "/products/rockfon-medicare",
+  },
+  {
+    name: "Rockfon Eclipse",
+    category: "Архітектурна акустика",
+    href: "/products/rockfon-eclipse",
+  },
+  {
+    name: "Rockfon Eclipse Colour",
+    category: "Кольорові акустичні рішення",
+    href: "/products/rockfon-eclipse-colour",
+  },
+  {
+    name: "Rockfon Industrial",
+    category: "Промислові стелі",
+    href: "/products/rockfon-industrial",
+  },
+  {
+    name: "Rockfon Contour",
+    category: "Акустичні острови",
+    href: "/products/rockfon-contour",
+  },
+  {
+    name: "Rockfon Color-All",
+    category: "Кольорові акустичні стелі",
+    href: "/products/rockfon-color-all",
+  },
+  {
+    name: "Rockfon Blanka DB",
+    category: "Акустичні стелі преміум-класу",
+    href: "/products/rockfon-blanka-db",
+  },
+  {
+    name: "CleanSpace Essential",
+    category: "Гігієнічні стелі",
+    href: "/products/cleanspace-essential",
+  },
+  {
+    name: "Heradesign",
+    category: "Деревоволокнисті панелі",
+    href: "/products/heradesign",
+  },
+  {
+    name: "KRAFT Clip-In",
+    category: "Металеві стелі",
+    href: "/products/kraft-clip-in",
+  },
+  {
+    name: "KRAFT Cube Rail",
+    category: "Кубоподібна рейка",
+    href: "/products/kraft-cube-rail",
+  },
+  {
+    name: "KRAFT Fortis",
+    category: "Підвісна система",
+    href: "/products/kraft-fortis",
+  },
+  {
+    name: "KRAFT Nova",
+    category: "Підвісна система",
+    href: "/products/kraft-nova",
+  },
+  {
+    name: "KRAFT Grilyato Classic",
+    category: "Стеля Грильято",
+    href: "/products/kraft-grilyato-classic",
+  },
+  {
+    name: "KRAFT Grilyato GLK",
+    category: "Стеля Грильято",
+    href: "/products/kraft-grilyato-glk",
+  },
+  {
+    name: "KRAFT Grilyato Pyramid",
+    category: "Стеля Грильято",
+    href: "/products/kraft-grilyato-pyramid",
+  },
+  {
+    name: "KRAFT LED",
+    category: "Світлові профілі",
+    href: "/products/kraft-led",
+  },
+  {
+    name: "KRAFT Mesh",
+    category: "Архітектурна металева сітка",
+    href: "/products/kraft-mesh",
+  },
+  {
+    name: "KRAFT Metal Ceiling Panels",
+    category: "Металеві стельові панелі",
+    href: "/products/kraft-metal-ceiling-panels",
+  },
+  {
+    name: "KRAFT Plate Baffle",
+    category: "Вертикальні акустичні панелі",
+    href: "/products/kraft-plate-baffle",
+  },
+];
 
   return (
     <main className="bg-white">
@@ -53,7 +134,7 @@ export default function ProductsPage() {
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {products.map((product) => (
              <a
-  href="#"
+  href={product.href}
   key={product.name}
   className="
     group

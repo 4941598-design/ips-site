@@ -7,6 +7,7 @@ export default function RockfonSonarPage() {
           <p className="text-xs font-semibold uppercase tracking-[0.35em] text-amber-400">
             ROCKFON
           </p>
+          
 
           <h1 className="mt-3 text-5xl font-bold lg:text-6xl">
             Rockfon Sonar
@@ -15,9 +16,24 @@ export default function RockfonSonarPage() {
           <p className="mx-auto max-w-4xl px-6 text-center xl:relative xl:left-0">
             Акустична стельова система для офісів, освітніх та громадських просторів.
           </p>
+          
         </div>
-      </section>
-      <section className="py-20">
+        </section>
+        <section className="py-6">
+  <div className="mx-auto max-w-6xl px-6">
+    <a
+      href="/products"
+      className="text-sky-700 hover:text-sky-900 font-medium"
+    >
+      ← Повернутися до каталогу
+    </a>
+  </div>
+  
+</section>
+
+
+<section className="py-20">
+      
   <div className="mx-auto max-w-6xl px-6">
 
     <div className="grid gap-12 lg:grid-cols-2">
@@ -92,6 +108,36 @@ export default function RockfonSonarPage() {
   <div className="mx-auto max-w-6xl px-6">
 
     
+  </div>
+</section>
+<section className="bg-slate-50 py-16">
+  <div className="mx-auto max-w-6xl px-6">
+    <h2 className="text-3xl font-bold text-sky-900">
+      Інші рішення Rockfon
+    </h2>
+
+    <div className="mt-8 grid gap-4 md:grid-cols-3">
+      <a
+        href="/products/rockfon-medicare"
+        className="rounded-xl border p-4 hover:bg-slate-100"
+      >
+        Rockfon MediCare
+      </a>
+
+      <a
+        href="/products/rockfon-eclipse"
+        className="rounded-xl border p-4 hover:bg-slate-100"
+      >
+        Rockfon Eclipse
+      </a>
+
+      <a
+        href="/products/rockfon-industrial"
+        className="rounded-xl border p-4 hover:bg-slate-100"
+      >
+        Rockfon Industrial
+      </a>
+    </div>
   </div>
 </section>
     </main>

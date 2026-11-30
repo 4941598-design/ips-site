@@ -27,14 +27,17 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title: "IPS | Стелі, акустика та освітлення",
-    description:
-      "Комплексні рішення для офісів, лікарень, навчальних закладів і комерційних просторів.",
-    url: "https://buddecor.com.ua",
-    siteName: "IPS",
-    locale: "uk_UA",
-    type: "website",
-  },
+  title: "IPS | Стелі, акустика та освітлення",
+  description:
+    "Комплексні рішення для офісів, лікарень, навчальних закладів і комерційних просторів.",
+  url: "https://buddecor.com.ua",
+  siteName: "IPS",
+  locale: "uk_UA",
+  type: "website",
+  images: [
+    
+  ],
+},
 };
 
 export default function RootLayout({
