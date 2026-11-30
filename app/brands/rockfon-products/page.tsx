@@ -1,22 +1,35 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Продукція Rockfon – акустичні стелі та рішення | IPS",
+  title:
+    "Каталог Rockfon | Акустичні стелі та дизайнерські рішення",
 
   description:
-    "Каталог продукції Rockfon: Sonar, Eclipse, Industrial, Blanka dB, Color-all, Contour та CleanSpace Essential. Акустичні рішення для офісів, лікарень і громадських просторів.",
+    "Каталог продукції Rockfon: Sonar, Eclipse, Industrial, Blanka dB, Color-all, Contour та CleanSpace Essential. Акустичні рішення для офісів, лікарень, освітніх і громадських просторів.",
 
   keywords: [
     "Rockfon",
+    "каталог Rockfon",
     "Rockfon Sonar",
     "Rockfon Eclipse",
     "Rockfon Industrial",
     "Rockfon Blanka dB",
+    "Rockfon Color-all",
+    "Rockfon Contour",
     "акустичні стелі",
     "акустичні панелі",
+    "підвісні стелі",
     "Rockfon Україна",
   ],
+
+  openGraph: {
+    title: "Каталог Rockfon",
+    description:
+      "Акустичні, гігієнічні та дизайнерські стельові рішення Rockfon.",
+    type: "website",
+  },
 };
+
 const products = [
   {
     name: "Rockfon Sonar",
@@ -59,59 +72,52 @@ const products = [
     link: "/products/rockfon-color-all",
   },
 ];
+
 export default function RockfonProductsPage() {
   return (
     <main className="bg-white">
-      {/* Hero */}
-      <section className="bg-slate-900 py-48 text-white">
-        <div className="mx-auto max-w-4xl px-6 text-center xl:relative xl:left-96">
-          <p className="text-xs font-semibold uppercase tracking-[0.35em] text-amber-400">
-
+      <section className="py-12">
+        <div className="mx-auto flex flex-col items-center text-center">
+          <p className="text-sm font-semibold uppercase tracking-[0.35em] text-amber-500">
             ROCKFON
           </p>
 
-          <h1 className="mt-3 text-5xl font-bold lg:text-6xl">
+          <h1 className="mt-3 text-5xl font-bold text-sky-900">
             Каталог Rockfon
           </h1>
 
-          <p className="mx-auto max-w-4xl px-6 text-center xl:relative xl:left-0">
+          <p className="mt-4 max-w-2xl text-lg text-slate-600">
             Акустичні, гігієнічні та дизайнерські стельові рішення Rockfon.
           </p>
         </div>
-        
       </section>
 
-      <section className="py-20">
-  <div className="mx-auto max-w-7xl px-6">
+      <section className="pb-20">
+        <div className="flex justify-center">
+          <div className="grid gap-8 md:grid-cols-2 xl:grid-cols-3">
+            {products.map((product) => (
+              <a
+                key={product.name}
+                href={product.link}
+                className="group block w-[340px] overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-md transition-all duration-300 hover:-translate-y-2 hover:scale-[1.03] hover:border-sky-300 hover:shadow-2xl"
+              >
+                <img
+                  src={product.image}
+                  alt={product.name}
+                  className="h-60 w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  loading="lazy"
+                />
 
-    <h2 className="mb-12 text-center text-3xl font-bold text-sky-900">
-      Продукція Rockfon
-    </h2>
-
-    <div className="grid gap-8 md:grid-cols-2 xl:grid-cols-4">
-  {products.map((product) => (
-    <a
-      key={product.name}
-      href={product.link}
-      className="group block overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-lg transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl"
-    >
-      <img
-        src={product.image}
-        alt={product.name}
-        className="h-64 w-full object-cover"
-      />
-
-      <div className="p-6">
-        <h3 className="text-2xl font-bold text-sky-900">
-          {product.name}
-        </h3>
-      </div>
-    </a>
-  ))}
-</div>
-
-  </div>
-</section>
+                <div className="flex h-[72px] items-center justify-center p-4">
+                  <h3 className="text-center text-xl font-bold leading-tight text-sky-900">
+                    {product.name}
+                  </h3>
+                </div>
+              </a>
+            ))}
+          </div>
+        </div>
+      </section>
     </main>
   );
 }
