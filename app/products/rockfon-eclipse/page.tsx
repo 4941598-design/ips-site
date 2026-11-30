@@ -1,3 +1,20 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Rockfon Eclipse – акустичні острови | IPS",
+
+  description:
+    "Rockfon Eclipse — безкаркасні акустичні острови для офісів, конференц-залів, навчальних та громадських просторів. Висока ефективність звукопоглинання та дизайнерська свобода.",
+
+  keywords: [
+    "Rockfon Eclipse",
+    "акустичні острови",
+    "підвісні акустичні панелі",
+    "Rockfon Україна",
+    "акустика для офісу",
+    "стельові острови",
+  ],
+};
 export default function RockfonEclipsePage() {
   return (
     <main className="bg-white">

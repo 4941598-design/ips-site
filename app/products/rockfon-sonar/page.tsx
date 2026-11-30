@@ -1,3 +1,20 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Rockfon Sonar – акустична стельова система | IPS",
+
+  description:
+    "Rockfon Sonar — акустична стельова система з найвищим класом звукопоглинання А. Рішення для офісів, навчальних закладів та громадських просторів.",
+
+  keywords: [
+    "Rockfon Sonar",
+    "акустична стеля",
+    "Rockfon Україна",
+    "звукопоглинання",
+    "стеля для офісу",
+    "акустичні рішення",
+  ],
+};
 export default function RockfonSonarPage() {
   return (
     <main className="bg-white">
