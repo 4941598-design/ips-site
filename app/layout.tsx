@@ -19,10 +19,22 @@ export const metadata: Metadata = {
     "металеві стелі",
     "освітлення",
     "стельові системи",
-    "акустика для офісів",
-    "стелі для лікарень",
-    "стелі для бізнес-центрів",
   ],
+
+  robots: {
+    index: true,
+    follow: true,
+  },
+
+  openGraph: {
+    title: "IPS | Стелі, акустика та освітлення",
+    description:
+      "Комплексні рішення для офісів, лікарень, навчальних закладів і комерційних просторів.",
+    url: "https://buddecor.com.ua",
+    siteName: "IPS",
+    locale: "uk_UA",
+    type: "website",
+  },
 };
 
 export default function RootLayout({
