@@ -49,7 +49,7 @@ export default function ArmstrongPlainPage() {
   return (
     <main className="bg-white">
       <section className="py-12">
-        <div className="mx-auto max-w-4xl px-6">
+        <div className="mx-auto max-w-7xl px-6">
           <div className="overflow-hidden rounded-3xl border border-slate-200 shadow-md">
             <Image
               src="/images/products/knauf/Armstrong-Plain/Armstrong-Plain.jpg"
