@@ -57,6 +57,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/products/KCS-AMF-Ecomin-Planet",
     "/products/KCS-AMF-Hygena-Plain",
     "/products/KCS-AMF-Thermatex-Antaris",
+    "/projects/medical",
+"/projects/offices",
+"/projects/education",
+"/projects/horeca",
+"/projects/retail",
+"/projects/sports",
   ];
 
   return routes.map((route) => ({
