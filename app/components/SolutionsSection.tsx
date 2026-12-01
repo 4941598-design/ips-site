@@ -18,15 +18,15 @@ export default function SolutionsSection() {
       link: "/projects/education",
     },
     {
-      title: "Ресторанний бізнес",
-      image: "/images/solutions/restaurant.jpg",
-      link: "/projects/restaurants",
-    },
-    {
-      title: "Торгові центри",
-      image: "/images/solutions/mall.jpg",
-      link: "/projects/malls",
-    },
+  title: "Ресторанний бізнес",
+  image: "/images/solutions/restaurant.jpg",
+  link: "/projects/horeca",
+},
+{
+  title: "Торгові центри",
+  image: "/images/solutions/mall.jpg",
+  link: "/projects/retail",
+},
     {
       title: "Допомога архітекторам і дизайнерам",
       image: "/images/solutions/architect.jpg",
