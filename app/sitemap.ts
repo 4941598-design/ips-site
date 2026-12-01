@@ -1,102 +1,75 @@
-import type { MetadataRoute } from 'next'
+import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return [
-    {
-      url: 'https://buddecor.com.ua',
-      lastModified: new Date(),
-    },
-    {
-      url: 'https://buddecor.com.ua/about',
-      lastModified: new Date(),
-    },
-    {
-      url: 'https://buddecor.com.ua/brands',
-      lastModified: new Date(),
-    },
-    {
-      url: 'https://buddecor.com.ua/gallery',
-      lastModified: new Date(),
-    },
-    {
-      url: 'https://buddecor.com.ua/contacts',
-      lastModified: new Date(),
-    },
-    {
-  url: 'https://buddecor.com.ua/products/rockfon-sonar',
-  lastModified: new Date(),
-},
-{
-  url: 'https://buddecor.com.ua/products/rockfon-eclipse',
-  lastModified: new Date(),
-},
-{
-  url: 'https://buddecor.com.ua/products/kraft-fortis',
-  lastModified: new Date(),
-},
-{
-  url: 'https://buddecor.com.ua/products/kraft-nova',
-  lastModified: new Date(),
-},
-{
-  url: 'https://buddecor.com.ua/products/cleanspace-essential',
-  lastModified: new Date(),
-},
-{
-  url: 'https://buddecor.com.ua/products/rockfon-blanka-db',
-  lastModified: new Date(),
-},
-{
-  url: 'https://buddecor.com.ua/products/rockfon-color-all',
-  lastModified: new Date(),
-},
-{
-  url: 'https://buddecor.com.ua/products/rockfon-contour',
-  lastModified: new Date(),
-},
-{
-  url: 'https://buddecor.com.ua/products/rockfon-eclipse-colour',
-  lastModified: new Date(),
-},
-{
-  url: 'https://buddecor.com.ua/products/rockfon-industrial',
-  lastModified: new Date(),
-},
-{
-  url: 'https://buddecor.com.ua/products/kraft-clip-in',
-  lastModified: new Date(),
-},
-{
-  url: 'https://buddecor.com.ua/products/kraft-cube-rail',
-  lastModified: new Date(),
-},
-{
-  url: 'https://buddecor.com.ua/products/kraft-grilyato-classic',
-  lastModified: new Date(),
-},
-{
-  url: 'https://buddecor.com.ua/products/kraft-grilyato-glk',
-  lastModified: new Date(),
-},
-{
-  url: 'https://buddecor.com.ua/products/kraft-grilyato-pyramid',
-  lastModified: new Date(),
-},
-{
-  url: 'https://buddecor.com.ua/products/kraft-led',
-  lastModified: new Date(),
-},
-{
-  url: 'https://buddecor.com.ua/products/kraft-mesh',
-  lastModified: new Date(),
-},
-{
-  url: 'https://buddecor.com.ua/products/kraft-metal-ceiling-panels',
-  lastModified: new Date(),
-},
-{
-  url: 'https://buddecor.com.ua/products/kraft-plate-baffle',
-  lastModified: new Date(),
-},
-  ]
+  const baseUrl = "https://buddecor.com.ua";
+
+  const routes = [
+    "",
+
+    "/about",
+    "/contacts",
+    "/projects",
+    "/architects",
+    "/brands",
+
+    "/brands/heradesign",
+
+    "/brands/rockfon",
+    "/brands/rockfon-products",
+
+    "/brands/kraft",
+    "/brands/kraft-products",
+
+    "/brands/knauf",
+    "/brands/knauf-products",
+
+    "/products/cleanspace-essential",
+
+    "/products/rockfon-sonar",
+    "/products/rockfon-eclipse",
+    "/products/rockfon-eclipse-colour",
+    "/products/rockfon-contour",
+    "/products/rockfon-industrial",
+    "/products/rockfon-color-all",
+    "/products/rockfon-blanka-db",
+
+    "/products/kraft-fortis",
+    "/products/kraft-nova",
+    "/products/kraft-clip-in",
+    "/products/kraft-cube-rail",
+    "/products/kraft-grilyato-classic",
+    "/products/kraft-grilyato-glk",
+    "/products/kraft-grilyato-pyramid",
+    "/products/kraft-led",
+    "/products/kraft-mesh",
+    "/products/kraft-metal-ceiling-panels",
+    "/products/kraft-plate-baffle",
+
+    "/products/Armstrong-Plain",
+    "/products/Armstrong-Plain-Tegulars",
+    "/products/Armstrong-Retail",
+    "/products/Armstrong-Sahara-Tegular",
+
+    "/products/Thermatex-Feinstratos-Tegular",
+
+    "/products/KCS-AMF-ECOMIN-Filigran",
+    "/products/KCS-AMF-Ecomin-Orbit",
+    "/products/KCS-AMF-Ecomin-Planet",
+    "/products/KCS-AMF-Hygena-Plain",
+    "/products/KCS-AMF-Thermatex-Antaris",
+  ];
+
+  return routes.map((route) => ({
+    url: `${baseUrl}${route}`,
+    lastModified: new Date(),
+    changeFrequency: "weekly" as const,
+    priority:
+      route === ""
+        ? 1.0
+        : route.startsWith("/products/")
+        ? 0.9
+        : route.startsWith("/brands/")
+        ? 0.8
+        : 0.7,
+  }));
 }
