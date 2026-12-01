@@ -48,155 +48,225 @@ const specifications = [
 export default function ArmstrongPlainPage() {
   return (
     <main className="bg-white">
-      <section className="py-12">
-        <div className="mx-auto max-w-7xl px-6">
-          <div className="overflow-hidden rounded-3xl border border-slate-200 shadow-md">
+    <section className="py-20">
+      <div className="mx-auto max-w-7xl px-6">
+        <div className="mb-8">
+          <p className="text-sm font-semibold uppercase tracking-[0.3em] text-amber-500">
+            KNAUF CEILING SOLUTIONS
+          </p>
+
+          <h1 className="mt-3 text-5xl font-bold text-sky-900">
+            Armstrong Plain Board
+          </h1>
+
+          <p className="mt-6 max-w-5xl text-lg leading-8 text-slate-700">
+            Мінераловолокниста акустична плита для модульних підвісних стель.
+          </p>
+        </div>
+
+        <div className="grid gap-12 lg:grid-cols-[500px_1fr] lg:items-start">
+          <div>
             <Image
               src="/images/products/knauf/Armstrong-Plain/Armstrong-Plain.jpg"
               alt="ARMSTRONG Plain Board"
-              width={1600}
-              height={900}
-              className="h-[420px] w-full object-cover"
+              width={800}
+              height={800}
+              className="w-full rounded-3xl shadow-xl"
               priority
             />
           </div>
 
-          <div className="mx-auto mt-10 max-w-4xl">
-            <h1 className="text-center text-5xl font-bold text-sky-900">
-              Стельова плита ARMSTRONG (KCS) Plain Board 600×600×15 мм
-            </h1>
+          <div className="space-y-10">
+            <section>
+              <h2 className="mb-4 text-4xl font-bold text-sky-900">
+                Опис продукту
+              </h2>
 
-            <p className="mt-4 text-center text-lg italic text-slate-600">
-              Мінераловолокниста акустична плита для модульних підвісних стель
-            </p>
-
-            <h2 className="mt-12 mb-6 text-3xl font-bold text-sky-900">
-              Опис продукту
-            </h2>
-
-            <div className="space-y-6 text-lg leading-8 text-slate-700">
-              <p>
+              <p className="mb-4 text-lg leading-8 text-slate-700">
                 Стельова плита ARMSTRONG Plain Board 600×600×15 мм
                 (виробництво Knauf Ceiling Solutions) — це сучасне рішення
                 для облаштування модульних підвісних стель у громадських,
                 комерційних та адміністративних приміщеннях.
               </p>
 
-              <p>
+              <p className="mb-4 text-lg leading-8 text-slate-700">
                 Панель виготовлена з твердого біорозчинного мінерального
-                волокна з додаванням кальцидної крихти, що надає їй підвищеної
-                механічної міцності, стійкості до прогину та довговічності.
+                волокна з додаванням кальцидної крихти, що надає їй
+                підвищеної механічної міцності, стійкості до прогину та
+                довговічності.
               </p>
 
-              <p>
+              <p className="text-lg leading-8 text-slate-700">
                 Абсолютно гладка матова поверхня білого кольору
                 (відтінок RAL 9010) без перфорації створює лаконічний,
                 естетичний вигляд стелі та забезпечує високий коефіцієнт
-                світловідбиття (87–88%).
+                світловідбиття (87–88%). Це дозволяє максимально
+                ефективно використовувати природне та непряме освітлення,
+                знижуючи витрати на електроенергію та підвищуючи
+                візуальний комфорт у приміщенні.
               </p>
+            </section>
 
-              <p>
-                Це дозволяє максимально ефективно використовувати
-                природне та непряме освітлення, знижуючи витрати на
-                електроенергію та підвищуючи візуальний комфорт
-                у приміщенні.
-              </p>
-            </div>
+            <section>
+              <h2 className="mb-4 text-4xl font-bold text-sky-900">
+                Технічні характеристики
+              </h2>
 
-            <h2 className="mt-14 mb-6 text-3xl font-bold text-sky-900">
-              Ключові переваги
-            </h2>
+              <div className="overflow-hidden rounded-3xl border border-slate-200">
+                <table className="w-full">
+                  <tbody>
+                    {specifications.map(([label, value]) => (
+                      <tr
+                        key={label}
+                        className="border-b border-slate-200"
+                      >
+                        <td className="w-1/3 bg-slate-50 p-4 font-medium">
+                          {label}
+                        </td>
+                        <td className="p-4">{value}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </section>
 
-            <ul className="list-disc space-y-4 pl-6 text-lg leading-8 text-slate-700">
-              <li>
-                Високе світловідбиття (до 88%) зменшує потребу в додатковому
-                штучному освітленні.
-              </li>
-              <li>
-                Вологостійкість до 95% RH забезпечує стабільність геометрії
-                плити навіть у складних умовах експлуатації.
-              </li>
-              <li>
-                Пожежна безпека відповідно до класу Euroclass A2-s1,d0 (КМ1).
-              </li>
-              <li>
-                Акустичний комфорт завдяки поєднанню звукопоглинання та
-                звукоізоляції.
-              </li>
-              <li>
-                Простий монтаж та обслуговування на підвісних системах Т-24
-                та Т-15.
-              </li>
-              <li>
-                Екологічність і низький рівень емісії формальдегіду (клас E1).
-              </li>
-            </ul>
+            <section>
+              <h2 className="mb-4 text-4xl font-bold text-sky-900">
+                Ключові переваги
+              </h2>
+
+              <div className="space-y-6">
+                <div>
+                  <h3 className="mb-2 text-2xl font-semibold text-sky-800">
+                    Високе світловідбиття
+                  </h3>
+
+                  <p className="text-lg leading-8 text-slate-700">
+                    До 88%, що зменшує потребу в додатковому штучному
+                    освітленні та візуально розширює простір.
+                  </p>
+                </div>
+
+                <div>
+                  <h3 className="mb-2 text-2xl font-semibold text-sky-800">
+                    Вологостійкість до 95% RH
+                  </h3>
+
+                  <p className="text-lg leading-8 text-slate-700">
+                    Плита зберігає стабільну геометрію навіть у приміщеннях
+                    з підвищеною вологістю повітря.
+                  </p>
+                </div>
+
+                <div>
+                  <h3 className="mb-2 text-2xl font-semibold text-sky-800">
+                    Пожежна безпека
+                  </h3>
+
+                  <p className="text-lg leading-8 text-slate-700">
+                    Відповідає класу Euroclass A2-s1,d0 та не підтримує
+                    горіння.
+                  </p>
+                </div>
+
+                <div>
+                  <h3 className="mb-2 text-2xl font-semibold text-sky-800">
+                    Акустичний комфорт
+                  </h3>
+
+                  <p className="text-lg leading-8 text-slate-700">
+                    Поєднання звукопоглинання та звукоізоляції допомагає
+                    знизити рівень фонового шуму.
+                  </p>
+                </div>
+
+                <div>
+                  <h3 className="mb-2 text-2xl font-semibold text-sky-800">
+                    Простий монтаж
+                  </h3>
+
+                  <p className="text-lg leading-8 text-slate-700">
+                    Сумісність із підвісними системами Т-24 та Т-15.
+                  </p>
+                </div>
+
+                <div>
+                  <h3 className="mb-2 text-2xl font-semibold text-sky-800">
+                    Екологічність
+                  </h3>
+
+                  <p className="text-lg leading-8 text-slate-700">
+                    Безпечна сировина та клас емісії формальдегіду E1.
+                  </p>
+                </div>
+              </div>
+            </section>
+
+            <section>
+              <h2 className="mb-4 text-4xl font-bold text-sky-900">
+                Сфери застосування
+              </h2>
+
+              <div className="space-y-6">
+                <div>
+                  <h3 className="mb-2 text-2xl font-semibold text-sky-800">
+                    Офісні та бізнес-центри
+                  </h3>
+
+                  <p className="text-lg leading-8 text-slate-700">
+                    Робочі кабінети, переговорні кімнати, конференц-зали,
+                    коридори та зони рецепції.
+                  </p>
+                </div>
+
+                <div>
+                  <h3 className="mb-2 text-2xl font-semibold text-sky-800">
+                    Торгові та виставкові простори
+                  </h3>
+
+                  <p className="text-lg leading-8 text-slate-700">
+                    Магазини, супермаркети, бутики, шоуруми, виставкові
+                    зали та галереї.
+                  </p>
+                </div>
+
+                <div>
+                  <h3 className="mb-2 text-2xl font-semibold text-sky-800">
+                    Освітні та адміністративні заклади
+                  </h3>
+
+                  <p className="text-lg leading-8 text-slate-700">
+                    Школи, університети, аудиторії, бібліотеки,
+                    державні установи та банки.
+                  </p>
+                </div>
+
+                <div>
+                  <h3 className="mb-2 text-2xl font-semibold text-sky-800">
+                    HoReCa
+                  </h3>
+
+                  <p className="text-lg leading-8 text-slate-700">
+                    Готелі, кафе, ресторани, холи та громадські зони.
+                  </p>
+                </div>
+
+                <div>
+                  <h3 className="mb-2 text-2xl font-semibold text-sky-800">
+                    Медичні приміщення
+                  </h3>
+
+                  <p className="text-lg leading-8 text-slate-700">
+                    Поліклініки, лабораторії, діагностичні центри та аптеки.
+                  </p>
+                </div>
+              </div>
+            </section>
           </div>
         </div>
-      </section>
-
-      <section className="pb-12">
-        <div className="mx-auto max-w-5xl px-6">
-          <h2 className="mb-8 text-3xl font-bold text-sky-900">
-            Технічні характеристики
-          </h2>
-
-          <div className="mx-auto max-w-4xl overflow-hidden rounded-3xl border border-slate-200 shadow-md">
-            <table className="w-full">
-              <tbody>
-                {specifications.map(([label, value]) => (
-                  <tr key={label} className="border-b border-slate-200">
-                    <td className="w-1/3 bg-slate-50 p-4 font-medium">
-                      {label}
-                    </td>
-                    <td className="p-4">{value}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </section>
-
-      <section className="pb-20">
-        <div className="mx-auto max-w-7xl px-6">
-          <h2 className="mb-8 text-3xl font-bold text-sky-900">
-            Сфери застосування
-          </h2>
-
-          <ul className="list-disc space-y-4 pl-6 text-lg leading-8 text-slate-700">
-            <li>
-              Офісні та бізнес-центри: робочі кабінети, переговорні кімнати,
-              конференц-зали, коридори та зони рецепції.
-            </li>
-
-            <li>
-              Торгові та виставкові простори: магазини, супермаркети,
-              бутики, шоуруми, виставкові зали та галереї.
-            </li>
-
-            <li>
-              Навчальні та адміністративні заклади: школи, університети,
-              аудиторії, бібліотеки, державні установи та банки.
-            </li>
-
-            <li>
-              Заклади сфери гостинності та харчування:
-              готелі, холи, кафе, їдальні та ресторани.
-            </li>
-
-            <li>
-              Транспортні та громадські вузли:
-              зали очікування вокзалів, аеропортів та адміністративні термінали.
-            </li>
-
-            <li>
-              Медичні та спеціалізовані приміщення:
-              поліклініки, діагностичні кабінети, лабораторії та аптеки.
-            </li>
-          </ul>
-        </div>
-      </section>
-    </main>
+      </div>
+    </section>
+  </main>
   );
 }
