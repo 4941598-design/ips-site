@@ -76,6 +76,14 @@ export default function KnaufProductsPage() {
     image: "/images/products/knauf/KCS-AMF-Thermatex-Antaris/KCS-AMF-Thermatex-Antaris.jpg",
     href: "/products/KCS-AMF-Thermatex-Antaris",
   },
+  {
+  name: "THERMATEX Feinstratos Tegular",
+  href: "/products/Thermatex-Feinstratos-Tegular",
+  image:
+    "/images/products/knauf/Armstrong-Plain-Tegulars/Armstrong-Plain-Tegulars.jpg",
+  description:
+    "Мінераловолокниста стельова плита з кромкою Tegular та тонкою текстурованою поверхнею для офісних і громадських інтер'єрів.",
+},
 ];
 
   return (
