@@ -31,7 +31,7 @@ export default function BrandsPage() {
       logo: "/images/brands/Knauf Ceiling Solutions Logo.png",
       description:
         "AMF, Thermatex, Topiq та професійні стельові рішення для офісів, медицини та освіти.",
-      link: "/brands/knauf",
+      link: "/brands/knauf-products",
     },
     {
       name: "Heradesign",
