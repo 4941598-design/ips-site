@@ -31,10 +31,11 @@ export default function ProductsSection() {
   link: "/brands/kraft-products",
 },
   {
-    name: "Освітлення LED",
-    type: "Інтегровані світлові рішення",
-    color: "bg-yellow-100",
-  },
+  name: "Освітлення LED",
+  type: "Інтегровані світлові рішення",
+  color: "bg-yellow-100",
+  link: "/products/kraft-led",
+},
 ];
 
   return (
