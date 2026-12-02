@@ -7,10 +7,11 @@ export default function ProductsSection() {
     link: "/brands/rockfon-products",
   },
   {
-    name: "Heradesign",
-    type: "Панелі з деревного волокна",
-    color: "bg-rose-100",
-  },
+  name: "Heradesign",
+  type: "Панелі з деревного волокна",
+  color: "bg-rose-100",
+  link: "/brands/KCS-Heradesign-produkts",
+},
   {
     name: "Clip-In",
     type: "Металеві стельові системи",
