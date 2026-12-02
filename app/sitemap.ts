@@ -13,7 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/brands",
 
     "/brands/heradesign",
-
+"/brands/KCS-Heradesign-produkts",
     "/brands/rockfon",
     "/brands/rockfon-products",
 
