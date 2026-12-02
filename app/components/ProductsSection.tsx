@@ -13,10 +13,11 @@ export default function ProductsSection() {
   link: "/brands/KCS-Heradesign-produkts",
 },
   {
-    name: "Clip-In",
-    type: "Металеві стельові системи",
-    color: "bg-violet-100",
-  },
+  name: "Clip-In",
+  type: "Металеві стельові системи",
+  color: "bg-violet-100",
+  link: "/products/kraft-clip-in",
+},
   {
   name: "Knauf CEILING Solutions",
   type: "AMF, Armstrong-професійні стельові рішення",
