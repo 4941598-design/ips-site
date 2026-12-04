@@ -1,9 +1,25 @@
 export default function Footer() {
   return (
-    <footer className="bg-slate-900 py-6 text-center">
-      <p className="text-sm text-slate-400">
-   Rockfon. Heradesign. Knauf CEILING Solutions.KRAFT. Clip-In. LED. 4941598@gmail.com © 2026 IPS Всі права захищені. +380964361995 Київ | Україна | Консультація | Продаж.
-</p>
+    <footer className="bg-slate-900 py-3">
+      <div className="mx-auto max-w-8xl px-6">
+        <p className="text-center text-sm text-slate-400">
+          Rockfon • HERADESIGN® • Knauf Ceiling Solutions • KRAFT • Clip-In • LED освітлення •
+          <a
+            href="mailto:ips@buddecor.com.ua"
+            className="mx-1 hover:text-white transition-colors"
+          >
+            ips@buddecor.com.ua
+          </a>
+          •
+          <a
+            href="tel:+380964361995"
+            className="mx-1 hover:text-white transition-colors"
+          >
+            +38 (096) 436-19-95
+          </a>
+          • Київ, Україна • © 2026 IPS
+        </p>
+      </div>
     </footer>
   );
 }
