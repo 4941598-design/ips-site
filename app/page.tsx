@@ -58,7 +58,7 @@ export default function HomePage() {
 </a>
 
     <a
-  href="/contacts"
+  href="mailto:ips@buddecor.com.ua?subject=Проєкт на прорахунок IPS"
   className="min-w-[260px] rounded-2xl border-2 border-white bg-white/15 px-8 py-4 text-center text-lg font-bold text-white backdrop-blur-sm transition-all duration-300 hover:bg-white hover:text-slate-900"
 >
   Надіслати проєкт
