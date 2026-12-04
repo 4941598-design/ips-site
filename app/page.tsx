@@ -50,13 +50,19 @@ export default function HomePage() {
 
 <div className="mt-12">
   <div className="mt-8 flex flex-wrap justify-center gap-6">
-    <button className="min-w-[260px] rounded-2xl bg-amber-500 px-8 py-4 text-lg font-bold text-slate-900 shadow-2xl transition-all duration-300 hover:-translate-y-1 hover:bg-amber-400">
-      Отримати консультацію
-    </button>
+    <a
+  href="tel:+380964361995"
+  className="min-w-[260px] rounded-2xl bg-amber-500 px-8 py-4 text-center text-lg font-bold text-slate-900 shadow-2xl transition-all duration-300 hover:-translate-y-1 hover:bg-amber-400"
+>
+  Отримати консультацію
+</a>
 
-    <button className="min-w-[260px] rounded-2xl border-2 border-white bg-white/15 px-8 py-4 text-lg font-bold text-white backdrop-blur-sm transition-all duration-300 hover:bg-white hover:text-slate-900">
-      Надіслати проєкт
-    </button>
+    <a
+  href="mailto:ips@buddecor.com.ua?subject=Проєкт на прорахунок IPS"
+  className="min-w-[260px] rounded-2xl border-2 border-white bg-white/15 px-8 py-4 text-center text-lg font-bold text-white backdrop-blur-sm transition-all duration-300 hover:bg-white hover:text-slate-900"
+>
+  Надіслати проєкт
+</a>
   </div>
 </div>
             </div>
