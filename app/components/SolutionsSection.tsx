@@ -28,10 +28,10 @@ export default function SolutionsSection() {
   link: "/projects/retail",
 },
     {
-      title: "Допомога архітекторам і дизайнерам",
-      image: "/images/solutions/architect.jpg",
-      link: "/architects",
-    },
+  title: "Спортивні зали",
+  image: "/images/solutions/sports.jpg",
+  link: "/projects/sports",
+},
   ];
   
 
