@@ -31,7 +31,9 @@ export default function Header() {
           <a href="/brands" className="hover:text-sky-700">
             Бренди
           </a>
-
+<a href="/architects" className="hover:text-sky-700">
+  Проєктантам
+</a>
           
 
           <a href="/projects" className="hover:text-sky-700">
