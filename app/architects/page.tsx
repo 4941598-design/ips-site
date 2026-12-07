@@ -312,6 +312,14 @@ KRAFT Plate Baffle
 <div className="h-6" />
       <div className="mt-4 flex flex-col gap-3 pl-6">
         <a
+  href="/pdf/Knauf Ceiling Solutions/technical/Knauf_Ceilings_AMF THERMATEX Feinstratos_EN.pdf"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="text-sky-900 hover:underline"
+>
+  AMF THERMATEX Feinstratos
+</a>
+        <a
           href="/pdf/Knauf Ceiling Solutions/technical/DS_Armstrong_RETAIL_12mm_EN.pdf"
           target="_blank"
           rel="noopener noreferrer"
