@@ -290,8 +290,196 @@ KRAFT Plate Baffle
     KRAFT Product Design Album
   </a>
 </div>
+
 </details>
 </div>
+</div>
+<div className="mx-auto mt-28 max-w-screen-2xl px-6">
+  <h2 className="text-center text-3xl font-bold text-sky-900">
+    Knauf Ceiling Solutions
+  </h2>
+</div>
+
+<div className="mt-14 flex justify-center px-6">
+<div className="w-full max-w-2xl">
+<div className="mb-6 h-px bg-slate-200" />
+
+    <details className="border-b border-slate-200 py-4">
+      <summary className="cursor-pointer text-xl font-semibold text-slate-900">
+        Технічні листи
+      </summary>
+
+      <div className="mt-4 flex flex-col gap-3 pl-6">
+        <a
+          href="/pdf/Knauf Ceiling Solutions/technical/DS_Armstrong_RETAIL_12mm_EN.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-sky-900 hover:underline"
+        >
+          Armstrong Retail 12 mm
+        </a>
+
+        <a
+          href="/pdf/Knauf Ceiling Solutions/technical/DS_Armstrong_SAHARA_EN.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-sky-900 hover:underline"
+        >
+          Armstrong Sahara
+        </a>
+
+        <a
+          href="/pdf/Knauf Ceiling Solutions/technical/DS_Knauf Ceiling Solutions_HYGENA Plain_EN.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-sky-900 hover:underline"
+        >
+          Hygena Plain
+        </a>
+
+        <a
+          href="/pdf/Knauf Ceiling Solutions/technical/Knauf_Ceilings_ANTARIS_EN.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-sky-900 hover:underline"
+        >
+          Antaris
+        </a>
+
+        <a
+          href="/pdf/Knauf Ceiling Solutions/technical/Knauf_Ceilings_MINERIQ-Filigran-13mm_EN.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-sky-900 hover:underline"
+        >
+          Mineriq Filigran 13 mm
+        </a>
+
+        <a
+          href="/pdf/Knauf Ceiling Solutions/technical/Knauf_Ceilings_MINERIQ-Orbit-13mm_EN.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-sky-900 hover:underline"
+        >
+          Mineriq Orbit 13 mm
+        </a>
+
+        <a
+          href="/pdf/Knauf Ceiling Solutions/technical/Knauf_Ceilings_MINERIQ-Planet-13mm_EN.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-sky-900 hover:underline"
+        >
+          Mineriq Planet 13 mm
+        </a>
+
+        <a
+          href="/pdf/Knauf Ceiling Solutions/technical/Knauf_Ceilings_PLAIN_EN.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-sky-900 hover:underline"
+        >
+          Armstrong Plain
+        </a>
+      </div>
+    </details>
+
+    <details className="border-b border-slate-200 py-4">
+      <summary className="cursor-pointer text-xl font-semibold text-slate-900">
+        Інструкції монтажу
+      </summary>
+
+      <div className="mt-4 pl-6 text-slate-500">
+        Документи будуть додані найближчим часом.
+      </div>
+    </details>
+
+    <details className="border-b border-slate-200 py-4">
+      <summary className="cursor-pointer text-xl font-semibold text-slate-900">
+        Сертифікати
+      </summary>
+
+      <div className="mt-4 pl-6 text-slate-500">
+        Документи будуть додані найближчим часом.
+      </div>
+    </details>
+
+    <details className="border-b border-slate-200 py-4">
+      <summary className="cursor-pointer text-xl font-semibold text-slate-900">
+        Каталоги
+      </summary>
+
+      <div className="mt-4 pl-6 text-slate-500">
+        Документи будуть додані найближчим часом.
+      </div>
+    </details>
+  </div>
+</div>
+<div className="mx-auto mt-28 max-w-screen-2xl px-6">
+  <h2 className="text-center text-3xl font-bold text-sky-900">
+    HERADESIGN
+  </h2>
+</div>
+<div className="mt-14 flex justify-center px-6">
+  <div className="w-full max-w-2xl">
+    <div className="mb-6 h-px bg-slate-200" />
+
+    <details className="border-b border-slate-200 py-4">
+      <summary className="cursor-pointer text-xl font-semibold text-slate-900">
+        Технічні листи
+      </summary>
+
+      <div className="mt-4 flex flex-col gap-3 pl-6">
+        <a
+          href="/pdf/Heradesign/technical/Knauf_Ceilings_HERADESIGN-Fine_Datasheet_EN.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-sky-900 hover:underline"
+        >
+          HERADESIGN Fine
+        </a>
+
+        <a
+          href="/pdf/Heradesign/technical/Knauf_Ceilings_HERADESIGN-Superfine_Datasheet_EN.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-sky-900 hover:underline"
+        >
+          HERADESIGN Superfine
+        </a>
+      </div>
+    </details>
+
+    <details className="border-b border-slate-200 py-4">
+      <summary className="cursor-pointer text-xl font-semibold text-slate-900">
+        Інструкції монтажу
+      </summary>
+
+      <div className="mt-4 pl-6 text-slate-500">
+        Документи будуть додані найближчим часом.
+      </div>
+    </details>
+
+    <details className="border-b border-slate-200 py-4">
+      <summary className="cursor-pointer text-xl font-semibold text-slate-900">
+        Сертифікати
+      </summary>
+
+      <div className="mt-4 pl-6 text-slate-500">
+        Документи будуть додані найближчим часом.
+      </div>
+    </details>
+
+    <details className="border-b border-slate-200 py-4">
+      <summary className="cursor-pointer text-xl font-semibold text-slate-900">
+        Каталоги
+      </summary>
+
+      <div className="mt-4 pl-6 text-slate-500">
+        Документи будуть додані найближчим часом.
+      </div>
+    </details>
+  </div>
 </div>
 </main>
 );
