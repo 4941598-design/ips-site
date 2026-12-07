@@ -294,21 +294,22 @@ KRAFT Plate Baffle
 </details>
 </div>
 </div>
+<div className="h-6" />
 <div className="mx-auto mt-28 max-w-screen-2xl px-6">
   <h2 className="text-center text-3xl font-bold text-sky-900">
     Knauf Ceiling Solutions
   </h2>
 </div>
-
-<div className="mt-14 flex justify-center px-6">
+<div className="h-6" />
+<div className="mt-20 flex justify-center px-6">
 <div className="w-full max-w-2xl">
 <div className="mb-6 h-px bg-slate-200" />
-
+<div className="h-6" />
     <details className="border-b border-slate-200 py-4">
       <summary className="cursor-pointer text-xl font-semibold text-slate-900">
         Технічні листи
       </summary>
-
+<div className="h-6" />
       <div className="mt-4 flex flex-col gap-3 pl-6">
         <a
           href="/pdf/Knauf Ceiling Solutions/technical/DS_Armstrong_RETAIL_12mm_EN.pdf"
@@ -383,7 +384,7 @@ KRAFT Plate Baffle
         </a>
       </div>
     </details>
-
+<div className="h-6" />
     <details className="border-b border-slate-200 py-4">
       <summary className="cursor-pointer text-xl font-semibold text-slate-900">
         Інструкції монтажу
@@ -392,8 +393,9 @@ KRAFT Plate Baffle
       <div className="mt-4 pl-6 text-slate-500">
         Документи будуть додані найближчим часом.
       </div>
+      
     </details>
-
+<div className="h-6" />
     <details className="border-b border-slate-200 py-4">
       <summary className="cursor-pointer text-xl font-semibold text-slate-900">
         Сертифікати
@@ -403,7 +405,7 @@ KRAFT Plate Baffle
         Документи будуть додані найближчим часом.
       </div>
     </details>
-
+<div className="h-6" />
     <details className="border-b border-slate-200 py-4">
       <summary className="cursor-pointer text-xl font-semibold text-slate-900">
         Каталоги
@@ -415,6 +417,7 @@ KRAFT Plate Baffle
     </details>
   </div>
 </div>
+<div className="h-6" />
 <div className="mx-auto mt-28 max-w-screen-2xl px-6">
   <h2 className="text-center text-3xl font-bold text-sky-900">
     HERADESIGN
@@ -423,7 +426,7 @@ KRAFT Plate Baffle
 <div className="mt-14 flex justify-center px-6">
   <div className="w-full max-w-2xl">
     <div className="mb-6 h-px bg-slate-200" />
-
+<div className="h-6" />
     <details className="border-b border-slate-200 py-4">
       <summary className="cursor-pointer text-xl font-semibold text-slate-900">
         Технічні листи
@@ -449,7 +452,7 @@ KRAFT Plate Baffle
         </a>
       </div>
     </details>
-
+<div className="h-6" />
     <details className="border-b border-slate-200 py-4">
       <summary className="cursor-pointer text-xl font-semibold text-slate-900">
         Інструкції монтажу
@@ -459,7 +462,7 @@ KRAFT Plate Baffle
         Документи будуть додані найближчим часом.
       </div>
     </details>
-
+<div className="h-6" />
     <details className="border-b border-slate-200 py-4">
       <summary className="cursor-pointer text-xl font-semibold text-slate-900">
         Сертифікати
@@ -469,7 +472,7 @@ KRAFT Plate Baffle
         Документи будуть додані найближчим часом.
       </div>
     </details>
-
+<div className="h-6" />
     <details className="border-b border-slate-200 py-4">
       <summary className="cursor-pointer text-xl font-semibold text-slate-900">
         Каталоги
