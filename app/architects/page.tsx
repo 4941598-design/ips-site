@@ -122,10 +122,10 @@ Rockfon Eclipse Installation
 </div>
 </div>
  
-<div className="mt-20 px-6">
-<h2 className="text-center text-3xl font-bold text-sky-900">
-Kraft
-</h2>
+<div className="mx-auto max-w-screen-2xl px-6">
+  <h2 className="mt-20 text-center text-3xl font-bold text-sky-900">
+    Kraft
+  </h2>
 </div>
  
 <div className="mt-8 flex justify-center px-6">
