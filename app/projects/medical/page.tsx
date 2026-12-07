@@ -62,14 +62,7 @@ export default function MedicalProjectsPage() {
             ))}
           </div>
 
-          <div className="mt-16 text-center">
-            <Link
-              href="/projects"
-              className="rounded-xl bg-sky-900 px-8 py-4 text-white transition hover:bg-sky-800"
-            >
-              Повернутись до галереї
-            </Link>
-          </div>
+          
         </div>
       </section>
     </main>
