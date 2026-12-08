@@ -110,7 +110,7 @@ Rockfon Eclipse Installation
  
 <div className="mt-4 flex flex-col gap-3 pl-6">
   <a
-    href="/pdf/rockfon/catalogues/Rockfon-color-palette.jpg"
+    href="/pdf/rockfon/catalogues/Rockfon-color-palette.JPG"
     target="_blank"
     rel="noopener noreferrer"
     className="text-sky-900 hover:underline"
