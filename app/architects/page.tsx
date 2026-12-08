@@ -94,13 +94,20 @@ Rockfon Eclipse Installation
 </details>
  
 <details className="border-b border-slate-200 py-4">
-<summary className="cursor-pointer text-xl font-semibold text-slate-900">
-Сертифікати
-</summary>
- 
-<div className="mt-4 pl-6 text-slate-500">
-Документи будуть додані найближчим часом.
-</div>
+  <summary className="cursor-pointer text-xl font-semibold text-slate-900">
+    Сертифікати
+  </summary>
+
+  <div className="mt-4 flex flex-col gap-3 pl-6">
+    <a
+      href="/pdf/rockfon/certificates/Rockfon_Tiles_група горючості_Г1.pdf"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="text-sky-900 hover:underline"
+    >
+      Rockfon Tiles — група горючості Г1
+    </a>
+  </div>
 </details>
  
 <details className="border-b border-slate-200 py-4">
