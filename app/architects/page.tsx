@@ -141,11 +141,64 @@ Rockfon Eclipse Installation
  
 <details className="border-b border-slate-200 py-4">
 <summary className="cursor-pointer text-xl font-semibold text-slate-900">
-Технічні листи
+  Технічні листи
 </summary>
- 
-<div className="mt-4 pl-6 text-slate-500">
-  Документи будуть додані найближчим часом.
+
+<div className="mt-4 flex flex-col gap-3 pl-6">
+  <a
+    href="/pdf/kraft/technical/kraft-presentation-kraft-mesh-ua.pdf"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="text-sky-900 hover:underline"
+  >
+    KRAFT Mesh
+  </a>
+  
+
+  <a
+    href="/pdf/kraft/technical/kraft-presentation-louvre-open-cell-ua.pdf"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="text-sky-900 hover:underline"
+  >
+    KRAFT Louvre Open Cell
+  </a>
+
+  <a
+    href="/pdf/kraft/technical/kraft-presentation-pyramid-open-cell-ua.pdf"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="text-sky-900 hover:underline"
+  >
+    KRAFT Pyramid Open Cell
+  </a>
+
+  <a
+    href="/pdf/kraft/technical/kraft-product-sheet-t-profiles-nova-fortis-ua.pdf"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="text-sky-900 hover:underline"
+  >
+    KRAFT Nova / Fortis
+  </a>
+
+  <a
+    href="/pdf/kraft/technical/kraft-technical-specification-clip-in-ua.pdf"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="text-sky-900 hover:underline"
+  >
+    KRAFT Clip-In
+  </a>
+
+  <a
+    href="/pdf/kraft/technical/tehpasport_led_ua.pdf"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="text-sky-900 hover:underline"
+  >
+    KRAFT LED Technical Passport
+  </a>
 </div>
 </details>
  
@@ -252,6 +305,23 @@ KRAFT Plate Baffle
   >
     KRAFT LED Certificate
   </a>
+  <a
+  href="/pdf/kraft/certificates/protocol_led.pdf"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="text-sky-900 hover:underline"
+>
+  LED Protocol
+</a>
+
+<a
+  href="/pdf/kraft/certificates/protocol_potolki.pdf"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="text-sky-900 hover:underline"
+>
+  Ceiling Protocol
+</a>
 
   <a
     href="/pdf/kraft/certificates/kraft-metalevih-certificate.pdf"
