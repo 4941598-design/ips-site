@@ -31,7 +31,11 @@ export default function Header() {
           <a href="/brands" className="hover:text-sky-700">
             Бренди
           </a>
-<a href="/architects" className="hover:text-sky-700">
+<a
+  href="/architects"
+  className="py-3"
+  onClick={() => setMenuOpen(false)}
+>
   Проєктантам
 </a>
           
