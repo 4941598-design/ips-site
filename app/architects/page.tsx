@@ -405,14 +405,102 @@ KRAFT Plate Baffle
     </details>
 <div className="h-6" />
     <details className="border-b border-slate-200 py-4">
-      <summary className="cursor-pointer text-xl font-semibold text-slate-900">
-        Сертифікати
-      </summary>
+  <summary className="cursor-pointer text-xl font-semibold text-slate-900">
+    Сертифікати
+  </summary>
 
-      <div className="mt-4 pl-6 text-slate-500">
-        Документи будуть додані найближчим часом.
-      </div>
-    </details>
+  <div className="mt-4 flex flex-col gap-3 pl-6">
+    <a
+      href="/pdf/Knauf Ceiling Solutions/certificates/EN - ISO 2023.pdf"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="text-sky-900 hover:underline"
+    >
+      ISO 2023
+    </a>
+
+    <a
+      href="/pdf/Knauf Ceiling Solutions/certificates/KCS - Basic Coreline Laminated.pdf"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="text-sky-900 hover:underline"
+    >
+      Basic Coreline Laminated
+    </a>
+
+    <a
+      href="/pdf/Knauf Ceiling Solutions/certificates/KCS - Danoline Knauf Design.pdf"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="text-sky-900 hover:underline"
+    >
+      Danoline Knauf Design
+    </a>
+
+    <a
+      href="/pdf/Knauf Ceiling Solutions/certificates/KCS - Grid.pdf"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="text-sky-900 hover:underline"
+    >
+      Grid
+    </a>
+
+    <a
+      href="/pdf/Knauf Ceiling Solutions/certificates/KCS - Healthcare.pdf"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="text-sky-900 hover:underline"
+    >
+      Healthcare
+    </a>
+
+    <a
+      href="/pdf/Knauf Ceiling Solutions/certificates/KCS - Metal.pdf"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="text-sky-900 hover:underline"
+    >
+      Metal
+    </a>
+
+    <a
+      href="/pdf/Knauf Ceiling Solutions/certificates/KCS - Soft.pdf"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="text-sky-900 hover:underline"
+    >
+      Soft
+    </a>
+
+    <a
+      href="/pdf/Knauf Ceiling Solutions/certificates/KCS - Гігієна - Mediguard.pdf"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="text-sky-900 hover:underline"
+    >
+      Mediguard Hygienic
+    </a>
+
+    <a
+      href="/pdf/Knauf Ceiling Solutions/certificates/KCS Сертифікація 20.04.2021.pdf"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="text-sky-900 hover:underline"
+    >
+      Сертифікація 2021
+    </a>
+
+    <a
+      href="/pdf/Knauf Ceiling Solutions/certificates/KCS_Гігієна_Grid_&_Accessories.pdf"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="text-sky-900 hover:underline"
+    >
+      Grid & Accessories Hygienic
+    </a>
+  </div>
+</details>
 <div className="h-6" />
     <details className="border-b border-slate-200 py-4">
       <summary className="cursor-pointer text-xl font-semibold text-slate-900">
@@ -472,14 +560,30 @@ KRAFT Plate Baffle
     </details>
 <div className="h-6" />
     <details className="border-b border-slate-200 py-4">
-      <summary className="cursor-pointer text-xl font-semibold text-slate-900">
-        Сертифікати
-      </summary>
+  <summary className="cursor-pointer text-xl font-semibold text-slate-900">
+    Сертифікати
+  </summary>
 
-      <div className="mt-4 pl-6 text-slate-500">
-        Документи будуть додані найближчим часом.
-      </div>
-    </details>
+  <div className="mt-4 flex flex-col gap-3 pl-6">
+    <a
+      href="/pdf/Heradesign/certificates/KCS - Гігієна - Heradesign.pdf"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="text-sky-900 hover:underline"
+    >
+      HERADESIGN Hygienic Certificate
+    </a>
+
+    <a
+      href="/pdf/Heradesign/certificates/Протокол_горючість_Heradesign.pdf"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="text-sky-900 hover:underline"
+    >
+      HERADESIGN Fire Test Protocol
+    </a>
+  </div>
+</details>
 <div className="h-6" />
     <details className="border-b border-slate-200 py-4">
       <summary className="cursor-pointer text-xl font-semibold text-slate-900">
