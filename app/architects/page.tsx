@@ -471,15 +471,21 @@ KRAFT Plate Baffle
     </details>
 <div className="h-6" />
     <details className="border-b border-slate-200 py-4">
-      <summary className="cursor-pointer text-xl font-semibold text-slate-900">
-        Інструкції монтажу
-      </summary>
+  <summary className="cursor-pointer text-xl font-semibold text-slate-900">
+    Інструкції монтажу
+  </summary>
 
-      <div className="mt-4 pl-6 text-slate-500">
-        Документи будуть додані найближчим часом.
-      </div>
-      
-    </details>
+  <div className="mt-4 flex flex-col gap-3 pl-6">
+    <a
+      href="/pdf/Knauf Ceiling Solutions/installation/BR_Knauf-Ceiling-Solutions_Installation.pdf"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="text-sky-900 hover:underline"
+    >
+      Knauf Ceiling Solutions Installation Manual
+    </a>
+  </div>
+</details>
 <div className="h-6" />
     <details className="border-b border-slate-200 py-4">
   <summary className="cursor-pointer text-xl font-semibold text-slate-900">
@@ -628,12 +634,19 @@ KRAFT Plate Baffle
 <div className="h-6" />
     <details className="border-b border-slate-200 py-4">
       <summary className="cursor-pointer text-xl font-semibold text-slate-900">
-        Інструкції монтажу
-      </summary>
+  Інструкції монтажу
+</summary>
 
-      <div className="mt-4 pl-6 text-slate-500">
-        Документи будуть додані найближчим часом.
-      </div>
+<div className="mt-4 flex flex-col gap-3 pl-6">
+  <a
+    href="/pdf/Heradesign/installation/Knauf_Ceilings_HERADESIGN_Installation-Manual_Short-version_EN.pdf"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="text-sky-900 hover:underline"
+  >
+    HERADESIGN Installation Manual
+  </a>
+</div>
     </details>
 <div className="h-6" />
     <details className="border-b border-slate-200 py-4">
