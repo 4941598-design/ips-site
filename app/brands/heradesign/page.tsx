@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BrandProductButtons from "../../components/BrandProductButtons";
 
 export const metadata: Metadata = {
   title: "Heradesign – деревоволокнисті акустичні панелі | IPS",
@@ -44,6 +45,8 @@ export default function HeradesignPage() {
           освітніх закладів, спортивних арен, ресторанів, концертних
           залів та громадських просторів будь-якої складності.
         </p>
+
+        <BrandProductButtons brand="heradesign" />
 
         <h2 className="mt-16 text-3xl font-bold text-slate-900">
           Про бренд та унікальну технологію виробництва

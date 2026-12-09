@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BrandProductButtons from "../../components/BrandProductButtons";
 
 export const metadata: Metadata = {
   title: "KRAFT – металеві стельові системи та архітектурні рішення | IPS",
@@ -46,6 +47,8 @@ export default function KraftPage() {
           безпосередньо із заводу для комерційних, громадських та промислових
           об'єктів будь-якого масштабу.
         </p>
+
+        <BrandProductButtons brand="kraft" />
 
         <h2 className="mt-16 text-3xl font-bold text-slate-900">
           Про бренд та масштаби виробництва

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BrandProductButtons from "../../components/BrandProductButtons";
 
 export const metadata: Metadata = {
   title: "Rockfon – акустичні стелі та рішення з кам'яної вати | IPS",
@@ -42,6 +43,8 @@ export default function RockfonPage() {
           для комерційних, громадських, освітніх, медичних та житлових
           приміщень.
         </p>
+
+        <BrandProductButtons brand="rockfon" />
 
         <p className="mt-6 text-lg leading-8 text-slate-700">
           Rockfon має данське походження та пов'язаний з історією розвитку

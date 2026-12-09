@@ -13,7 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/brands",
 
     "/brands/heradesign",
-"/brands/KCS-Heradesign-produkts",
+"/brands/heradesign-products",
     "/brands/rockfon",
     "/brands/rockfon-products",
 
@@ -23,40 +23,40 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/brands/knauf",
     "/brands/knauf-products",
 
-    "/products/cleanspace-essential",
+    "/brands/rockfon-products/cleanspace-essential",
 
-    "/products/rockfon-sonar",
-    "/products/rockfon-eclipse",
-    "/products/rockfon-eclipse-colour",
-    "/products/rockfon-contour",
-    "/products/rockfon-industrial",
-    "/products/rockfon-color-all",
-    "/products/rockfon-blanka-db",
+    "/brands/rockfon-products/rockfon-sonar",
+    "/brands/rockfon-products/rockfon-eclipse",
+    "/brands/rockfon-products/rockfon-eclipse-colour",
+    "/brands/rockfon-products/rockfon-contour",
+    "/brands/rockfon-products/rockfon-industrial",
+    "/brands/rockfon-products/rockfon-color-all",
+    "/brands/rockfon-products/rockfon-blanka-db",
 
-    "/products/kraft-fortis",
-    "/products/kraft-nova",
-    "/products/kraft-clip-in",
-    "/products/kraft-cube-rail",
-    "/products/kraft-grilyato-classic",
-    "/products/kraft-grilyato-glk",
-    "/products/kraft-grilyato-pyramid",
-    "/products/kraft-led",
-    "/products/kraft-mesh",
-    "/products/kraft-metal-ceiling-panels",
-    "/products/kraft-plate-baffle",
+    "/brands/kraft-products/kraft-fortis",
+    "/brands/kraft-products/kraft-nova",
+    "/brands/kraft-products/kraft-clip-in",
+    "/brands/kraft-products/kraft-cube-rail",
+    "/brands/kraft-products/kraft-grilyato-classic",
+    "/brands/kraft-products/kraft-grilyato-glk",
+    "/brands/kraft-products/kraft-grilyato-pyramid",
+    "/brands/kraft-products/kraft-led",
+    "/brands/kraft-products/kraft-mesh",
+    "/brands/kraft-products/kraft-metal-ceiling-panels",
+    "/brands/kraft-products/kraft-plate-baffle",
 
-    "/products/Armstrong-Plain",
-    "/products/Armstrong-Plain-Tegulars",
-    "/products/Armstrong-Retail",
-    "/products/Armstrong-Sahara-Tegular",
+    "/brands/knauf-products/Armstrong-Plain",
+    "/brands/knauf-products/Armstrong-Plain-Tegulars",
+    "/brands/knauf-products/Armstrong-Retail",
+    "/brands/knauf-products/Armstrong-Sahara-Tegular",
 
-    "/products/Thermatex-Feinstratos-Tegular",
+    "/brands/knauf-products/Thermatex-Feinstratos-Tegular",
 
-    "/products/KCS-AMF-ECOMIN-Filigran",
-    "/products/KCS-AMF-Ecomin-Orbit",
-    "/products/KCS-AMF-Ecomin-Planet",
-    "/products/KCS-AMF-Hygena-Plain",
-    "/products/KCS-AMF-Thermatex-Antaris",
+    "/brands/knauf-products/KCS-AMF-ECOMIN-Filigran",
+    "/brands/knauf-products/KCS-AMF-Ecomin-Orbit",
+    "/brands/knauf-products/KCS-AMF-Ecomin-Planet",
+    "/brands/knauf-products/KCS-AMF-Hygena-Plain",
+    "/brands/knauf-products/KCS-AMF-Thermatex-Antaris",
     "/projects/medical",
 "/projects/offices",
 "/projects/education",
@@ -72,7 +72,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority:
       route === ""
         ? 1.0
-        : route.startsWith("/products/")
+        : /^\/brands\/[^/]+-products\/[^/]+$/.test(route)
         ? 0.9
         : route.startsWith("/brands/")
         ? 0.8

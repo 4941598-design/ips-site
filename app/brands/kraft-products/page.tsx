@@ -37,57 +37,57 @@ const products = [
   {
     name: "KRAFT Clip-In",
     image: "/images/products/kraft/clip-in/KRAFT-Clip-In-1.jpg",
-    link: "/products/kraft-clip-in",
+    link: "/brands/kraft-products/kraft-clip-in",
   },
   {
     name: "KRAFT Кубоподібна рейка",
     image: "/images/products/kraft/cube-rail/cube.jpg",
-    link: "/products/kraft-cube-rail",
+    link: "/brands/kraft-products/kraft-cube-rail",
   },
   {
     name: "KRAFT Fortis",
     image: "/images/products/kraft/fortis/fortis.jpg",
-    link: "/products/kraft-fortis",
+    link: "/brands/kraft-products/kraft-fortis",
   },
   {
     name: "KRAFT Nova",
     image: "/images/products/kraft/nova/nova.jpg",
-    link: "/products/kraft-nova",
+    link: "/brands/kraft-products/kraft-nova",
   },
   {
     name: "KRAFT Grilyato Classic",
     image: "/images/products/kraft/grilyato-classic/grilyato-classic.jpg",
-    link: "/products/kraft-grilyato-classic",
+    link: "/brands/kraft-products/kraft-grilyato-classic",
   },
   {
     name: "KRAFT Grilyato GLK",
     image: "/images/products/kraft/grilyato-glk/grilyato-glk-1.jpg",
-    link: "/products/kraft-grilyato-glk",
+    link: "/brands/kraft-products/kraft-grilyato-glk",
   },
   {
     name: "KRAFT Grilyato Pyramid",
     image: "/images/products/kraft/grilyato-pyramid/grilyato-pyramid.jpg",
-    link: "/products/kraft-grilyato-pyramid",
+    link: "/brands/kraft-products/kraft-grilyato-pyramid",
   },
   {
     name: "KRAFT LED",
     image: "/images/products/kraft/led/t-led.jpg",
-    link: "/products/kraft-led",
+    link: "/brands/kraft-products/kraft-led",
   },
   {
     name: "KRAFT Mesh",
     image: "/images/products/kraft/mesh/mesh.jpg",
-    link: "/products/kraft-mesh",
+    link: "/brands/kraft-products/kraft-mesh",
   },
   {
     name: "KRAFT Metal Ceiling Panels",
     image: "/images/products/kraft/metal-ceiling-panels/panels.jpg",
-    link: "/products/kraft-metal-ceiling-panels",
+    link: "/brands/kraft-products/kraft-metal-ceiling-panels",
   },
   {
     name: "KRAFT Пластинчаста рейка",
     image: "/images/products/kraft/plate-baffle/plate-baffle.jpg",
-    link: "/products/kraft-plate-baffle",
+    link: "/brands/kraft-products/kraft-plate-baffle",
   },
 ];
 

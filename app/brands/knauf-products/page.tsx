@@ -34,51 +34,51 @@ export default function KnaufProductsPage() {
   {
   name: "Armstrong Plain Board",
   image: "/images/products/knauf/Armstrong-Plain/Armstrong-Plain.jpg",
-  href: "/products/Armstrong-Plain",
+  href: "/brands/knauf-products/Armstrong-Plain",
 },
 {
   name: "Armstrong Plain Tegular 15/24",
   image: "/images/products/knauf/Armstrong-Plain-Tegulars/Armstrong-Plain-Tegulars.jpg",
-  href: "/products/Armstrong-Plain-Tegulars",
+  href: "/brands/knauf-products/Armstrong-Plain-Tegulars",
 },
   {
     name: "Armstrong Retail",
     image: "/images/products/knauf/Armstrong-Retail/Armstrong-Retail.jpg",
-    href: "/products/Armstrong-Retail",
+    href: "/brands/knauf-products/Armstrong-Retail",
   },
   {
     name: "Armstrong Sahara Tegular",
     image: "/images/products/knauf/Armstrong-Sahara-Tegular/Armstrong-Sahara-Tegular.jpg",
-    href: "/products/Armstrong-Sahara-Tegular",
+    href: "/brands/knauf-products/Armstrong-Sahara-Tegular",
   },
   {
     name: "KCS AMF Ecomin Filigran",
     image: "/images/products/knauf/KCS-AMF-ECOMIN-Filigran/KCS-AMF-ECOMIN-Filigran.jpg",
-    href: "/products/KCS-AMF-ECOMIN-Filigran",
+    href: "/brands/knauf-products/KCS-AMF-ECOMIN-Filigran",
   },
   {
     name: "KCS AMF Ecomin Orbit",
     image: "/images/products/knauf/KCS-AMF-Ecomin-Orbit/KCS-AMF-Ecomin-Orbit.jpg",
-    href: "/products/KCS-AMF-Ecomin-Orbit",
+    href: "/brands/knauf-products/KCS-AMF-Ecomin-Orbit",
   },
   {
     name: "KCS AMF Ecomin Planet",
     image: "/images/products/knauf/KCS-AMF-Ecomin-Planet/KCS-AMF-Ecomin-Planet.jpg",
-    href: "/products/KCS-AMF-Ecomin-Planet",
+    href: "/brands/knauf-products/KCS-AMF-Ecomin-Planet",
   },
   {
     name: "KCS AMF Hygena Plain",
     image: "/images/products/knauf/KCS-AMF-Hygena-Plainу/KCS-AMF-Hygena-Plainу.jpg",
-    href: "/products/KCS-AMF-Hygena-Plain",
+    href: "/brands/knauf-products/KCS-AMF-Hygena-Plain",
   },
   {
     name: "KCS AMF Thermatex Antaris",
     image: "/images/products/knauf/KCS-AMF-Thermatex-Antaris/KCS-AMF-Thermatex-Antaris.jpg",
-    href: "/products/KCS-AMF-Thermatex-Antaris",
+    href: "/brands/knauf-products/KCS-AMF-Thermatex-Antaris",
   },
   {
   name: "THERMATEX Feinstratos Tegular",
-  href: "/products/Thermatex-Feinstratos-Tegular",
+  href: "/brands/knauf-products/Thermatex-Feinstratos-Tegular",
   image:
     "/images/products/knauf/Armstrong-Plain-Tegulars/Armstrong-Plain-Tegulars.jpg",
   description:

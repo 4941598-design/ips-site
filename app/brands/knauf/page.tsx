@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BrandProductButtons from "../../components/BrandProductButtons";
 
 export const metadata: Metadata = {
   title: "Knauf Ceiling Solutions – стельові системи та акустичні рішення | IPS",
@@ -38,6 +39,8 @@ export default function KnaufPage() {
         <p className="mt-10 text-lg leading-8 text-slate-700">
           Компанія <strong>Knauf Ceiling Solutions</strong> — світовий лідер у виробництві підвісних стельових і настінних систем, створений у результаті стратегічного об’єднання двох легендарних брендів галузі — Knauf AMF та Armstrong Ceiling Solutions. Як офіційний партнер Knauf Ceiling Solutions в Україні, ми забезпечуємо пряме постачання сертифікованих стель і комплектуючих для комерційних, громадських, медичних та промислових об’єктів будь-якої складності.
         </p>
+
+        <BrandProductButtons brand="knauf" />
 
         <h2 className="mt-16 text-3xl font-bold text-slate-900">
           Про бренд та глобальні стандарти виробництва

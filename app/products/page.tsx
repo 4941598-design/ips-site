@@ -3,47 +3,47 @@ export default function ProductsPage() {
   {
     name: "Rockfon Sonar",
     category: "Акустичні стелі",
-    href: "/products/rockfon-sonar",
+    href: "/brands/rockfon-products/rockfon-sonar",
   },
   {
     name: "Rockfon MediCare",
     category: "Медичні стелі",
-    href: "/products/rockfon-medicare",
+    href: "/brands/rockfon-products/rockfon-medicare",
   },
   {
     name: "Rockfon Eclipse",
     category: "Архітектурна акустика",
-    href: "/products/rockfon-eclipse",
+    href: "/brands/rockfon-products/rockfon-eclipse",
   },
   {
     name: "Rockfon Eclipse Colour",
     category: "Кольорові акустичні рішення",
-    href: "/products/rockfon-eclipse-colour",
+    href: "/brands/rockfon-products/rockfon-eclipse-colour",
   },
   {
     name: "Rockfon Industrial",
     category: "Промислові стелі",
-    href: "/products/rockfon-industrial",
+    href: "/brands/rockfon-products/rockfon-industrial",
   },
   {
     name: "Rockfon Contour",
     category: "Акустичні острови",
-    href: "/products/rockfon-contour",
+    href: "/brands/rockfon-products/rockfon-contour",
   },
   {
     name: "Rockfon Color-All",
     category: "Кольорові акустичні стелі",
-    href: "/products/rockfon-color-all",
+    href: "/brands/rockfon-products/rockfon-color-all",
   },
   {
     name: "Rockfon Blanka DB",
     category: "Акустичні стелі преміум-класу",
-    href: "/products/rockfon-blanka-db",
+    href: "/brands/rockfon-products/rockfon-blanka-db",
   },
   {
     name: "CleanSpace Essential",
     category: "Гігієнічні стелі",
-    href: "/products/cleanspace-essential",
+    href: "/brands/rockfon-products/cleanspace-essential",
   },
   {
   name: "Heradesign",
@@ -53,57 +53,57 @@ export default function ProductsPage() {
   {
     name: "KRAFT Clip-In",
     category: "Металеві стелі",
-    href: "/products/kraft-clip-in",
+    href: "/brands/kraft-products/kraft-clip-in",
   },
   {
     name: "KRAFT Cube Rail",
     category: "Кубоподібна рейка",
-    href: "/products/kraft-cube-rail",
+    href: "/brands/kraft-products/kraft-cube-rail",
   },
   {
     name: "KRAFT Fortis",
     category: "Підвісна система",
-    href: "/products/kraft-fortis",
+    href: "/brands/kraft-products/kraft-fortis",
   },
   {
     name: "KRAFT Nova",
     category: "Підвісна система",
-    href: "/products/kraft-nova",
+    href: "/brands/kraft-products/kraft-nova",
   },
   {
     name: "KRAFT Grilyato Classic",
     category: "Стеля Грильято",
-    href: "/products/kraft-grilyato-classic",
+    href: "/brands/kraft-products/kraft-grilyato-classic",
   },
   {
     name: "KRAFT Grilyato GLK",
     category: "Стеля Грильято",
-    href: "/products/kraft-grilyato-glk",
+    href: "/brands/kraft-products/kraft-grilyato-glk",
   },
   {
     name: "KRAFT Grilyato Pyramid",
     category: "Стеля Грильято",
-    href: "/products/kraft-grilyato-pyramid",
+    href: "/brands/kraft-products/kraft-grilyato-pyramid",
   },
   {
     name: "KRAFT LED",
     category: "Світлові профілі",
-    href: "/products/kraft-led",
+    href: "/brands/kraft-products/kraft-led",
   },
   {
     name: "KRAFT Mesh",
     category: "Архітектурна металева сітка",
-    href: "/products/kraft-mesh",
+    href: "/brands/kraft-products/kraft-mesh",
   },
   {
     name: "KRAFT Metal Ceiling Panels",
     category: "Металеві стельові панелі",
-    href: "/products/kraft-metal-ceiling-panels",
+    href: "/brands/kraft-products/kraft-metal-ceiling-panels",
   },
   {
     name: "KRAFT Plate Baffle",
     category: "Вертикальні акустичні панелі",
-    href: "/products/kraft-plate-baffle",
+    href: "/brands/kraft-products/kraft-plate-baffle",
   },
 ];
 

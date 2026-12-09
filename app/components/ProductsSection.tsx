@@ -10,13 +10,13 @@ export default function ProductsSection() {
   name: "Heradesign",
   type: "Панелі з деревного волокна",
   color: "bg-rose-100",
-  link: "/brands/KCS-Heradesign-produkts",
+  link: "/brands/heradesign-products",
 },
   {
   name: "Clip-In",
   type: "Металеві стельові системи",
   color: "bg-violet-100",
-  link: "/products/kraft-clip-in",
+  link: "/brands/kraft-products/kraft-clip-in",
 },
   {
   name: "Knauf CEILING Solutions",
@@ -34,7 +34,7 @@ export default function ProductsSection() {
   name: "Освітлення LED",
   type: "Інтегровані світлові рішення",
   color: "bg-yellow-100",
-  link: "/products/kraft-led",
+  link: "/brands/kraft-products/kraft-led",
 },
 ];
 

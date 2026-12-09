@@ -39,7 +39,7 @@ export default function RockfonSonarPage() {
         <section className="py-6">
   <div className="mx-auto max-w-6xl px-6">
     <a
-      href="/products"
+      href="/brands/rockfon-products"
       className="text-sky-700 hover:text-sky-900 font-medium"
     >
       ← Повернутися до каталогу
@@ -135,21 +135,21 @@ export default function RockfonSonarPage() {
 
     <div className="mt-8 grid gap-4 md:grid-cols-3">
       <a
-        href="/products/rockfon-medicare"
+        href="/brands/rockfon-products/rockfon-medicare"
         className="rounded-xl border p-4 hover:bg-slate-100"
       >
         Rockfon MediCare
       </a>
 
       <a
-        href="/products/rockfon-eclipse"
+        href="/brands/rockfon-products/rockfon-eclipse"
         className="rounded-xl border p-4 hover:bg-slate-100"
       >
         Rockfon Eclipse
       </a>
 
       <a
-        href="/products/rockfon-industrial"
+        href="/brands/rockfon-products/rockfon-industrial"
         className="rounded-xl border p-4 hover:bg-slate-100"
       >
         Rockfon Industrial
