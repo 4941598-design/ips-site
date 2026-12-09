@@ -13,13 +13,13 @@ const images = [
   { src: "/images/projects/offices/offices_03.jpg", alt: "Переговорна кімната" },
   { src: "/images/projects/offices/offices_04.jpg", alt: "Офісний простір" },
   { src: "/images/projects/offices/office_05.jpg", alt: "Зона відпочинку офісу" },
-  { src: "/images/projects/offices/office_06.jpg", alt: "Сучасний інтер'єр офісу" },
-  { src: "/images/projects/offices/office_07.jpg", alt: "Open space офіс" },
-  { src: "/images/projects/offices/office_08.jpg", alt: "Стельові рішення IPS" },
-  { src: "/images/projects/offices/office_09.jpg", alt: "Освітлення та стеля" },
-  { src: "/images/projects/offices/office_10.jpg", alt: "Офісна зона" },
+  { src: "/images/projects/offices/office_06.JPG", alt: "Сучасний інтер'єр офісу" },
+  { src: "/images/projects/offices/office_07.JPG", alt: "Open space офіс" },
+  { src: "/images/projects/offices/office_08.JPG", alt: "Стельові рішення IPS" },
+  { src: "/images/projects/offices/office_09.JPG", alt: "Освітлення та стеля" },
+  { src: "/images/projects/offices/office_10.JPG", alt: "Офісна зона" },
   { src: "/images/projects/offices/office_11.jpg", alt: "Акустичні рішення в офісі" },
-  { src: "/images/projects/offices/office_12.jpg", alt: "Сучасний корпоративний простір" },
+  { src: "/images/projects/offices/office_12.JPG", alt: "Сучасний корпоративний простір" },
 ];
 
 export default function OfficesProjectsPage() {

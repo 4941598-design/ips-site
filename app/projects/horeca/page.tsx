@@ -9,31 +9,31 @@ export const metadata: Metadata = {
 
 const images = [
   {
-    src: "/images/projects/horeca/horeca_01.jpg",
+    src: "/images/projects/horeca/horeca_01.JPG",
     alt: "Стельові рішення у ресторані",
   },
   {
-    src: "/images/projects/horeca/horeca_02.jpg",
+    src: "/images/projects/horeca/horeca_02.JPG",
     alt: "Дизайн стелі у кафе",
   },
   {
-    src: "/images/projects/horeca/horeca_03.jpg",
+    src: "/images/projects/horeca/horeca_03.JPG",
     alt: "Сучасний ресторанний простір",
   },
   {
-    src: "/images/projects/horeca/horeca_04.jpg",
+    src: "/images/projects/horeca/horeca_04.JPG",
     alt: "Інтер'єр ресторану з акустичними рішеннями",
   },
   {
-    src: "/images/projects/horeca/horeca_05.jpg",
+    src: "/images/projects/horeca/horeca_05.JPG",
     alt: "Декоративна стеля у закладі HoReCa",
   },
   {
-    src: "/images/projects/horeca/horeca_06.jpg",
+    src: "/images/projects/horeca/horeca_06.JPG",
     alt: "Освітлення та стельова система ресторану",
   },
   {
-    src: "/images/projects/horeca/horeca_07.jpg",
+    src: "/images/projects/horeca/horeca_07.JPG",
     alt: "Комерційний простір із сучасною стелею",
   },
 ];
