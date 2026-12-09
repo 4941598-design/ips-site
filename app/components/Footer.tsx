@@ -1,8 +1,8 @@
 export default function Footer() {
   return (
-    <footer className="bg-slate-900 py-3">
-      <div className="mx-auto max-w-8xl px-6">
-        <p className="text-center text-sm text-slate-400">
+    <footer className="bg-slate-900 py-6">
+      <div className="mx-auto max-w-7xl px-6">
+        <p className="text-center text-sm leading-7 text-slate-400">
           Rockfon • HERADESIGN® • Knauf Ceiling Solutions • KRAFT • Clip-In • LED освітлення •
           <a
             href="mailto:ips@buddecor.com.ua"

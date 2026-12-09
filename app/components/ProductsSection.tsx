@@ -39,29 +39,29 @@ export default function ProductsSection() {
 ];
 
   return (
-    <section className="bg-slate-50 py-24">
-      <div className="mx-auto max-w-screen-2xl px-6">
-        <h2 className="text-center text-5xl font-bold text-sky-900">
+    <section className="bg-white py-16 lg:py-24">
+      <div className="mx-auto max-w-7xl px-6">
+        <h2 className="text-center text-4xl font-bold text-sky-900 lg:text-5xl">
           Каталог продукції
         </h2>
 
-        <p className="mx-auto mt-4 max-w-3xl text-center text-lg text-slate-600 relative left-100">
+        <p className="mx-auto mt-4 max-w-3xl text-center text-lg text-slate-600">
   Найпопулярніші системи для акустики,
   <br />
   освітлення та стелі
 </p>
 
-        <div className="mt-14 flex justify-center">
-          <div className="grid gap-8 md:grid-cols-2 xl:grid-cols-3">
+        <div className="mx-auto mt-14 max-w-6xl">
+          <div className="grid gap-6 sm:grid-cols-2 xl:grid-cols-3 lg:gap-8">
             {products.map((product) => (
               <a
   href={product.link}
                 key={product.name}
-                className="group flex h-[140px] w-[380px] flex-col items-center justify-center rounded-3xl border border-slate-200 bg-gradient-to-br from-white to-slate-50 p-8 text-center shadow-md transition-all duration-300 hover:-translate-y-2 hover:scale-[1.03] hover:border-sky-300 hover:shadow-2xl active:translate-y-1 active:shadow-md"
+                className="group flex min-h-[140px] w-full flex-col items-center justify-center rounded-3xl border border-slate-200 bg-gradient-to-br from-white to-slate-50 p-8 text-center shadow-md transition-all duration-300 hover:-translate-y-2 hover:scale-[1.03] hover:border-sky-300 hover:shadow-2xl active:translate-y-1 active:shadow-md"
               >
                 
 
-                <h3 className="text-3xl font-bold text-sky-900 transition-colors duration-300 group-hover:text-sky-700">
+                <h3 className="text-2xl font-bold text-sky-900 transition lg:text-3xl-colors duration-300 group-hover:text-sky-700">
                   {product.name}
                 </h3>
 

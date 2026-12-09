@@ -19,7 +19,7 @@ export default function KraftClipInPage() {
             </p>
           </div>
 
-          <div className="grid gap-12 lg:grid-cols-[500px_1fr] lg:items-start">
+          <div className="grid gap-12 *:min-w-0 lg:grid-cols-[500px_1fr] lg:items-start">
             <div>
               <img
                 src="/images/products/kraft/clip-in/KRAFT-Clip-In-1.jpg"

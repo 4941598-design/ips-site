@@ -36,9 +36,9 @@ export default function SolutionsSection() {
   
 
   return (
-    <section className="bg-slate-50 pt-32 pb-24">
-      <div className="mx-auto max-w-screen-2xl px-6">
-        <h2 className="text-center text-5xl font-bold text-sky-900">
+    <section className="bg-slate-50 py-16 lg:py-24">
+      <div className="mx-auto max-w-7xl px-6">
+        <h2 className="text-center text-4xl font-bold text-sky-900 lg:text-5xl">
           Професійні рішення
         </h2>
 
@@ -60,15 +60,15 @@ export default function SolutionsSection() {
               />
 
               <div className="absolute inset-0 flex items-center justify-center bg-black/10 transition-all duration-300 hover:bg-black/20">
-                <h3 className="px-4 text-center text-3xl font-bold text-white drop-shadow-lg">
+                <h3 className="px-4 text-center text-2xl font-bold text-white drop-shadow-lg lg:text-3xl">
                   {solution.title}
                 </h3>
               </div>
             </Link>
           ))}
         </div>
-        <section className="pt-20 pb-10 bg-white">
-  <div className="mx-auto mt-16 flex justify-center">
+        <div className="mt-16 lg:mt-24">
+  <div className="flex justify-center">
   <div className="mx-auto max-w-3xl text-center">
     <h2 className="mx-auto max-w-3xl text-center text-3xl font-bold text-sky-900">
       Стельові системи та акустичні рішення
@@ -86,7 +86,7 @@ export default function SolutionsSection() {
 
   </div>
   </div>
-</section>
+</div>
       </div>
     </section>
   );

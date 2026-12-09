@@ -61,7 +61,7 @@ export default function ArmstrongRetailPage() {
             </p>
           </div>
 
-          <div className="grid gap-12 lg:grid-cols-[500px_1fr] lg:items-start">
+          <div className="grid gap-12 *:min-w-0 lg:grid-cols-[500px_1fr] lg:items-start">
             <div>
               <Image
                 src="/images/products/knauf/Armstrong-Retail/Armstrong-Retail.jpg"
@@ -111,18 +111,18 @@ export default function ArmstrongRetailPage() {
                   Технічні характеристики
                 </h2>
 
-                <div className="overflow-hidden rounded-3xl border border-slate-200">
-                  <table className="w-full">
+                <div className="overflow-x-auto rounded-3xl border border-slate-200">
+                  <table className="w-full break-words">
                     <tbody>
                       {specifications.map(([label, value]) => (
                         <tr
                           key={label}
                           className="border-b border-slate-200"
                         >
-                          <td className="w-1/3 bg-slate-50 p-4 font-medium">
+                          <td className="w-1/3 bg-slate-50 p-3 font-medium sm:p-4">
                             {label}
                           </td>
-                          <td className="p-4">{value}</td>
+                          <td className="p-3 sm:p-4">{value}</td>
                         </tr>
                       ))}
                     </tbody>

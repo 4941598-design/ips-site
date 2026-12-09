@@ -2,8 +2,8 @@ export default function ContactsPage() {
   return (
     <main className="bg-white">
       {/* Hero */}
-      <section className="bg-slate-900 py-48 text-white">
-        <div className="mx-auto max-w-4xl px-6 text-center xl:relative xl:left-96">
+      <section className="bg-slate-900 py-16 text-white lg:py-24">
+        <div className="mx-auto max-w-4xl px-6 text-center">
           <p className="text-xs font-semibold uppercase tracking-[0.35em] text-amber-400">
             IPS
           </p>
@@ -21,7 +21,7 @@ export default function ContactsPage() {
 
 
       {/* Контактна інформація */}
-      <section className="py-20">
+      <section className="px-6 py-16 lg:py-20">
   <div className="flex justify-center">
     <img
       src="/images/contacts/contact-card.jpg"
