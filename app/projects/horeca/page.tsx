@@ -25,15 +25,15 @@ const images = [
     alt: "Інтер'єр ресторану з акустичними рішеннями",
   },
   {
-    src: "/images/projects/horeca/horeca_05.JPG",
+    src: "/images/projects/horeca/horeca_05.jpg",
     alt: "Декоративна стеля у закладі HoReCa",
   },
   {
-    src: "/images/projects/horeca/horeca_06.JPG",
+    src: "/images/projects/horeca/horeca_06.jpg",
     alt: "Освітлення та стельова система ресторану",
   },
   {
-    src: "/images/projects/horeca/horeca_07.JPG",
+    src: "/images/projects/horeca/horeca_07.jpg",
     alt: "Комерційний простір із сучасною стелею",
   },
 ];
