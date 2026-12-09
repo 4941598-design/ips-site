@@ -34,42 +34,42 @@ const products = [
   {
     name: "Rockfon Sonar",
     image: "/images/products/rockfon/rockfon-sonar.jpg",
-    link: "/products/rockfon-sonar",
+    link: "/brands/rockfon-products/rockfon-sonar",
   },
   {
     name: "CleanSpace Essential",
     image: "/images/products/rockfon/cleanspace-essential.jpg",
-    link: "/products/cleanspace-essential",
+    link: "/brands/rockfon-products/cleanspace-essential",
   },
   {
     name: "Rockfon Eclipse",
     image: "/images/products/rockfon/rockfon-eclipse.jpg",
-    link: "/products/rockfon-eclipse",
+    link: "/brands/rockfon-products/rockfon-eclipse",
   },
   {
     name: "Rockfon Blanka dB",
     image: "/images/products/rockfon/rockfon-blanka-db.jpg",
-    link: "/products/rockfon-blanka-db",
+    link: "/brands/rockfon-products/rockfon-blanka-db",
   },
   {
     name: "Rockfon Eclipse Colour",
     image: "/images/products/rockfon/rockfon-eclipse-colour.jpg",
-    link: "/products/rockfon-eclipse-colour",
+    link: "/brands/rockfon-products/rockfon-eclipse-colour",
   },
   {
     name: "Rockfon Industrial",
     image: "/images/products/rockfon/rockfon-industrial.jpg",
-    link: "/products/rockfon-industrial",
+    link: "/brands/rockfon-products/rockfon-industrial",
   },
   {
     name: "Rockfon Contour",
     image: "/images/products/rockfon/rockfon-contour.jpg",
-    link: "/products/rockfon-contour",
+    link: "/brands/rockfon-products/rockfon-contour",
   },
   {
     name: "Rockfon Color-all",
     image: "/images/products/rockfon/rockfon-color-all.jpg",
-    link: "/products/rockfon-color-all",
+    link: "/brands/rockfon-products/rockfon-color-all",
   },
 ];
 
