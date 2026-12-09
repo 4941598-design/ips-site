@@ -2,6 +2,8 @@ import SolutionsSection from "./components/SolutionsSection";
 import ProductsSection from "./components/ProductsSection";
 import StatsSection from "./components/StatsSection";
 import ProjectsGallery from "./components/ProjectsGallery";
+import LeadForm from "./components/LeadForm";
+import { CONTACTS } from "./lib/contacts";
 
 export default function HomePage() {
   return (
@@ -51,7 +53,7 @@ export default function HomePage() {
 <div className="mt-10">
   <div className="flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-6">
     <a
-  href="/contacts"
+  href="#zayavka"
   className="w-full max-w-xs rounded-2xl bg-amber-500 sm:w-auto sm:min-w-[260px] sm:max-w-none px-8 py-4 text-center text-lg font-bold text-slate-900 shadow-2xl transition-all duration-300 hover:-translate-y-1 hover:bg-amber-400"
 >
   Отримати консультацію
@@ -73,6 +75,24 @@ export default function HomePage() {
       <StatsSection /> 
 <SolutionsSection /> 
 <ProductsSection />
+
+      <section id="zayavka" className="scroll-mt-24 bg-slate-900 px-6 py-16 text-white lg:py-24">
+        <div className="mx-auto grid max-w-6xl gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)] lg:items-center">
+          <div>
+            <p className="text-sm font-semibold uppercase tracking-[0.3em] text-amber-400">Безкоштовно</p>
+            <h2 className="mt-3 text-3xl font-bold lg:text-4xl">Отримайте прорахунок для вашого об&apos;єкта</h2>
+            <p className="mt-4 text-lg leading-8 text-slate-300">
+              Підберемо стельову систему, акустику та освітлення під задачу й бюджет. Відповімо протягом робочого дня.
+            </p>
+            <a href={CONTACTS.phoneHref} className="mt-6 inline-block text-2xl font-bold text-amber-400 hover:text-amber-300">
+              {CONTACTS.phoneDisplay}
+            </a>
+          </div>
+          <div className="rounded-3xl bg-white/5 p-6 ring-1 ring-white/10 sm:p-8">
+            <LeadForm dark />
+          </div>
+        </div>
+      </section>
 {/* <ProjectsGallery /> */}
     </main>
   );
