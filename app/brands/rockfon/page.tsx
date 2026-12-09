@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 };
 export default function RockfonPage() {
   return (
-    <main className="bg-white py-20 flex justify-center">
+    <main className="bg-white py-16 lg:py-20">
       <div className="mx-auto max-w-4xl px-6 text-center">
         <h1 className="text-5xl font-bold text-sky-900 lg:text-6xl">
           ROCKFON

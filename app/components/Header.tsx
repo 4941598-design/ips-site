@@ -7,19 +7,19 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur">
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-3">
+      <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-2 lg:py-3">
         <div className="flex items-center gap-4">
           <a href="/">
             <img
               src="/images/logo/ips-logo-footer.jpg"
               alt="IPS"
-              className="h-16 w-auto"
+              className="h-12 w-auto lg:h-16"
             />
           </a>
         </div>
 
         {/* Desktop menu */}
-        <nav className="hidden items-center gap-10 text-base font-medium md:flex">
+        <nav className="hidden items-center gap-6 text-base font-medium lg:flex xl:gap-10">
           <a href="/" className="hover:text-sky-700">
             Головна
           </a>
@@ -51,7 +51,7 @@ export default function Header() {
         {/* Mobile burger */}
         <button
           onClick={() => setMenuOpen(!menuOpen)}
-          className="text-3xl md:hidden"
+          className="flex h-11 w-11 items-center justify-center text-3xl lg:hidden"
           aria-label="Меню"
         >
           ☰
@@ -60,7 +60,7 @@ export default function Header() {
 
       {/* Mobile menu */}
       {menuOpen && (
-        <div className="border-t border-slate-200 bg-white md:hidden">
+        <div className="border-t border-slate-200 bg-white lg:hidden">
           <nav className="flex flex-col px-6 py-4 text-lg">
             <a
               href="/"

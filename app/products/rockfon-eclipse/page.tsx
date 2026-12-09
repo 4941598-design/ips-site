@@ -19,8 +19,8 @@ export default function RockfonEclipsePage() {
   return (
     <main className="bg-white">
       {/* Hero */}
-      <section className="bg-slate-900 py-48 text-white">
-        <div className="mx-auto max-w-4xl px-6 text-center xl:relative xl:left-96">
+      <section className="bg-slate-900 py-16 text-white lg:py-24">
+        <div className="mx-auto max-w-4xl px-6 text-center">
           <p className="text-xs font-semibold uppercase tracking-[0.35em] text-amber-400">
             ROCKFON
           </p>
@@ -29,7 +29,7 @@ export default function RockfonEclipsePage() {
             Rockfon Eclipse
           </h1>
 
-          <p className="mx-auto max-w-4xl px-6 text-center xl:relative xl:left-0">
+          <p className="mx-auto max-w-4xl px-6 text-center">
             Безкаркасний акустичний острів для сучасних просторів.
           </p>
         </div>

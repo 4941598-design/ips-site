@@ -4,8 +4,8 @@ export default function ProjectsPage() {
   return (
     <main className="bg-white">
       {/* Hero */}
-      <section className="bg-slate-900 py-32 text-white">
-        <div className="mx-auto max-w-4xl px-6 text-center xl:relative xl:left-96">
+      <section className="bg-slate-900 py-16 text-white lg:py-24">
+        <div className="mx-auto max-w-4xl px-6 text-center">
           <div className="flex flex-col items-center text-center">
             <p className="text-xs font-semibold uppercase tracking-[0.35em] text-amber-400">
               НАПРЯМКИ ЗАСТОСУВАННЯ
@@ -24,7 +24,7 @@ export default function ProjectsPage() {
       </section>
 
       <section className="bg-slate-50 py-24">
-        <div className="mx-auto max-w-screen-2xl px-6">
+        <div className="mx-auto max-w-7xl px-6">
           <div className="mt-6 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
 
             {/* Медичні заклади */}

@@ -1,7 +1,7 @@
 export default function ArchitectsPage() {
 return (
 <main className="bg-white py-20">
-<div className="mx-auto max-w-screen-2xl px-6">
+<div className="mx-auto max-w-7xl px-6">
 <h1 className="text-center text-5xl font-bold text-sky-900 lg:text-6xl">
 Архітекторам і дизайнерам
 </h1>
@@ -129,7 +129,7 @@ Rockfon Eclipse Installation
 </div>
 </div>
  
-<div className="mx-auto max-w-screen-2xl px-6">
+<div className="mx-auto max-w-7xl px-6">
   <h2 className="mt-20 text-center text-3xl font-bold text-sky-900">
     Kraft
   </h2>
@@ -372,7 +372,7 @@ KRAFT Plate Baffle
 </div>
 </div>
 <div className="h-6" />
-<div className="mx-auto mt-28 max-w-screen-2xl px-6">
+<div className="mx-auto mt-28 max-w-7xl px-6">
   <h2 className="text-center text-3xl font-bold text-sky-900">
     Knauf Ceiling Solutions
   </h2>
@@ -597,7 +597,7 @@ KRAFT Plate Baffle
   </div>
 </div>
 <div className="h-6" />
-<div className="mx-auto mt-28 max-w-screen-2xl px-6">
+<div className="mx-auto mt-28 max-w-7xl px-6">
   <h2 className="text-center text-3xl font-bold text-sky-900">
     HERADESIGN
   </h2>

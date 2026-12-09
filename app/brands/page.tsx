@@ -52,8 +52,8 @@ export default function BrandsPage() {
   return (
     <main className="bg-white">
       {/* Hero */}
-<section className="bg-slate-900 py-32 text-white">
-  <div className="mx-auto max-w-4xl px-6 text-center xl:relative xl:left-96">
+<section className="bg-slate-900 py-16 text-white lg:py-24">
+  <div className="mx-auto max-w-4xl px-6 text-center">
     <div className="flex flex-col items-center text-center">
       <p className="text-xs font-semibold uppercase tracking-[0.35em] text-amber-400">
         ПАРТНЕРИ IPS
@@ -74,7 +74,7 @@ export default function BrandsPage() {
 
       {/* Brands */}
       <section className="py-12">
-        <div className="mx-auto max-w-screen-2xl px-6">
+        <div className="mx-auto max-w-7xl px-6">
           <div className="grid gap-8 md:grid-cols-2">
             {brands.map((brand) => (
               <a

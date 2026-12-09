@@ -16,19 +16,19 @@ export default function StatsSection() {
   ];
 
   return (
-    <section className="bg-white pt-16 pb-24">
-      <div className="mx-auto max-w-screen-2xl px-6">
-        <div className="grid gap-6 md:grid-cols-3">
+    <section className="bg-white py-12 lg:py-16">
+      <div className="mx-auto max-w-7xl px-6">
+        <div className="grid grid-cols-3 gap-3 md:gap-6">
           {stats.map((stat) => (
             <div
               key={stat.label}
-              className="rounded-3xl border border-slate-200 bg-white p-8 text-center shadow-sm"
+              className="rounded-2xl border border-slate-200 bg-white px-2 py-5 text-center shadow-sm md:rounded-3xl md:p-8"
             >
-              <div className="text-5xl font-bold text-sky-900">
+              <div className="text-3xl font-bold text-sky-900 md:text-5xl">
                 {stat.value}
               </div>
 
-              <div className="mt-3 text-slate-600">
+              <div className="mt-2 text-sm leading-5 text-slate-600 md:mt-3 md:text-base">
                 {stat.label}
               </div>
             </div>
