@@ -98,7 +98,7 @@ export default function KcsAmfEcominOrbitPage() {
                 <p className="mb-4 text-lg leading-8 text-slate-700">
                   Фактура «піщана» робить плиту візуальним та технічним
                   аналогом популярних рішень для офісних і громадських
-                  інтер'єрів, забезпечуючи акуратний сучасний вигляд стелі.
+                  інтер’єрів, забезпечуючи акуратний сучасний вигляд стелі.
                 </p>
 
                 <p className="mb-4 text-lg leading-8 text-slate-700">
@@ -151,7 +151,7 @@ export default function KcsAmfEcominOrbitPage() {
 
                     <p className="text-lg leading-8 text-slate-700">
                       Дрібнозерниста біла поверхня гармонійно поєднується з
-                      сучасними та класичними інтер'єрами.
+                      сучасними та класичними інтер’єрами.
                     </p>
                   </div>
 
@@ -173,7 +173,7 @@ export default function KcsAmfEcominOrbitPage() {
 
                     <p className="text-lg leading-8 text-slate-700">
                       Відповідає стандарту Euroclass A2-s1,d0 та вимогам
-                      громадських об'єктів.
+                      громадських об’єктів.
                     </p>
                   </div>
 
@@ -220,11 +220,11 @@ export default function KcsAmfEcominOrbitPage() {
                 <div className="space-y-6">
                   <div>
                     <h3 className="mb-2 text-2xl font-semibold text-sky-800">
-                      Торговельні об'єкти
+                      Торговельні об’єкти
                     </h3>
 
                     <p className="text-lg leading-8 text-slate-700">
-                      Магазини, супермаркети, бутики, торгові галереї та
+                      Магазини, супермаркети, бутики, торговельні галереї та
                       виставкові зали.
                     </p>
                   </div>

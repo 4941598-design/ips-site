@@ -9,12 +9,12 @@ export default function KraftLedPage() {
             </p>
 
             <h1 className="mt-3 text-5xl font-bold text-sky-900">
-              KRAFT Led
+              KRAFT LED
             </h1>
 
             <p className="mt-6 max-w-5xl text-lg leading-8 text-slate-700">
               Інноваційна система лінійних світлодіодних світильників для
-              інтеграції у підвісні стелі на базі Т-профілю, грильято,
+              інтеграції в підвісні стелі на базі Т-профілю, грильято,
               кубоподібних і рейкових систем.
             </p>
           </div>
@@ -23,7 +23,7 @@ export default function KraftLedPage() {
             <div>
               <img
                 src="/images/products/kraft/led/t-led.jpg"
-                alt="Система освітлення KRAFT Led"
+                alt="Система освітлення KRAFT LED"
                 className="w-full rounded-3xl shadow-xl"
               />
             </div>
@@ -35,12 +35,12 @@ export default function KraftLedPage() {
                 </h2>
 
                 <p className="mb-4 text-lg leading-8 text-slate-700">
-                  KRAFT Led — це інноваційна система вбудованих лінійних
+                  KRAFT LED — це інноваційна система вбудованих лінійних
                   світлодіодних світильників, розроблена спеціально для
                   інтеграції в усі види підвісних стель. Завдяки малій вазі
                   та конструкції, що використовує несучий каркас стелі як
                   радіатор тепловідведення, світильники встановлюються без
-                  додаткових підвісів практично у будь-якому місці стельової
+                  додаткових підвісів практично в будь-якому місці стельової
                   площини. 
                 </p>
 
@@ -55,7 +55,7 @@ export default function KraftLedPage() {
 
               <section>
                 <h2 className="mb-4 text-4xl font-bold text-sky-900">
-                  Модифікації KRAFT Led
+                  Модифікації KRAFT LED
                 </h2>
 
                 <div className="space-y-6">
@@ -76,7 +76,7 @@ export default function KraftLedPage() {
                     </h3>
                     <p className="text-lg leading-8 text-slate-700">
                       Монтується на нижню полицю профілю решітчастих та
-                      рейкових стель, включаючи класичне та пірамідальне
+                      рейкових стель, зокрема класичне та пірамідальне
                       грильято. 
                     </p>
                   </div>
@@ -86,7 +86,7 @@ export default function KraftLedPage() {
                       K-Led (InterioLED)
                     </h3>
                     <p className="text-lg leading-8 text-slate-700">
-                      Виконується у корпусі кубоподібної рейки та може
+                      Виконується в корпусі кубоподібної рейки та може
                       використовуватися як частина стелі або як окремий
                       підвісний світильник. 
                     </p>
@@ -149,7 +149,7 @@ export default function KraftLedPage() {
 
               <section>
                 <h2 className="mb-4 text-4xl font-bold text-sky-900">
-                  Ключові переваги системи KRAFT Led
+                  Ключові переваги системи KRAFT LED
                 </h2>
 
                 <div className="space-y-6">
@@ -161,7 +161,6 @@ export default function KraftLedPage() {
                     <p className="text-lg leading-8 text-slate-700">
                       Світильники кріпляться безпосередньо до каркаса
                       підвісної стелі без додаткових несучих елементів.
-                      【1-b29924】
                     </p>
                   </div>
 
@@ -238,7 +237,7 @@ export default function KraftLedPage() {
                     </h3>
 
                     <p className="text-lg leading-8 text-slate-700">
-                      Торгові галереї, супермаркети, шоуруми, бутики та
+                      Торговельні галереї, супермаркети, шоуруми, бутики та
                       автосалони. 
                     </p>
                   </div>

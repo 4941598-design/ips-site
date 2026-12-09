@@ -104,13 +104,13 @@ export default function KcsAmfHygenaPlainPage() {
 
                 <p className="mb-4 text-lg leading-8 text-slate-700">
                   Покриття допускає регулярне вологе прибирання та
-                  обробку сертифікованими дезінфікуючими засобами без
+                  обробку сертифікованими дезінфекційними засобами без
                   втрати експлуатаційних характеристик.
                 </p>
 
                 <p className="text-lg leading-8 text-slate-700">
                   Сертифікація ISO 4 / ISO 5 та Indoor Air Comfort GOLD
-                  дозволяє використовувати плиту в медичних установах,
+                  дає змогу використовувати плиту в медичних установах,
                   лабораторіях, фармацевтичних виробництвах і чистих
                   приміщеннях.
                 </p>
@@ -196,7 +196,7 @@ export default function KcsAmfHygenaPlainPage() {
 
                     <p className="text-lg leading-8 text-slate-700">
                       Відповідає стандарту Euroclass A2-s1,d0 для
-                      громадських та медичних об'єктів.
+                      громадських та медичних об’єктів.
                     </p>
                   </div>
 
@@ -263,7 +263,7 @@ export default function KcsAmfHygenaPlainPage() {
 
                   <div>
                     <h3 className="mb-2 text-2xl font-semibold text-sky-800">
-                      Громадські об'єкти
+                      Громадські об’єкти
                     </h3>
 
                     <p className="text-lg leading-8 text-slate-700">

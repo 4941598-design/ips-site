@@ -21,7 +21,7 @@ export default function LeadForm({ dark = false }: { dark?: boolean }) {
       <div role="status" className="rounded-2xl bg-emerald-50 p-8 text-center text-emerald-900">
         <p className="text-2xl font-bold">Дякуємо! Заявку отримано.</p>
         <p className="mt-2 text-base">
-          Ми зв&apos;яжемося з вами найближчим часом. Терміново? Телефонуйте:{" "}
+          Ми зв’яжемося з вами найближчим часом. Терміново? Телефонуйте:{" "}
           <a href={CONTACTS.phoneHref} className="font-semibold underline">
             {CONTACTS.phoneDisplay}
           </a>
@@ -40,7 +40,7 @@ export default function LeadForm({ dark = false }: { dark?: boolean }) {
       </div>
 
       <div>
-        <label htmlFor="lead-name" className={label}>Ім&apos;я *</label>
+        <label htmlFor="lead-name" className={label}>Ім’я *</label>
         <input id="lead-name" name="name" defaultValue={v.name} autoComplete="name" required className={field} aria-invalid={!!state.errors?.name} aria-describedby={state.errors?.name ? "lead-name-err" : undefined} />
         {state.errors?.name && <p id="lead-name-err" className="mt-1 text-sm text-red-600">{state.errors.name}</p>}
       </div>
@@ -52,7 +52,7 @@ export default function LeadForm({ dark = false }: { dark?: boolean }) {
       </div>
 
       <div>
-        <label htmlFor="lead-type" className={label}>Тип об&apos;єкта</label>
+        <label htmlFor="lead-type" className={label}>Тип об’єкта</label>
         <select id="lead-type" name="objectType" defaultValue={v.objectType ?? ""} className={field}>
           <option value="">Оберіть</option>
           {OBJECT_TYPES.map((t) => (

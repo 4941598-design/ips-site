@@ -164,7 +164,7 @@ export default function KraftPlateBafflePage() {
                     </h3>
 
                     <p className="text-lg leading-8 text-slate-700">
-                      Підтримується інтеграція систем KRAFT Led та
+                      Підтримується інтеграція систем KRAFT LED та
                       підвісних світильників. 
                     </p>
                   </div>
@@ -185,7 +185,7 @@ export default function KraftPlateBafflePage() {
 
               <section>
                 <h2 className="mb-6 text-4xl font-bold text-sky-900">
-                  Комплектуючі системи
+                  Комплектувальні елементи системи
                 </h2>
 
                 <div className="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">
@@ -224,7 +224,7 @@ export default function KraftPlateBafflePage() {
 
                       <tr>
                         <td className="border border-slate-300 p-4 font-semibold">
-                          З'єднувач траверси
+                          З’єднувач траверси
                         </td>
                         <td className="border border-slate-300 p-4">
                           Фіксатор для жорсткого стикування траверс по
@@ -264,7 +264,7 @@ export default function KraftPlateBafflePage() {
                 <div className="space-y-6">
                   <div>
                     <h3 className="mb-2 text-2xl font-semibold text-sky-800">
-                      Комерційні об'єкти
+                      Комерційні об’єкти
                     </h3>
 
                     <p className="text-lg leading-8 text-slate-700">
@@ -279,7 +279,7 @@ export default function KraftPlateBafflePage() {
                     </h3>
 
                     <p className="text-lg leading-8 text-slate-700">
-                      Ресторани, кафе, фуд-корти, фітнес-клуби,
+                      Ресторани, кафе, фудкорти, фітнес-клуби,
                       спортивні зали та басейни.
                     </p>
                   </div>

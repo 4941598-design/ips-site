@@ -9,12 +9,12 @@ export default function KraftGrilyatoClassicPage() {
             </p>
 
             <h1 className="mt-3 text-5xl font-bold text-sky-900">
-              Класичний Грильято
+              Класичне грильято
             </h1>
 
             <p className="mt-6 max-w-5xl text-lg leading-8 text-slate-700">
               Сучасна решітчаста стеля відкритого типу для комерційних,
-              громадських та промислових об'єктів із високими вимогами
+              громадських та промислових об’єктів із високими вимогами
               до пожежної безпеки, вентиляції та довговічності. 
             </p>
           </div>
@@ -23,7 +23,7 @@ export default function KraftGrilyatoClassicPage() {
             <div>
               <img
                 src="/images/products/kraft/grilyato-classic/grilyato-classic.jpg"
-                alt="KRAFT Класичний Грильято"
+                alt="KRAFT Класичне грильято"
                 className="w-full rounded-3xl shadow-xl"
               />
             </div>
@@ -35,7 +35,7 @@ export default function KraftGrilyatoClassicPage() {
                 </h2>
 
                 <p className="mb-4 text-lg leading-8 text-slate-700">
-                  KRAFT Класичний Грильято — це сучасна підвісна
+                  KRAFT Класичне грильято — це сучасна підвісна
                   решітчаста стеля відкритого типу, яка формується з
                   U-подібних алюмінієвих або сталевих профілів
                   (напрямних і решіток «тато» та «мама»). 
@@ -44,14 +44,14 @@ export default function KraftGrilyatoClassicPage() {
                 <p className="mb-4 text-lg leading-8 text-slate-700">
                   Завдяки монолітній комірчастій структурі система
                   створює ефект безперервної геометричної поверхні без
-                  видимих стиків між модулями та надає інтер'єру
+                  видимих стиків між модулями та надає інтер’єру
                   візуальної глибини. 
                 </p>
 
                 <p className="text-lg leading-8 text-slate-700">
                   Стеля розроблена для торговельно-розважальних центрів,
                   супермаркетів, бізнес-центрів, автосалонів,
-                  вокзалів, аеропортів, ресторанів та інших об'єктів із
+                  вокзалів, аеропортів, ресторанів та інших об’єктів із
                   високою прохідністю. 
                 </p>
               </section>
@@ -120,7 +120,7 @@ export default function KraftGrilyatoClassicPage() {
                     </h3>
 
                     <p className="text-lg leading-8 text-slate-700">
-                      Несучі напрямні мають такий самий перетин і колір,
+                      Несучі напрямні мають такий самий переріз і колір,
                       як решітка, тому каркас візуально повністю
                       зливається зі стелею. 
                     </p>
@@ -173,7 +173,7 @@ export default function KraftGrilyatoClassicPage() {
 
                   <div>
                     <h3 className="mb-2 text-2xl font-semibold text-sky-800">
-                      Сумісність з KRAFT Led
+                      Сумісність з KRAFT LED
                     </h3>
 
                     <p className="text-lg leading-8 text-slate-700">
@@ -278,7 +278,7 @@ export default function KraftGrilyatoClassicPage() {
                 <div className="space-y-6">
                   <div>
                     <h3 className="mb-2 text-2xl font-semibold text-sky-800">
-                      Торговельні та розважальні об'єкти
+                      Торговельні та розважальні об’єкти
                     </h3>
 
                     <p className="text-lg leading-8 text-slate-700">

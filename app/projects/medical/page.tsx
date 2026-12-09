@@ -10,11 +10,11 @@ export const metadata: Metadata = {
 const images = [
   {
     src: "/images/projects/medical/medical_01.jpg",
-    alt: "Підвісна стеля у медичному центрі",
+    alt: "Підвісна стеля в медичному центрі",
   },
   {
     src: "/images/projects/medical/medical_02.jpg",
-    alt: "Інтер'єр лікарні з акустичними стелями",
+    alt: "Інтер’єр лікарні з акустичними стелями",
   },
   {
     src: "/images/projects/medical/medical_03.jpg",
@@ -42,7 +42,7 @@ export default function MedicalProjectsPage() {
 
             <p className="mx-auto mt-6 max-w-4xl text-lg leading-8 text-slate-600">
               Реалізовані проєкти для лікарень, приватних клінік,
-              медичних центрів та закладів охорони здоров'я із
+              медичних центрів та закладів охорони здоров’я із
               використанням акустичних та стельових систем IPS.
             </p>
           </div>

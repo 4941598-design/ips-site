@@ -45,9 +45,9 @@ export default function KraftGrilyatoGlkPage() {
                 </p>
 
                 <p className="text-lg leading-8 text-slate-700">
-                  Система доступна у модифікаціях GLK 15/15 та GLK 15/10,
+                  Система доступна в модифікаціях GLK 15/15 та GLK 15/10,
                   забезпечуючи максимальну гнучкість вибору залежно від
-                  архітектурних вимог об'єкта. Рішення оптимальне для
+                  архітектурних вимог об’єкта. Рішення оптимальне для
                   супермаркетів, торговельних центрів, офісів, автосалонів,
                   аеропортів і громадських просторів із високими вимогами до
                   обслуговування інженерних мереж.
@@ -115,7 +115,7 @@ export default function KraftGrilyatoGlkPage() {
                     <p className="text-lg leading-8 text-slate-700">
                       Каркас із Т-профілю монтується значно швидше за
                       класичне грильято, а готові касети просто вкладаються
-                      у сформовані комірки.
+                      в сформовані комірки.
                     </p>
                   </div>
 
@@ -205,11 +205,11 @@ export default function KraftGrilyatoGlkPage() {
                 <div className="space-y-6">
                   <div>
                     <h3 className="mb-2 text-2xl font-semibold text-sky-800">
-                      Торговельні об'єкти
+                      Торговельні об’єкти
                     </h3>
 
                     <p className="text-lg leading-8 text-slate-700">
-                      Супермаркети, гіпермаркети, магазини, торгові та
+                      Супермаркети, гіпермаркети, магазини, торговельні та
                       торговельно-розважальні центри.
                     </p>
                   </div>
@@ -220,7 +220,7 @@ export default function KraftGrilyatoGlkPage() {
                     </h3>
 
                     <p className="text-lg leading-8 text-slate-700">
-                      Холли, коридори, open-space офіси, конференц-зали,
+                      Холи, коридори, open-space офіси, конференц-зали,
                       коворкінги та адміністративні будівлі.
                     </p>
                   </div>
@@ -232,7 +232,7 @@ export default function KraftGrilyatoGlkPage() {
 
                     <p className="text-lg leading-8 text-slate-700">
                       Аеропорти, вокзали, станції метро, паркінги та інші
-                      об'єкти з великим пасажиропотоком.
+                      об’єкти з великим пасажиропотоком.
                     </p>
                   </div>
 

@@ -57,7 +57,7 @@ export default function ArmstrongRetailPage() {
 
             <p className="mt-6 max-w-5xl text-lg leading-8 text-slate-700">
               Універсальна мінераловолокниста плита великого формату для
-              комерційних, адміністративних та громадських інтер'єрів.
+              комерційних, адміністративних та громадських інтер’єрів.
             </p>
           </div>
 
@@ -82,13 +82,13 @@ export default function ArmstrongRetailPage() {
                 <p className="mb-4 text-lg leading-8 text-slate-700">
                   Стельова плита ARMSTRONG Retail Board 600×1200×12 мм —
                   практичне та економічно ефективне рішення для облаштування
-                  великих площ підвісних стель у торгових, офісних та
+                  великих площ підвісних стель у торговельних, офісних та
                   громадських приміщеннях.
                 </p>
 
                 <p className="mb-4 text-lg leading-8 text-slate-700">
-                  Формат 1200×600 мм дозволяє прискорити монтаж стелі,
-                  скоротити кількість плит та надати інтер'єру сучасну
+                  Формат 1200×600 мм дає змогу прискорити монтаж стелі,
+                  скоротити кількість плит та надати інтер’єру сучасну
                   геометрію порівняно зі стандартними квадратними
                   модулями.
                 </p>
@@ -142,7 +142,7 @@ export default function ArmstrongRetailPage() {
                     </h3>
                     <p className="text-lg leading-8 text-slate-700">
                       Формат 600×1200 мм скорочує кількість плит і пришвидшує
-                      монтаж на великих об'єктах.
+                      монтаж на великих об’єктах.
                     </p>
                   </div>
 
@@ -152,7 +152,7 @@ export default function ArmstrongRetailPage() {
                     </h3>
                     <p className="text-lg leading-8 text-slate-700">
                       До 87%, що покращує розподіл світла та зменшує потребу
-                      у додатковому освітленні.
+                      в додатковому освітленні.
                     </p>
                   </div>
 
@@ -203,7 +203,7 @@ export default function ArmstrongRetailPage() {
                 <div className="space-y-6">
                   <div>
                     <h3 className="mb-2 text-2xl font-semibold text-sky-800">
-                      Торгові та виставкові площі
+                      Торговельні та виставкові площі
                     </h3>
                     <p className="text-lg leading-8 text-slate-700">
                       Супермаркети, торговельні центри, шоуруми, магазини та
@@ -217,7 +217,7 @@ export default function ArmstrongRetailPage() {
                     </h3>
                     <p className="text-lg leading-8 text-slate-700">
                       Open-space офіси, кабінети, переговорні кімнати,
-                      коридори та ресепшн.
+                      коридори та зони рецепції.
                     </p>
                   </div>
 
@@ -232,7 +232,7 @@ export default function ArmstrongRetailPage() {
 
                   <div>
                     <h3 className="mb-2 text-2xl font-semibold text-sky-800">
-                      Громадські об'єкти
+                      Громадські об’єкти
                     </h3>
                     <p className="text-lg leading-8 text-slate-700">
                       Вокзали, аеропорти, адміністративні центри та зали

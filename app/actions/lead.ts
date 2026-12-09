@@ -59,7 +59,7 @@ export async function submitLead(_prev: LeadState, formData: FormData): Promise<
 
   const values = { name, phone, objectType, area, comment };
   const errors: LeadState["errors"] = {};
-  if (name.length < 2) errors.name = "Вкажіть ім'я";
+  if (name.length < 2) errors.name = "Вкажіть ім’я";
   if (phone.replace(/\D/g, "").length < 10) errors.phone = "Вкажіть номер телефону";
   if (Object.keys(errors).length) {
     return { status: "error", errors, values, message: "Перевірте виділені поля" };
@@ -67,9 +67,9 @@ export async function submitLead(_prev: LeadState, formData: FormData): Promise<
 
   const text = [
     "Нова заявка з сайту IPS",
-    `Ім'я: ${name}`,
+    `Ім’я: ${name}`,
     `Телефон: ${phone}`,
-    objectType && `Тип об'єкта: ${objectType}`,
+    objectType && `Тип об’єкта: ${objectType}`,
     area && `Площа: ${area} м²`,
     comment && `Коментар: ${comment}`,
     source && `Сторінка: ${source}`,

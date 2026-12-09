@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 const images = [
   {
     src: "/images/projects/sports/sports_01.jpg",
-    alt: "Стельові та акустичні рішення у спортивній залі",
+    alt: "Стельові та акустичні рішення в спортивній залі",
   },
 ];
 

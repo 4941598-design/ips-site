@@ -37,7 +37,7 @@ export default function RockfonBlankaDbPage() {
               </h2>
 
               <p className="mt-6 text-lg leading-8 text-slate-600">
-                Rockfon Blanka dB — акустична стельова плита з кам'яної вати,
+                Rockfon Blanka dB — акустична стельова плита з кам’яної вати,
                 що поєднує високі показники звукопоглинання та звукоізоляції
                 між сусідніми приміщеннями.
               </p>
@@ -63,7 +63,7 @@ export default function RockfonBlankaDbPage() {
                 <p>
                   <strong className="text-sky-900">αw до 1,00</strong> —
                   високий рівень звукопоглинання, що відповідає
-                  класу А.
+                  класу A.
                 </p>
 
                 <p>

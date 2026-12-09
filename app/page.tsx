@@ -61,7 +61,7 @@ export default function HomePage() {
 
     <a
   href="mailto:ips@buddecor.com.ua?subject=Проєкт на прорахунок IPS"
-  className="w-full max-w-xs rounded-2xl border-2 sm:w-auto sm:min-w-[260px] sm:max-w-none border-white bg-white/15 px-8 py-4 text-center text-lg font-bold text-white backdrop-blur-sm transition-all duration-300 hover:bg-white hover:text-slate-900"
+  className="w-full max-w-xs rounded-2xl border-2 sm:w-auto sm:min-w-[260px] sm:max-w-none border-white bg-white/15 px-8 py-4 text-center text-lg font-bold text-white backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:border-sky-700 hover:bg-sky-700 hover:text-white"
 >
   Надіслати проєкт
 </a>
@@ -80,9 +80,9 @@ export default function HomePage() {
         <div className="mx-auto grid max-w-6xl gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)] lg:items-center">
           <div>
             <p className="text-sm font-semibold uppercase tracking-[0.3em] text-amber-400">Безкоштовно</p>
-            <h2 className="mt-3 text-3xl font-bold lg:text-4xl">Отримайте прорахунок для вашого об&apos;єкта</h2>
+            <h2 className="mt-3 text-3xl font-bold lg:text-4xl">Отримайте прорахунок для вашого об’єкта</h2>
             <p className="mt-4 text-lg leading-8 text-slate-300">
-              Підберемо стельову систему, акустику та освітлення під задачу й бюджет. Відповімо протягом робочого дня.
+              Підберемо стельову систему, акустику та освітлення під завдання й бюджет. Відповімо протягом робочого дня.
             </p>
             <a href={CONTACTS.phoneHref} className="mt-6 inline-block text-2xl font-bold text-amber-400 hover:text-amber-300">
               {CONTACTS.phoneDisplay}

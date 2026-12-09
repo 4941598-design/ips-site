@@ -3,7 +3,7 @@ export default function Footer() {
     <footer className="bg-slate-900 py-6">
       <div className="mx-auto max-w-7xl px-6">
         <p className="text-center text-sm leading-7 text-slate-400">
-          Rockfon • HERADESIGN® • Knauf Ceiling Solutions • KRAFT • Clip-In • LED освітлення •
+          Rockfon • HERADESIGN® • Knauf Ceiling Solutions • KRAFT • Clip-In • LED-освітлення •
           <a
             href="mailto:ips@buddecor.com.ua"
             className="mx-1 hover:text-white transition-colors"

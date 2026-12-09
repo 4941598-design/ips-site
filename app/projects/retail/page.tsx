@@ -2,15 +2,15 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Торгові центри | Реалізовані проєкти IPS",
+  title: "Торговельні центри | Реалізовані проєкти IPS",
   description:
-    "Галерея реалізованих проєктів IPS для торгових центрів, магазинів та комерційних просторів.",
+    "Галерея реалізованих проєктів IPS для торговельних центрів, магазинів та комерційних просторів.",
 };
 
 const images = [
   {
     src: "/images/projects/retail/retail_01.jpg",
-    alt: "Стельова система у торговому центрі",
+    alt: "Стельова система в торговельному центрі",
   },
   {
     src: "/images/projects/retail/retail_02.jpg",
@@ -33,11 +33,11 @@ export default function RetailProjectsPage() {
             </p>
 
             <h1 className="mt-4 text-5xl font-bold text-sky-900">
-              Торгові центри
+              Торговельні центри
             </h1>
 
             <p className="mx-auto mt-6 max-w-4xl text-lg leading-8 text-slate-600">
-              Реалізовані проєкти для торгових центрів, магазинів,
+              Реалізовані проєкти для торговельних центрів, магазинів,
               шоурумів та комерційних просторів із використанням
               сучасних стельових, акустичних та освітлювальних систем IPS.
             </p>
