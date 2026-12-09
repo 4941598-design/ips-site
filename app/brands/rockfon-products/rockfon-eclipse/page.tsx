@@ -55,7 +55,7 @@ export default function RockfonEclipsePage() {
 
               <p className="mt-6 text-lg leading-8 text-slate-600">
                 Rockfon Eclipse — безкаркасний акустичний острів із
-                кам'яної вати, призначений для покращення акустичного
+                кам’яної вати, призначений для покращення акустичного
                 комфорту в приміщенні.
               </p>
 
@@ -92,7 +92,7 @@ export default function RockfonEclipsePage() {
 
                 <p>
                   <strong className="text-sky-900">Сучасний дизайн</strong> —
-                  ідеальне рішення для відкритих просторів та дизайнерських інтер'єрів.
+                  ідеальне рішення для відкритих просторів та дизайнерських інтер’єрів.
                 </p>
 
               </div>

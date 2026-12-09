@@ -19,8 +19,8 @@ export default function ProductsSection() {
   link: "/brands/kraft-products/kraft-clip-in",
 },
   {
-  name: "Knauf CEILING Solutions",
-  type: "AMF, Armstrong-професійні стельові рішення",
+  name: "Knauf Ceiling Solutions",
+  type: "AMF, Armstrong — професійні стельові рішення",
   color: "bg-orange-100",
   link: "/brands/knauf-products",
 },
@@ -48,7 +48,7 @@ export default function ProductsSection() {
         <p className="mx-auto mt-4 max-w-3xl text-center text-lg text-slate-600">
   Найпопулярніші системи для акустики,
   <br />
-  освітлення та стелі
+  освітлення та стель
 </p>
 
         <div className="mx-auto mt-14 max-w-6xl">

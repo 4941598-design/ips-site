@@ -38,7 +38,7 @@ export default function RockfonCleanSpaceEssentialPage() {
 
               <p className="mt-6 text-lg leading-8 text-slate-600">
                 Rockfon CleanSpace Essential — акустична стельова плита
-                з кам'яної вати, спеціально розроблена для приміщень
+                з кам’яної вати, спеціально розроблена для приміщень
                 з підвищеними вимогами до гігієни та чистоти.
               </p>
 
@@ -76,7 +76,7 @@ export default function RockfonCleanSpaceEssentialPage() {
 
                 <p>
                   <strong className="text-sky-900">Універсальність</strong> —
-                  підходить для медичних, освітніх та комерційних об'єктів.
+                  підходить для медичних, освітніх та комерційних об’єктів.
                 </p>
 
               </div>

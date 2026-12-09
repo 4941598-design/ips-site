@@ -13,7 +13,7 @@ const images = [
   { src: "/images/projects/offices/offices_03.jpg", alt: "Переговорна кімната" },
   { src: "/images/projects/offices/offices_04.jpg", alt: "Офісний простір" },
   { src: "/images/projects/offices/office_05.jpg", alt: "Зона відпочинку офісу" },
-  { src: "/images/projects/offices/office_06.JPG", alt: "Сучасний інтер'єр офісу" },
+  { src: "/images/projects/offices/office_06.JPG", alt: "Сучасний інтер’єр офісу" },
   { src: "/images/projects/offices/office_07.JPG", alt: "Open space офіс" },
   { src: "/images/projects/offices/office_08.JPG", alt: "Стельові рішення IPS" },
   { src: "/images/projects/offices/office_09.JPG", alt: "Освітлення та стеля" },

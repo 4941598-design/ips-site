@@ -54,11 +54,11 @@ export default function HeradesignPage() {
 
         <p className="mt-8 text-lg leading-8 text-slate-700">
           Акустичні панелі HERADESIGN® виробляються в Австрії на заводі
-          у місті Ферндорф (Ferndorf) із 1908 року.
+          в місті Ферндорф (Ferndorf) із 1908 року.
         </p>
 
         <p className="mt-6 text-lg leading-8 text-slate-700">
-          Унікальність матеріалу полягає у поєднанні трьох природних
+          Унікальність матеріалу полягає в поєднанні трьох природних
           компонентів: тонкої стружки з сертифікованої австрійської
           ялини, натурального магнезитового в’яжучого та води.
         </p>
@@ -94,7 +94,7 @@ export default function HeradesignPage() {
         <p className="mt-6 text-lg leading-8 text-slate-700">
           <strong>HERADESIGN® Macro, Micro та Plano</strong> —
           плити з виразним структурним рельєфом, дрібнопористою або
-          гладкою шліфованою поверхнею для різних дизайнерських задач.
+          гладкою шліфованою поверхнею для різних дизайнерських завдань.
         </p>
 
         <p className="mt-6 text-lg leading-8 text-slate-700">
@@ -112,7 +112,7 @@ export default function HeradesignPage() {
 
         <p className="mt-6 text-lg leading-8 text-slate-700">
           <strong>Дизайнерські рішення</strong> —
-          фігурні панелі, фрезеровані рельєфи та фарбування у будь-які
+          фігурні панелі, фрезеровані рельєфи та фарбування в будь-які
           відтінки за палітрами RAL і NCS.
         </p>
 
@@ -135,7 +135,7 @@ export default function HeradesignPage() {
         <p className="mt-6 text-lg leading-8 text-slate-700">
           <strong>Екстремальна удароміцність.</strong>
           Панелі товщиною від 25 мм витримують інтенсивні механічні
-          навантаження та широко використовуються у спортивних залах.
+          навантаження та широко використовуються в спортивних залах.
         </p>
 
         <p className="mt-6 text-lg leading-8 text-slate-700">

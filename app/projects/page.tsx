@@ -99,20 +99,20 @@ export default function ProjectsPage() {
               </div>
             </Link>
 
-            {/* Торгові центри */}
+            {/* Торговельні центри */}
             <Link
               href="/projects/retail"
               className="group relative overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-md transition-all duration-300 hover:-translate-y-2 hover:shadow-xl"
             >
               <img
                 src="/images/solutions/mall.jpg"
-                alt="Торгові центри"
+                alt="Торговельні центри"
                 className="h-56 w-full object-cover transition-transform duration-500 group-hover:scale-105"
               />
 
               <div className="absolute inset-0 flex items-center justify-center bg-black/10">
                 <h3 className="px-4 text-center text-3xl font-bold text-white drop-shadow-lg">
-                  Торгові центри
+                  Торговельні центри
                 </h3>
               </div>
             </Link>

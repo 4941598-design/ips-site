@@ -13,7 +13,7 @@ export default function KraftNovaPage() {
             </h1>
 
             <p className="mt-6 max-w-5xl text-lg leading-8 text-slate-700">
-              Економічна та надійна підвісна система Т-профіль T-24 для
+              Економічна та надійна підвісна система з Т-профілю Т-24 для
               модульних підвісних стель із високою точністю геометрії,
               пожежною безпекою та повною сумісністю із сучасними
               стельовими плитами та освітленням.
@@ -37,9 +37,9 @@ export default function KraftNovaPage() {
 
                 <p className="mb-4 text-lg leading-8 text-slate-700">
                   KRAFT Nova — це економічна та надійна підвісна система
-                  відкритого типу з шириною видимої полиці 24 мм (T-24),
+                  відкритого типу з шириною видимої полиці 24 мм (Т-24),
                   розроблена для монтажу стандартних касетних та
-                  мінераловолоконних плит.
+                  мінераловолокнистих плит.
                 </p>
 
                 <p className="mb-4 text-lg leading-8 text-slate-700">
@@ -49,9 +49,9 @@ export default function KraftNovaPage() {
                 </p>
 
                 <p className="text-lg leading-8 text-slate-700">
-                  Система оптимально підходить для облаштування об'єктів
+                  Система оптимально підходить для облаштування об’єктів
                   великої площі зі стандартними навантаженнями на
-                  стельовий каркас: офісних центрів, торгових залів,
+                  стельовий каркас: офісних центрів, торговельних залів,
                   навчальних та адміністративних установ, складських,
                   виробничих і підсобних приміщень.
                 </p>
@@ -66,7 +66,7 @@ export default function KraftNovaPage() {
                   <li>
                     <strong>Ширина видимої полиці:</strong>
                     {" "}
-                    24 мм (стандарт T-24).
+                    24 мм (стандарт Т-24).
                   </li>
 
                   <li>
@@ -102,7 +102,7 @@ export default function KraftNovaPage() {
                   </li>
 
                   <li>
-                    <strong>Тип замкового з'єднання:</strong>
+                    <strong>Тип замкового з’єднання:</strong>
                     {" "}
                     сталевий замок-защіпка.
                   </li>
@@ -148,7 +148,7 @@ export default function KraftNovaPage() {
 
                     <p className="text-lg leading-8 text-slate-700">
                       Найдоступніше рішення в лінійці Т-профілів KRAFT,
-                      яке дозволяє суттєво оптимізувати бюджет проєкту.
+                      яке дає змогу суттєво оптимізувати бюджет проєкту.
                     </p>
                   </div>
 
@@ -160,7 +160,7 @@ export default function KraftNovaPage() {
                     <p className="text-lg leading-8 text-slate-700">
                       Стандартні модулі 600×600 мм та 600×1200 мм
                       забезпечують швидке складання каркаса навіть
-                      на великих об'єктах.
+                      на великих об’єктах.
                     </p>
                   </div>
 
@@ -172,7 +172,7 @@ export default function KraftNovaPage() {
                     <p className="text-lg leading-8 text-slate-700">
                       Негорюча оцинкована сталь та вбудований
                       пожежний компенсатор утримують конструкцію
-                      при різкому підвищенні температури.
+                      в разі різкого підвищення температури.
                     </p>
                   </div>
 
@@ -189,7 +189,7 @@ export default function KraftNovaPage() {
 
                   <div>
                     <h3 className="mb-2 text-2xl font-semibold text-sky-800">
-                      Сумісність з KRAFT Led
+                      Сумісність з KRAFT LED
                     </h3>
 
                     <p className="text-lg leading-8 text-slate-700">
@@ -243,7 +243,7 @@ export default function KraftNovaPage() {
             Поперечний профіль KRAFT Nova 1200
           </td>
           <td className="border border-slate-300 p-4">
-            З'єднувальний Т-профіль довжиною 1200 мм
+            З’єднувальний Т-профіль довжиною 1200 мм
             із замками для формування несучої сітки.
           </td>
         </tr>
@@ -316,7 +316,7 @@ export default function KraftNovaPage() {
           </td>
           <td className="border border-slate-300 p-4">
             Професійна посилена система для високих навантажень і
-            відповідальних об'єктів.
+            відповідальних об’єктів.
           </td>
           <td className="border border-slate-300 p-4">
             Базова полегшена система для стандартних легких стель і
@@ -422,7 +422,7 @@ export default function KraftNovaPage() {
 
         <tr className="bg-slate-50">
           <td className="border border-slate-300 p-4 font-semibold">
-            Рекомендовані об'єкти
+            Рекомендовані об’єкти
           </td>
           <td className="border border-slate-300 p-4">
             ТРЦ, медичні заклади, аеропорти, бізнес‑центри,

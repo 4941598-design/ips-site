@@ -38,12 +38,12 @@ export default function RockfonIndustrialBlackPage() {
 
               <p className="mt-6 text-lg leading-8 text-slate-600">
                 Rockfon Industrial Black — акустична стельова плита
-                з кам'яної вати з чорною поверхнею, що поєднує
+                з кам’яної вати з чорною поверхнею, що поєднує
                 високі акустичні та експлуатаційні характеристики.
               </p>
 
               <p className="mt-6 text-lg leading-8 text-slate-600">
-                Забезпечує найвищий клас звукопоглинання А
+                Забезпечує найвищий клас звукопоглинання A
                 (αw = 1,00), ефективно зменшуючи рівень шуму
                 та покращуючи акустичний комфорт у приміщенні.
               </p>
@@ -62,23 +62,23 @@ export default function RockfonIndustrialBlackPage() {
 
                 <p>
                   <strong className="text-sky-900">αw = 1,00</strong> —
-                  максимальний рівень звукопоглинання класу А.
+                  максимальний рівень звукопоглинання класу A.
                 </p>
 
                 <p>
-                  <strong className="text-sky-900">Клас пожежної безпеки А1</strong> —
+                  <strong className="text-sky-900">Клас пожежної безпеки A1</strong> —
                   найвищий рівень вогнестійкості.
                 </p>
 
                 <p>
-                  <strong className="text-sky-900">Вологість до 100%</strong> —
+                  <strong className="text-sky-900">Вологостійкість до 100%</strong> —
                   не деформується та зберігає свої властивості.
                 </p>
 
                 <p>
                   <strong className="text-sky-900">Чорна поверхня</strong> —
                   ідеальне рішення для відкритих інженерних комунікацій
-                  та сучасних інтер'єрів.
+                  та сучасних інтер’єрів.
                 </p>
 
               </div>

@@ -5,7 +5,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
     <>
       {children}
       <LeadCta
-        title="Підберемо систему під ваш об'єкт"
+        title="Підберемо систему під ваш об’єкт"
         text="Розрахуємо кількість матеріалів, запропонуємо аналоги під бюджет і акустичні вимоги, організуємо доставку по Україні."
         sample
       />

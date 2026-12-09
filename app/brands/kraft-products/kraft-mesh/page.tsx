@@ -50,7 +50,7 @@ export default function KraftMeshPage() {
                   декоративних перегородок та огороджень. Вона добре
                   підходить для офісів, торговельних центрів,
                   бізнес-просторів, ресторанів, автосалонів, вокзалів та
-                  громадських об'єктів. 
+                  громадських об’єктів. 
                 </p>
               </section>
 
@@ -214,7 +214,7 @@ export default function KraftMeshPage() {
                     </h3>
 
                     <p className="text-lg leading-8 text-slate-700">
-                      ТРЦ, шоуруми, автосалони, ресторани, фуд-корти,
+                      ТРЦ, шоуруми, автосалони, ресторани, фудкорти,
                       бари та фітнес-клуби.
                       
                     </p>
@@ -222,12 +222,12 @@ export default function KraftMeshPage() {
 
                   <div>
                     <h3 className="mb-2 text-2xl font-semibold text-sky-800">
-                      Громадські об'єкти
+                      Громадські об’єкти
                     </h3>
 
                     <p className="text-lg leading-8 text-slate-700">
                       Аеропорти, вокзали, виставкові центри, навчальні
-                      заклади та інфраструктурні об'єкти.
+                      заклади та інфраструктурні об’єкти.
                       
                     </p>
                   </div>
@@ -260,7 +260,7 @@ export default function KraftMeshPage() {
       <tbody className="text-slate-700">
         <tr>
           <td className="border border-slate-300 p-4 font-semibold">
-            Lay-On (T-24)
+            Lay-On (Т-24)
           </td>
           <td className="border border-slate-300 p-4">
             Відкритий каркас із Т-профілю шириною 24 мм.
@@ -277,7 +277,7 @@ export default function KraftMeshPage() {
 
         <tr className="bg-slate-50">
           <td className="border border-slate-300 p-4 font-semibold">
-            Lay-In (T-15 / T-24)
+            Lay-In (Т-15 / Т-24)
           </td>
           <td className="border border-slate-300 p-4">
             Видимий або напівприхований каркас із Т-профілю
@@ -288,7 +288,7 @@ export default function KraftMeshPage() {
             рівня профілю.
           </td>
           <td className="border border-slate-300 p-4">
-            Менш помітний каркас і виразний об'ємний рельєф панелей.
+            Менш помітний каркас і виразний об’ємний рельєф панелей.
           </td>
         </tr>
 
@@ -377,44 +377,44 @@ export default function KraftMeshPage() {
               <section>
                 <img
                   src="/images/products/kraft/mesh/mesh16×8.webp"
-                  alt="16х8"
+                  alt="16×8"
                   className="w-full rounded-3xl shadow-xl"
                 />
                 <p className="mt-4 text-center text-xl font-semibold text-sky-900">
-                  16х8
+                  16×8
                 </p>
               </section>
 
               <section>
                 <img
                   src="/images/products/kraft/mesh/mesh 30×13.webp"
-                  alt="30х13"
+                  alt="30×13"
                   className="w-full rounded-3xl shadow-xl"
                 />
                 <p className="mt-4 text-center text-xl font-semibold text-sky-900">
-                  30х13
+                  30×13
                 </p>
               </section>
 
               <section>
                 <img
                   src="/images/products/kraft/mesh/mesh 42×14.webp"
-                  alt="42х14"
+                  alt="42×14"
                   className="w-full rounded-3xl shadow-xl"
                 />
                 <p className="mt-4 text-center text-xl font-semibold text-sky-900">
-                  42х14
+                  42×14
                 </p>
               </section>
 
               <section>
                 <img
                   src="/images/products/kraft/mesh/mesh 60×20.webp"
-                  alt="60х20"
+                  alt="60×20"
                   className="w-full rounded-3xl shadow-xl"
                 />
                 <p className="mt-4 text-center text-xl font-semibold text-sky-900">
-                  60х20
+                  60×20
                 </p>
               </section>
             </div>

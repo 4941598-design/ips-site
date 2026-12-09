@@ -10,11 +10,11 @@ export const metadata: Metadata = {
 const images = [
   {
     src: "/images/projects/horeca/horeca_01.JPG",
-    alt: "Стельові рішення у ресторані",
+    alt: "Стельові рішення в ресторані",
   },
   {
     src: "/images/projects/horeca/horeca_02.JPG",
-    alt: "Дизайн стелі у кафе",
+    alt: "Дизайн стелі в кафе",
   },
   {
     src: "/images/projects/horeca/horeca_03.JPG",
@@ -22,11 +22,11 @@ const images = [
   },
   {
     src: "/images/projects/horeca/horeca_04.JPG",
-    alt: "Інтер'єр ресторану з акустичними рішеннями",
+    alt: "Інтер’єр ресторану з акустичними рішеннями",
   },
   {
     src: "/images/projects/horeca/horeca_05.jpg",
-    alt: "Декоративна стеля у закладі HoReCa",
+    alt: "Декоративна стеля в закладі HoReCa",
   },
   {
     src: "/images/projects/horeca/horeca_06.jpg",

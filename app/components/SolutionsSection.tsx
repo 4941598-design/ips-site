@@ -23,7 +23,7 @@ export default function SolutionsSection() {
   link: "/projects/horeca",
 },
 {
-  title: "Торгові центри",
+  title: "Торговельні центри",
   image: "/images/solutions/mall.jpg",
   link: "/projects/retail",
 },

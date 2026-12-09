@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "KRAFT Fortis – підвісна система T-профілів | IPS",
+  title: "KRAFT Fortis – підвісна система Т-профілів | IPS",
 
   description:
-    "KRAFT Fortis – підсилена підвісна система T-профілів для модульних стель. Підвищена несуча здатність, надійність та професійні рішення для комерційних об'єктів.",
+    "KRAFT Fortis – підсилена підвісна система Т-профілів для модульних стель. Підвищена несуча здатність, надійність та професійні рішення для комерційних об’єктів.",
 
   keywords: [
     "KRAFT Fortis",
-    "T-профіль",
+    "Т-профіль",
     "підвісна система",
     "каркас для стелі",
     "підвісні стелі",
@@ -30,7 +30,7 @@ export default function KraftFortisPage() {
             </h1>
 
             <p className="mt-6 max-w-5xl text-lg leading-8 text-slate-700">
-              Посилена підвісна система Т-профіль для модульних стель із
+              Посилена підвісна система з Т-профілю для модульних стель із
               підвищеною несучою здатністю та професійним рівнем надійності.
             </p>
           </div>
@@ -71,7 +71,7 @@ export default function KraftFortisPage() {
                   полиці — класичному Т-24 (24 мм) та витонченому
                   дизайнерському Т-15 (15 мм). Усі профілі оснащені
                   пожежним компенсатором і повністю уніфіковані за замками
-                  з іншими системами KRAFT та світильниками KRAFT Led.
+                  з іншими системами KRAFT та світильниками KRAFT LED.
                 </p>
               </section>
 
@@ -155,7 +155,7 @@ export default function KraftFortisPage() {
 
                     <p className="text-lg leading-8 text-slate-700">
                       Посилена конструкція з додатковими ребрами
-                      жорсткості витримує до 12 кг/м², що дозволяє
+                      жорсткості витримує до 12 кг/м², що дає змогу
                       безпечно використовувати важкі акустичні,
                       гіпсові, скляні чи металеві плити.
                     </p>
@@ -181,7 +181,7 @@ export default function KraftFortisPage() {
 
                     <p className="text-lg leading-8 text-slate-700">
                       Цільновирубний замок забезпечує чітку фіксацію з
-                      характерним клацанням і дозволяє демонтувати та
+                      характерним клацанням і дає змогу демонтувати та
                       повторно збирати каркас без деформації замкових
                       з’єднань.
                     </p>
@@ -201,13 +201,13 @@ export default function KraftFortisPage() {
 
                   <div>
                     <h3 className="mb-2 text-2xl font-semibold text-sky-800">
-                      Повна сумісність з освітленням KRAFT Led
+                      Повна сумісність з освітленням KRAFT LED
                     </h3>
 
                     <p className="text-lg leading-8 text-slate-700">
                       Світильники серії KRAFT T-Led та G-Led
                       встановлюються безпосередньо в каркас без потреби
-                      у додаткових окремих підвісах.
+                      в додаткових окремих підвісах.
                     </p>
                   </div>
 
@@ -217,7 +217,7 @@ export default function KraftFortisPage() {
                     </h3>
 
                     <p className="text-lg leading-8 text-slate-700">
-                      Однакова конструкція замків дозволяє комбінувати
+                      Однакова конструкція замків дає змогу комбінувати
                       посилені основні профілі Fortis із базовими
                       профілями Nova в межах одного об’єкта.
                     </p>
@@ -263,7 +263,7 @@ export default function KraftFortisPage() {
           </td>
           <td className="border border-slate-300 p-4">
             Посилена система для високих навантажень і відповідальних
-            об'єктів.
+            об’єктів.
           </td>
           <td className="border border-slate-300 p-4">
             Базова система для стандартних легких стель.
@@ -356,7 +356,7 @@ export default function KraftFortisPage() {
 
         <tr>
           <td className="border border-slate-300 p-4 font-semibold">
-            Рекомендовані об'єкти
+            Рекомендовані об’єкти
           </td>
           <td className="border border-slate-300 p-4">
             ТРЦ, медичні заклади, аеропорти, бізнес‑центри,
@@ -377,7 +377,7 @@ export default function KraftFortisPage() {
 
     <p className="mb-4 text-lg leading-8 text-slate-700">
       <strong>Обирайте KRAFT Fortis</strong>, якщо використовуються
-      важкі мінеральні, гіпсові або металеві плити, касети Грильято GLK,
+      важкі мінеральні, гіпсові або металеві плити, касети грильято GLK,
       лінійні світильники KRAFT T‑Led або необхідний профіль Т‑15.
     </p>
 
@@ -474,7 +474,7 @@ export default function KraftFortisPage() {
                         </td>
                         <td className="border border-slate-300 p-4">
                           Підвішує основний профіль до перекриття та
-                          дозволяє точно виставити рівень стелі по висоті.
+                          дає змогу точно виставити рівень стелі по висоті.
                         </td>
                       </tr>
                     </tbody>
@@ -522,7 +522,7 @@ export default function KraftFortisPage() {
 
                   <div>
                     <h3 className="mb-2 text-2xl font-semibold text-sky-800">
-                      Громадські та транспортні об'єкти
+                      Громадські та транспортні об’єкти
                     </h3>
 
                     <p className="text-lg leading-8 text-slate-700">

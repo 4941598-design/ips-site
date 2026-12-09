@@ -9,13 +9,13 @@ export default function KraftGrilyatoPyramidPage() {
             </p>
 
             <h1 className="mt-3 text-5xl font-bold text-sky-900">
-              Пірамідальний Грильято
+              Пірамідальне грильято
             </h1>
 
             <p className="mt-6 max-w-5xl text-lg leading-8 text-slate-700">
               Дизайнерська решітчаста підвісна стеля з Y-подібними
               профілями, що створюють виразний 3D-ефект та ефективно
-              приховують інженерні комунікації у застельовому просторі.
+              приховують інженерні комунікації в застельовому просторі.
             </p>
           </div>
 
@@ -23,7 +23,7 @@ export default function KraftGrilyatoPyramidPage() {
             <div>
               <img
                 src="/images/products/kraft/grilyato-pyramid/grilyato-pyramid.jpg"
-                alt="Підвісна стеля KRAFT Пірамідальний Грильято"
+                alt="Підвісна стеля KRAFT Пірамідальне грильято"
                 className="w-full rounded-3xl shadow-xl"
               />
             </div>
@@ -35,13 +35,12 @@ export default function KraftGrilyatoPyramidPage() {
                 </h2>
 
                 <p className="mb-4 text-lg leading-8 text-slate-700">
-                  KRAFT Пірамідальний Грильято — це дизайнерська
+                  KRAFT Пірамідальне грильято — це дизайнерська
                   підвісна решітчаста стеля, утворена Y-подібними
                   металевими профілями, які формують комірки у вигляді
-                  перевернутої усіченої піраміди. Завдяки скошеним під
+                  перевернутої зрізаної піраміди. Завдяки скошеним під
                   кутом 45° граням профілю стеля набуває виразного
-                  об'єму та краще приховує застельовий простір і
-                  інженерні комунікації. 【1-279e64】
+                  об’єму та краще приховує застельовий простір та інженерні комунікації.
                 </p>
 
                 <p className="text-lg leading-8 text-slate-700">
@@ -50,7 +49,7 @@ export default function KraftGrilyatoPyramidPage() {
                   торговельно-розважальних центрах, бізнес-центрах,
                   ресторанах, автосалонах, аеропортах, спортивних
                   комплексах, медичних закладах та інших громадських
-                  просторах. 【1-279e64】
+                  просторах.
                 </p>
               </section>
 
@@ -97,7 +96,7 @@ export default function KraftGrilyatoPyramidPage() {
                   </li>
 
                   <li>
-                    <strong>Колірна гамма:</strong> стандартні кольори
+                    <strong>Колірна гама:</strong> стандартні кольори
                     RAL, будь-який колір за шкалою RAL та текстура
                     дерева KRAFT Wood.
                   </li>
@@ -128,7 +127,7 @@ export default function KraftGrilyatoPyramidPage() {
                       Завдяки розширеній верхній частині профілю система
                       значно ефективніше приховує застельовий простір,
                       ніж класичне грильято з аналогічним розміром
-                      комірки. 【1-279e64】
+                      комірки.
                     </p>
                   </div>
 
@@ -139,7 +138,7 @@ export default function KraftGrilyatoPyramidPage() {
 
                     <p className="text-lg leading-8 text-slate-700">
                       Пірамідальні грані створюють додаткову глибину,
-                      об'єм та красиву гру світла на поверхні стелі. 【1-279e64】
+                      об’єм та красиву гру світла на поверхні стелі.
                     </p>
                   </div>
 
@@ -149,9 +148,8 @@ export default function KraftGrilyatoPyramidPage() {
                     </h3>
 
                     <p className="text-lg leading-8 text-slate-700">
-                      Дає можливість використовувати більші комірки при
-                      збереженні високого рівня закритості стельового
-                      простору. 【1-279e64】
+                      Дає можливість використовувати більші комірки за збереження високого рівня закритості стельового
+                      простору.
                     </p>
                   </div>
 
@@ -162,7 +160,7 @@ export default function KraftGrilyatoPyramidPage() {
 
                     <p className="text-lg leading-8 text-slate-700">
                       Негорюча конструкція не перешкоджає роботі систем
-                      вентиляції, димовидалення та пожежогасіння. 【1-279e64】
+                      вентиляції, димовидалення та пожежогасіння.
                     </p>
                   </div>
 
@@ -174,7 +172,7 @@ export default function KraftGrilyatoPyramidPage() {
                     <p className="text-lg leading-8 text-slate-700">
                       Модулі легко демонтуються для обслуговування
                       електрики, вентиляції, кондиціонування та інших
-                      інженерних систем. 【1-279e64】
+                      інженерних систем.
                     </p>
                   </div>
 
@@ -185,7 +183,7 @@ export default function KraftGrilyatoPyramidPage() {
 
                     <p className="text-lg leading-8 text-slate-700">
                       Сумісна зі світильниками KRAFT LED, а також з
-                      вбудованими та підвісними системами освітлення. 【1-279e64】
+                      вбудованими та підвісними системами освітлення.
                     </p>
                   </div>
                 </div>
@@ -204,7 +202,7 @@ export default function KraftGrilyatoPyramidPage() {
 
                     <p className="text-lg leading-8 text-slate-700">
                       Торговельно-розважальні центри, супермаркети,
-                      бутики, шоуруми та автосалони. 【1-279e64】
+                      бутики, шоуруми та автосалони.
                     </p>
                   </div>
 
@@ -215,7 +213,7 @@ export default function KraftGrilyatoPyramidPage() {
 
                     <p className="text-lg leading-8 text-slate-700">
                       Бізнес-центри, офіси open space, банки,
-                      коворкінги та готелі. 【1-279e64】
+                      коворкінги та готелі.
                     </p>
                   </div>
 
@@ -225,19 +223,19 @@ export default function KraftGrilyatoPyramidPage() {
                     </h3>
 
                     <p className="text-lg leading-8 text-slate-700">
-                      Ресторани, кафе, кінотеатри, фуд-корти,
-                      спортивні комплекси та фітнес-клуби. 【1-279e64】
+                      Ресторани, кафе, кінотеатри, фудкорти,
+                      спортивні комплекси та фітнес-клуби.
                     </p>
                   </div>
 
                   <div>
                     <h3 className="mb-2 text-2xl font-semibold text-sky-800">
-                      Інфраструктурні об'єкти
+                      Інфраструктурні об’єкти
                     </h3>
 
                     <p className="text-lg leading-8 text-slate-700">
                       Аеропорти, вокзали, медичні заклади, навчальні
-                      заклади та громадські простори. 【1-279e64】
+                      заклади та громадські простори.
                     </p>
                   </div>
                 </div>

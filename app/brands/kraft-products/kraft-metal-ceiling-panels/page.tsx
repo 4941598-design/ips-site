@@ -86,7 +86,7 @@ export default function KraftMetalCeilingPanelsPage() {
                   </li>
 
                   <li>
-                    <strong>Сумісна система:</strong> KRAFT Fortis T-24.
+                    <strong>Сумісна система:</strong> KRAFT Fortis Т-24.
                   </li>
 
                   <li>
@@ -95,7 +95,7 @@ export default function KraftMetalCeilingPanelsPage() {
                   </li>
 
                   <li>
-                    <strong>Пожежна безпека:</strong> клас А1 (НГ).
+                    <strong>Пожежна безпека:</strong> клас A1 (НГ).
                   </li>
 
                   <li>
@@ -121,7 +121,7 @@ export default function KraftMetalCeilingPanelsPage() {
 
                     <p className="text-lg leading-8 text-slate-700">
                       Оцинкована сталь не горить, не підтримує поширення
-                      полум'я та не виділяє токсичних речовин.
+                      полум’я та не виділяє токсичних речовин.
                     </p>
                   </div>
 
@@ -224,7 +224,7 @@ export default function KraftMetalCeilingPanelsPage() {
                           Несучий напрямний елемент каркаса
                         </td>
                         <td className="border border-slate-300 p-4">
-                          KRAFT Fortis T-24 (3600×38×24 мм)
+                          KRAFT Fortis Т-24 (3600×38×24 мм)
                         </td>
                       </tr>
 
@@ -310,7 +310,7 @@ export default function KraftMetalCeilingPanelsPage() {
 
                   <div>
                     <h3 className="mb-2 text-2xl font-semibold text-sky-800">
-                      Комерційні об'єкти
+                      Комерційні об’єкти
                     </h3>
 
                     <p className="text-lg leading-8 text-slate-700">

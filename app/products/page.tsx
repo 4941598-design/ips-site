@@ -72,17 +72,17 @@ export default function ProductsPage() {
   },
   {
     name: "KRAFT Grilyato Classic",
-    category: "Стеля Грильято",
+    category: "Стеля грильято",
     href: "/brands/kraft-products/kraft-grilyato-classic",
   },
   {
     name: "KRAFT Grilyato GLK",
-    category: "Стеля Грильято",
+    category: "Стеля грильято",
     href: "/brands/kraft-products/kraft-grilyato-glk",
   },
   {
     name: "KRAFT Grilyato Pyramid",
-    category: "Стеля Грильято",
+    category: "Стеля грильято",
     href: "/brands/kraft-products/kraft-grilyato-pyramid",
   },
   {

@@ -6,7 +6,7 @@ export default function StatsSection() {
     },
     {
       value: "500+",
-      label: "реалізованих об'єктів",
+      label: "реалізованих об’єктів",
     },
     
     {

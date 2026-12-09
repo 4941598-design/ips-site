@@ -3,10 +3,10 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title:
-    "Knauf CEILING Solutions | Каталог стельових систем AMF та Armstrong",
+    "Knauf Ceiling Solutions | Каталог стельових систем AMF та Armstrong",
 
   description:
-    "Каталог Knauf Ceiling Solutions: Armstrong Plain, Retail, Sahara Tegular, CleanSpace, Ecomin, Hygena та Thermatex. Підвісні стельові системи для комерційних і громадських об'єктів.",
+    "Каталог Knauf Ceiling Solutions: Armstrong Plain, Retail, Sahara Tegular, CleanSpace, Ecomin, Hygena та Thermatex. Підвісні стельові системи для комерційних і громадських об’єктів.",
 
   keywords: [
     "Knauf Ceiling Solutions",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   ],
 
   openGraph: {
-    title: "Knauf CEILING Solutions",
+    title: "Knauf Ceiling Solutions",
     description:
       "Каталог стельових систем AMF та Armstrong для офісів, лікарень, освітніх і громадських просторів.",
     type: "website",
@@ -82,7 +82,7 @@ export default function KnaufProductsPage() {
   image:
     "/images/products/knauf/Armstrong-Plain-Tegulars/Armstrong-Plain-Tegulars.jpg",
   description:
-    "Мінераловолокниста стельова плита з кромкою Tegular та тонкою текстурованою поверхнею для офісних і громадських інтер'єрів.",
+    "Мінераловолокниста стельова плита з кромкою Tegular та тонкою текстурованою поверхнею для офісних і громадських інтер’єрів.",
 },
 ];
 
@@ -95,7 +95,7 @@ export default function KnaufProductsPage() {
           </p>
 
           <h1 className="mt-3 text-5xl font-bold text-sky-900">
-            Knauf CEILING Solutions
+            Knauf Ceiling Solutions
           </h1>
 
           <p className="mt-4 max-w-2xl text-lg text-slate-600">

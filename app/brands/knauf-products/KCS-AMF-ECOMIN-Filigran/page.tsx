@@ -93,7 +93,7 @@ export default function KcsAmfEcominFiligranPage() {
                   Плита поєднує хороші акустичні характеристики, високе
                   світловідбиття та класичний зовнішній вигляд, що робить
                   її популярним рішенням для офісних, адміністративних,
-                  освітніх і торговельних об'єктів.
+                  освітніх і торговельних об’єктів.
                 </p>
 
                 <p className="mb-4 text-lg leading-8 text-slate-700">
@@ -219,7 +219,7 @@ export default function KcsAmfEcominFiligranPage() {
                     </h3>
 
                     <p className="text-lg leading-8 text-slate-700">
-                      Магазини, супермаркети, торгові галереї та
+                      Магазини, супермаркети, торговельні галереї та
                       бутики.
                     </p>
                   </div>
