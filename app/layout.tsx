@@ -26,6 +26,11 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
+  metadataBase: new URL("https://buddecor.com.ua"),
+
+alternates: {
+  canonical: "/",
+},
 
   openGraph: {
   title: "IPS | Стелі, акустика та освітлення",
