@@ -1,3 +1,24 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "KRAFT Metal Ceiling Panels – металеві стельові плити | IPS",
+
+  description:
+    "Металеві стельові плити KRAFT 600×600 мм для підвісних стель типу Armstrong. Вологостійкі та довговічні касети для медичних закладів, офісів і комерційних приміщень.",
+
+  keywords: [
+    "KRAFT Metal Ceiling Panels",
+    "металеві стельові плити",
+    "металеві касети 600×600",
+    "стельові плити Armstrong",
+    "металеві підвісні стелі",
+    "KRAFT Україна",
+  ],
+
+  alternates: {
+    canonical: "/brands/kraft-products/kraft-metal-ceiling-panels",
+  },
+};
 export default function KraftMetalCeilingPanelsPage() {
   return (
     <main className="bg-white">

@@ -1,3 +1,24 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "KRAFT Grilyato GLK – касетні стелі грильято | IPS",
+
+  description:
+    "KRAFT Grilyato GLK — касетна решітчаста стеля на Т-профілі для офісів, торговельних центрів і громадських просторів. Швидкий монтаж, доступ до комунікацій та сучасний дизайн.",
+
+  keywords: [
+    "KRAFT Grilyato GLK",
+    "грильято GLK",
+    "касетне грильято",
+    "решітчасті стелі",
+    "стеля на Т-профілі",
+    "KRAFT Україна",
+  ],
+
+  alternates: {
+    canonical: "/brands/kraft-products/kraft-grilyato-glk",
+  },
+};
 export default function KraftGrilyatoGlkPage() {
   return (
     <main className="bg-white">

@@ -1,3 +1,24 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "KRAFT Grilyato Pyramid – пірамідальні стелі грильято | IPS",
+
+  description:
+    "KRAFT Grilyato Pyramid — дизайнерська решітчаста підвісна стеля з пірамідальними комірками та 3D-ефектом. Рішення для офісів, торговельних центрів і громадських просторів.",
+
+  keywords: [
+    "KRAFT Grilyato Pyramid",
+    "пірамідальне грильято",
+    "стеля грильято піраміда",
+    "решітчасті підвісні стелі",
+    "дизайнерські металеві стелі",
+    "KRAFT Україна",
+  ],
+
+  alternates: {
+    canonical: "/brands/kraft-products/kraft-grilyato-pyramid",
+  },
+};
 export default function KraftGrilyatoPyramidPage() {
   return (
     <main className="bg-white">

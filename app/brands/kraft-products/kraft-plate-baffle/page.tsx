@@ -1,3 +1,24 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "KRAFT Plate Baffle – пластинчасті рейкові стелі | IPS",
+
+  description:
+    "KRAFT Plate Baffle — металеві пластинчасті рейкові стелі з вертикальними ламелями для офісів, торговельних центрів і громадських просторів. Сучасний дизайн та прихований монтаж.",
+
+  keywords: [
+    "KRAFT Plate Baffle",
+    "пластинчаста рейка",
+    "пластинчасті стелі",
+    "екранні рейкові стелі",
+    "металеві рейкові стелі",
+    "KRAFT Україна",
+  ],
+
+  alternates: {
+    canonical: "/brands/kraft-products/kraft-plate-baffle",
+  },
+};
 export default function KraftPlateBafflePage() {
   return (
     <main className="bg-white">

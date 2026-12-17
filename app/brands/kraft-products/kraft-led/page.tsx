@@ -1,3 +1,25 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "KRAFT LED – лінійні світлодіодні світильники | IPS",
+
+  description:
+    "KRAFT LED — система лінійних світлодіодних світильників для інтеграції в підвісні стелі, грильято та рейкові системи. Рішення T-Led, G-Led і K-Led для офісів та комерційних просторів.",
+
+  keywords: [
+    "KRAFT LED",
+    "лінійні LED світильники",
+    "світлодіодне освітлення",
+    "світильники для підвісних стель",
+    "KRAFT T-Led",
+    "KRAFT G-Led",
+    "KRAFT Україна",
+  ],
+
+  alternates: {
+    canonical: "/brands/kraft-products/kraft-led",
+  },
+};
 export default function KraftLedPage() {
   return (
     <main className="bg-white">

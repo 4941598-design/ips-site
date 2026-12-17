@@ -1,3 +1,24 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "KRAFT Mesh – металеві сітчасті підвісні стелі | IPS",
+
+  description:
+    "KRAFT Mesh — металеві сітчасті підвісні стелі з просічно-витяжної сітки для офісів, торговельних центрів і громадських просторів. Сучасний дизайн, міцність та акустичні рішення.",
+
+  keywords: [
+    "KRAFT Mesh",
+    "сітчасті підвісні стелі",
+    "просічно-витяжна сітка",
+    "металеві сітчасті стелі",
+    "акустичні стелі",
+    "KRAFT Україна",
+  ],
+
+  alternates: {
+    canonical: "/brands/kraft-products/kraft-mesh",
+  },
+};
 export default function KraftMeshPage() {
   return (
     <main className="bg-white">

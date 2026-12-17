@@ -1,3 +1,24 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "KRAFT Cube Rail – кубоподібна рейкова стеля | IPS",
+
+  description:
+    "KRAFT Cube Rail — дизайнерська металева стеля з кубоподібних рейок для офісів, ресторанів, торговельних центрів і громадських просторів. Різні розміри, кольори RAL та декори дерева.",
+
+  keywords: [
+    "KRAFT Cube Rail",
+    "кубоподібна рейка",
+    "кубоподібна стеля",
+    "металева рейкова стеля",
+    "дизайнерські підвісні стелі",
+    "KRAFT Україна",
+  ],
+
+  alternates: {
+    canonical: "/brands/kraft-products/kraft-cube-rail",
+  },
+};
 export default function KraftCubeRailPage() {
   return (
     <main className="bg-white">

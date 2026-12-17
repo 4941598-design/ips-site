@@ -14,6 +14,10 @@ export const metadata: Metadata = {
     "підвісні стелі",
     "металеві стелі",
   ],
+
+  alternates: {
+    canonical: "/brands/kraft-products/kraft-fortis",
+  },
 };
 export default function KraftFortisPage() {
   return (
