@@ -1,3 +1,24 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Rockfon Eclipse Colour – кольорові акустичні острови | IPS",
+
+  description:
+    "Rockfon Eclipse Colour — кольорові акустичні острови з кам’яної вати для сучасних офісів і громадських просторів. Ефективне звукопоглинання та дизайнерські можливості.",
+
+  keywords: [
+    "Rockfon Eclipse Colour",
+    "кольорові акустичні острови",
+    "акустичні панелі",
+    "дизайнерські стелі",
+    "Rockfon Україна",
+    "підвісні акустичні острови",
+  ],
+
+  alternates: {
+    canonical: "/brands/rockfon-products/rockfon-eclipse-colour",
+  },
+};
 export default function RockfonEclipseColourPage() {
   return (
     <main className="bg-white">

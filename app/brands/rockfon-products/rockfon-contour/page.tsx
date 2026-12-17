@@ -1,3 +1,24 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Rockfon Contour – підвісні акустичні екрани | IPS",
+
+  description:
+    "Rockfon Contour — безкаркасні підвісні акустичні екрани з кам’яної вати для офісів і відкритих просторів. Ефективне звукопоглинання, сучасний дизайн та вертикальний монтаж.",
+
+  keywords: [
+    "Rockfon Contour",
+    "акустичні екрани",
+    "підвісні акустичні панелі",
+    "вертикальні акустичні екрани",
+    "Rockfon Україна",
+    "акустика для офісу",
+  ],
+
+  alternates: {
+    canonical: "/brands/rockfon-products/rockfon-contour",
+  },
+};
 export default function RockfonContourPage() {
   return (
     <main className="bg-white">

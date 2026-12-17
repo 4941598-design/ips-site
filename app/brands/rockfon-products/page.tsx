@@ -22,6 +22,10 @@ export const metadata: Metadata = {
     "Rockfon Україна",
   ],
 
+  alternates: {
+    canonical: "/brands/rockfon-products",
+  },
+
   openGraph: {
     title: "Каталог Rockfon",
     description:

@@ -1,3 +1,24 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Rockfon Industrial Black – чорні акустичні стелі | IPS",
+
+  description:
+    "Rockfon Industrial Black — чорні акустичні стельові плити з кам’яної вати для офісів, комерційних і громадських просторів. Високе звукопоглинання та сучасний індустріальний дизайн.",
+
+  keywords: [
+    "Rockfon Industrial Black",
+    "Rockfon Industrial",
+    "чорні акустичні стелі",
+    "акустичні стельові плити",
+    "індустріальні стелі",
+    "Rockfon Україна",
+  ],
+
+  alternates: {
+    canonical: "/brands/rockfon-products/rockfon-industrial",
+  },
+};
 export default function RockfonIndustrialBlackPage() {
   return (
     <main className="bg-white">

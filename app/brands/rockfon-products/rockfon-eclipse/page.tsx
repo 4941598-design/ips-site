@@ -14,6 +14,10 @@ export const metadata: Metadata = {
     "акустика для офісу",
     "стельові острови",
   ],
+
+  alternates: {
+    canonical: "/brands/rockfon-products/rockfon-eclipse",
+  },
 };
 export default function RockfonEclipsePage() {
   return (

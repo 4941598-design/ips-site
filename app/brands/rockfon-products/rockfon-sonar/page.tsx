@@ -14,6 +14,10 @@ export const metadata: Metadata = {
     "стеля для офісу",
     "акустичні рішення",
   ],
+
+  alternates: {
+    canonical: "/brands/rockfon-products/rockfon-sonar",
+  },
 };
 export default function RockfonSonarPage() {
   return (

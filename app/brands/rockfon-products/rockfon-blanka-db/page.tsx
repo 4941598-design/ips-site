@@ -1,3 +1,24 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Rockfon Blanka dB – акустичні стелі зі звукоізоляцією | IPS",
+
+  description:
+    "Rockfon Blanka dB — акустичні стельові плити з кам’яної вати з високими показниками звукопоглинання та звукоізоляції між приміщеннями. Рішення для офісів і громадських просторів.",
+
+  keywords: [
+    "Rockfon Blanka dB",
+    "акустичні стелі",
+    "звукоізоляційні стелі",
+    "Rockfon Україна",
+    "стельові плити",
+    "звукоізоляція офісу",
+  ],
+
+  alternates: {
+    canonical: "/brands/rockfon-products/rockfon-blanka-db",
+  },
+};
 export default function RockfonBlankaDbPage() {
   return (
     <main className="bg-white">

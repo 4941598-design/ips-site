@@ -1,3 +1,24 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Rockfon CleanSpace Essential – гігієнічні акустичні стелі | IPS",
+
+  description:
+    "Rockfon CleanSpace Essential — акустичні стельові плити з кам’яної вати для приміщень із підвищеними вимогами до гігієни. Рішення для медичних, освітніх і комерційних об’єктів.",
+
+  keywords: [
+    "Rockfon CleanSpace Essential",
+    "гігієнічні стелі",
+    "акустичні стелі",
+    "стелі для медичних закладів",
+    "Rockfon Україна",
+    "стелі з кам’яної вати",
+  ],
+
+  alternates: {
+    canonical: "/brands/rockfon-products/cleanspace-essential",
+  },
+};
 export default function RockfonCleanSpaceEssentialPage() {
   return (
     <main className="bg-white">

@@ -21,6 +21,10 @@ export const metadata: Metadata = {
     "CleanSpace",
   ],
 
+  alternates: {
+    canonical: "/brands/knauf-products",
+  },
+
   openGraph: {
     title: "Knauf Ceiling Solutions",
     description:

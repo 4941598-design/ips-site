@@ -25,6 +25,10 @@ export const metadata: Metadata = {
     "стельові системи",
   ],
 
+  alternates: {
+    canonical: "/brands/kraft-products",
+  },
+
   openGraph: {
     title: "Каталог KRAFT",
     description:

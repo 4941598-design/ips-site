@@ -1,3 +1,23 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Rockfon Color-all – кольорові акустичні стелі | IPS",
+
+  description:
+    "Rockfon Color-all — кольорові акустичні стельові плити з кам’яної вати для сучасних інтер’єрів. Широкі дизайнерські можливості та ефективне звукопоглинання.",
+
+  keywords: [
+    "Rockfon Color-all",
+    "кольорові акустичні стелі",
+    "дизайнерські стелі",
+    "акустичні панелі",
+    "Rockfon Україна",
+  ],
+
+  alternates: {
+    canonical: "/brands/rockfon-products/rockfon-color-all",
+  },
+};
 export default function RockfonColorAllPage() {
   return (
     <main className="bg-white">
