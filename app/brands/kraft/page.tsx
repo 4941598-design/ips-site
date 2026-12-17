@@ -17,6 +17,10 @@ export const metadata: Metadata = {
     "металеві стельові системи",
     "KRAFT Україна",
   ],
+
+  alternates: {
+    canonical: "/brands/kraft",
+  },
 };
 export default function KraftPage() {
   return (

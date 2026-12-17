@@ -1,10 +1,15 @@
+import type { Metadata } from "next";
 import SolutionsSection from "./components/SolutionsSection";
 import ProductsSection from "./components/ProductsSection";
 import StatsSection from "./components/StatsSection";
 import ProjectsGallery from "./components/ProjectsGallery";
 import LeadForm from "./components/LeadForm";
 import { CONTACTS } from "./lib/contacts";
-
+export const metadata: Metadata = {
+  alternates: {
+    canonical: "/",
+  },
+};
 export default function HomePage() {
   return (
     <main>

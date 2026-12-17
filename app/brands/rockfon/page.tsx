@@ -15,6 +15,10 @@ export const metadata: Metadata = {
     "акустичні рішення",
     "підвісні стелі Rockfon",
   ],
+
+  alternates: {
+    canonical: "/brands/rockfon",
+  },
 };
 export default function RockfonPage() {
   return (

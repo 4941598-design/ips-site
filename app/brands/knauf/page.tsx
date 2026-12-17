@@ -15,6 +15,10 @@ export const metadata: Metadata = {
     "Knauf Україна",
     "стельові системи",
   ],
+
+  alternates: {
+    canonical: "/brands/knauf",
+  },
 };
 export default function KnaufPage() {
   return (

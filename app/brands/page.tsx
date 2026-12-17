@@ -16,6 +16,10 @@ export const metadata: Metadata = {
     "стельові системи",
     "бренди IPS",
   ],
+
+  alternates: {
+    canonical: "/brands",
+  },
 };
 export default function BrandsPage() {
   const brands = [

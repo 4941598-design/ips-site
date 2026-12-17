@@ -15,6 +15,10 @@ export const metadata: Metadata = {
     "Heradesign Україна",
     "акустика для офісів",
   ],
+
+  alternates: {
+    canonical: "/brands/heradesign",
+  },
 };
 export default function HeradesignPage() {
   return (

@@ -1,3 +1,13 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Про компанію IPS | Стельові системи та акустичні рішення",
+  description:
+    "IPS — постачання стельових систем, акустичних рішень та освітлення. Досвід роботи з 1997 року, технічна підтримка та супровід проєктів по Україні.",
+  alternates: {
+    canonical: "/about",
+  },
+};
 export default function AboutPage() {
   return (
     <main className="bg-white">

@@ -19,6 +19,10 @@ export const metadata: Metadata = {
     "архітектурна акустика",
     "HERADESIGN Україна",
   ],
+
+  alternates: {
+    canonical: "/brands/heradesign-products",
+  },
 };
 
 const specifications = [
