@@ -18,6 +18,32 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/brands/kraft-products/kraft-grilyato-glk",
   },
+
+  openGraph: {
+    title: "KRAFT Grilyato GLK – касетні стелі грильято | IPS",
+    description:
+      "KRAFT Grilyato GLK — касетна решітчаста стеля на Т-профілі для офісів, торговельних центрів і громадських просторів. Швидкий монтаж, доступ до комунікацій та сучасний дизайн.",
+    url: "/brands/kraft-products/kraft-grilyato-glk",
+    siteName: "IPS",
+    locale: "uk_UA",
+    type: "website",
+    images: [
+      {
+        url: "/images/products/kraft/grilyato-glk/grilyato-glk.png",
+        alt: "KRAFT Grilyato GLK – касетна решітчаста стеля",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "KRAFT Grilyato GLK – касетні стелі грильято | IPS",
+    description:
+      "Касетні решітчасті стелі KRAFT Grilyato GLK на Т-профілі для офісів, торговельних центрів і громадських просторів.",
+    images: [
+      "/images/products/kraft/grilyato-glk/grilyato-glk.png",
+    ],
+  },
 };
 export default function KraftGrilyatoGlkPage() {
   return (

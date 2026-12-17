@@ -18,6 +18,32 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/brands/kraft-products/kraft-nova",
   },
+
+  openGraph: {
+    title: "KRAFT Nova – підвісна система Т-профілів Т-24 | IPS",
+    description:
+      "KRAFT Nova — економічна підвісна система Т-профілів Т-24 для модульних стель. Надійний каркас для офісів, магазинів, навчальних і комерційних приміщень.",
+    url: "/brands/kraft-products/kraft-nova",
+    siteName: "IPS",
+    locale: "uk_UA",
+    type: "website",
+    images: [
+      {
+        url: "/images/products/kraft/nova/nova.jpg",
+        alt: "KRAFT Nova – підвісна система Т-профілів Т-24",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "KRAFT Nova – підвісна система Т-профілів Т-24 | IPS",
+    description:
+      "Економічна підвісна система KRAFT Nova Т-24 для модульних стель та комерційних приміщень.",
+    images: [
+      "/images/products/kraft/nova/nova.jpg",
+    ],
+  },
 };
 export default function KraftNovaPage() {
   return (

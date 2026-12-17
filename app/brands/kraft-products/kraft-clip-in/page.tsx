@@ -18,6 +18,32 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/brands/kraft-products/kraft-clip-in",
   },
+
+  openGraph: {
+    title: "KRAFT Clip-In – металеві касетні стелі | IPS",
+    description:
+      "KRAFT Clip-In — металеві касетні стелі з прихованою підвісною системою для медичних закладів, лабораторій, офісів і комерційних приміщень. Надійна конструкція та сучасний дизайн.",
+    url: "/brands/kraft-products/kraft-clip-in",
+    siteName: "IPS",
+    locale: "uk_UA",
+    type: "website",
+    images: [
+      {
+        url: "/images/products/kraft/clip-in/KRAFT-Clip-In-1.jpg",
+        alt: "KRAFT Clip-In – металеві касетні стелі з прихованою системою",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "KRAFT Clip-In – металеві касетні стелі | IPS",
+    description:
+      "Металеві касетні стелі KRAFT Clip-In з прихованим каркасом для медичних, офісних і комерційних приміщень.",
+    images: [
+      "/images/products/kraft/clip-in/KRAFT-Clip-In-1.jpg",
+    ],
+  },
 };
 export default function KraftClipInPage() {
   return (

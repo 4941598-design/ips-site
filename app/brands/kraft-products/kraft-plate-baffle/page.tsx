@@ -18,6 +18,32 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/brands/kraft-products/kraft-plate-baffle",
   },
+
+  openGraph: {
+    title: "KRAFT Plate Baffle – пластинчасті рейкові стелі | IPS",
+    description:
+      "KRAFT Plate Baffle — металеві пластинчасті рейкові стелі з вертикальними ламелями для офісів, торговельних центрів і громадських просторів.",
+    url: "/brands/kraft-products/kraft-plate-baffle",
+    siteName: "IPS",
+    locale: "uk_UA",
+    type: "website",
+    images: [
+      {
+        url: "/images/products/kraft/plate-baffle/plate-baffle.jpg",
+        alt: "KRAFT Plate Baffle – пластинчаста рейкова стеля",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "KRAFT Plate Baffle – пластинчасті рейкові стелі | IPS",
+    description:
+      "Пластинчасті металеві рейкові стелі KRAFT для сучасних комерційних просторів.",
+    images: [
+      "/images/products/kraft/plate-baffle/plate-baffle.jpg",
+    ],
+  },
 };
 export default function KraftPlateBafflePage() {
   return (

@@ -18,6 +18,32 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/brands/kraft-products/kraft-mesh",
   },
+
+  openGraph: {
+    title: "KRAFT Mesh – металеві сітчасті підвісні стелі | IPS",
+    description:
+      "KRAFT Mesh — металеві сітчасті підвісні стелі з просічно-витяжної сітки для офісів, торговельних центрів і громадських просторів. Сучасний дизайн, міцність та акустичні рішення.",
+    url: "/brands/kraft-products/kraft-mesh",
+    siteName: "IPS",
+    locale: "uk_UA",
+    type: "website",
+    images: [
+      {
+        url: "/images/products/kraft/mesh/mesh.jpg",
+        alt: "KRAFT Mesh – металеві сітчасті підвісні стелі",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "KRAFT Mesh – металеві сітчасті підвісні стелі | IPS",
+    description:
+      "Металеві сітчасті стелі KRAFT Mesh із просічно-витяжної сітки для сучасних комерційних просторів.",
+    images: [
+      "/images/products/kraft/mesh/mesh.jpg",
+    ],
+  },
 };
 export default function KraftMeshPage() {
   return (

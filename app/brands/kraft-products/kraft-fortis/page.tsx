@@ -18,6 +18,32 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/brands/kraft-products/kraft-fortis",
   },
+
+  openGraph: {
+    title: "KRAFT Fortis – підвісна система Т-профілів | IPS",
+    description:
+      "KRAFT Fortis — посилена підвісна система Т-профілів для модульних стель. Підвищена несуча здатність, надійність та професійні рішення для комерційних об’єктів.",
+    url: "/brands/kraft-products/kraft-fortis",
+    siteName: "IPS",
+    locale: "uk_UA",
+    type: "website",
+    images: [
+      {
+        url: "/images/products/kraft/fortis/fortis.jpg",
+        alt: "KRAFT Fortis – посилена підвісна система Т-профілів",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "KRAFT Fortis – підвісна система Т-профілів | IPS",
+    description:
+      "Посилена підвісна система KRAFT Fortis для модульних стель із підвищеною несучою здатністю.",
+    images: [
+      "/images/products/kraft/fortis/fortis.jpg",
+    ],
+  },
 };
 export default function KraftFortisPage() {
   return (

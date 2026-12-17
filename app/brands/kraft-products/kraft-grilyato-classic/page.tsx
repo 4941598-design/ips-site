@@ -18,6 +18,32 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/brands/kraft-products/kraft-grilyato-classic",
   },
+
+  openGraph: {
+    title: "KRAFT Grilyato Classic – класичні стелі грильято | IPS",
+    description:
+      "KRAFT Grilyato Classic — металеві решітчасті підвісні стелі для торговельних центрів, офісів і громадських просторів. Різні розміри комірок, кольори RAL і сучасний дизайн.",
+    url: "/brands/kraft-products/kraft-grilyato-classic",
+    siteName: "IPS",
+    locale: "uk_UA",
+    type: "website",
+    images: [
+      {
+        url: "/images/products/kraft/grilyato-classic/grilyato-classic.jpg",
+        alt: "KRAFT Grilyato Classic – класична решітчаста стеля грильято",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "KRAFT Grilyato Classic – класичні стелі грильято | IPS",
+    description:
+      "Класичні металеві стелі грильято KRAFT Grilyato Classic для торговельних центрів, офісів і громадських просторів.",
+    images: [
+      "/images/products/kraft/grilyato-classic/grilyato-classic.jpg",
+    ],
+  },
 };
 export default function KraftGrilyatoClassicPage() {
   return (
