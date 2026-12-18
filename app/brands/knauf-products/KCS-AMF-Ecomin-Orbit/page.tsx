@@ -18,6 +18,44 @@ export const metadata: Metadata = {
     "підвісна стеля AMF",
     "Orbit Board",
   ],
+  alternates: {
+    canonical:
+      "https://buddecor.com.ua/brands/knauf-products/KCS-AMF-Ecomin-Orbit",
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+  },
+
+  openGraph: {
+    title:
+      "KCS AMF ECOMIN Orbit Board | Knauf Ceiling Solutions",
+    description:
+      "Стельова плита KCS AMF ECOMIN Orbit Board 600×600×13 мм. Дрібнозерниста біла поверхня, світловідбиття до 85%.",
+    url:
+      "https://buddecor.com.ua/brands/knauf-products/KCS-AMF-Ecomin-Orbit",
+    siteName: "IPS",
+    locale: "uk_UA",
+    type: "website",
+    images: [
+      {
+        url: "https://buddecor.com.ua/images/products/knauf/KCS-AMF-Ecomin-Orbit/KCS-AMF-Ecomin-Orbit.jpg",
+        alt: "KCS AMF ECOMIN Orbit Board",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title:
+      "KCS AMF ECOMIN Orbit Board | Knauf Ceiling Solutions",
+    description:
+      "Стельова плита ECOMIN Orbit Board 600×600×13 мм.",
+    images: [
+      "https://buddecor.com.ua/images/products/knauf/KCS-AMF-Ecomin-Orbit/KCS-AMF-Ecomin-Orbit.jpg",
+    ],
+  },
 };
 
 const specifications = [
