@@ -13,6 +13,11 @@ const nextConfig: NextConfig = {
         destination: "/projects",
         permanent: true,
       },
+      {
+        source: "/projects/malls",
+        destination: "/projects/retail",
+        permanent: true,
+      },
 
       // KRAFT
       {
