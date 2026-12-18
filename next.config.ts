@@ -4,15 +4,46 @@ const nextConfig: NextConfig = {
   /* config options here */
   cacheComponents: true,
   partialPrefetching: true,
-  // Товари переїхали з /products/<slug> у /brands/<бренд>-products/<slug>
+
+  // Перенаправлення старих URL на актуальні адреси
   async redirects() {
     return [
-      { source: "/products/:slug(kraft-.*)", destination: "/brands/kraft-products/:slug", permanent: true },
-      { source: "/products/:slug(rockfon-.*|cleanspace-essential)", destination: "/brands/rockfon-products/:slug", permanent: true },
-      { source: "/products/:slug(Armstrong-.*|KCS-AMF-.*|Thermatex-.*)", destination: "/brands/knauf-products/:slug", permanent: true },
-      { source: "/brands/KCS-Heradesign-produkts", destination: "/brands/heradesign-products", permanent: true },
+      {
+        source: "/gallery",
+        destination: "/projects",
+        permanent: true,
+      },
+
+      // KRAFT
+      {
+        source: "/products/:slug(kraft-.*)",
+        destination: "/brands/kraft-products/:slug",
+        permanent: true,
+      },
+
+      // Rockfon
+      {
+        source: "/products/:slug(rockfon-.*|cleanspace-essential)",
+        destination: "/brands/rockfon-products/:slug",
+        permanent: true,
+      },
+
+      // Knauf
+      {
+        source: "/products/:slug(Armstrong-.*|KCS-AMF-.*|Thermatex-.*)",
+        destination: "/brands/knauf-products/:slug",
+        permanent: true,
+      },
+
+      // HERADESIGN
+      {
+        source: "/brands/KCS-Heradesign-produkts",
+        destination: "/brands/heradesign-products",
+        permanent: true,
+      },
     ];
   },
+
   turbopack: {
     rules: {
       "*.css": {

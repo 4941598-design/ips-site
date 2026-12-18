@@ -87,7 +87,7 @@ export default function ProjectsPage() {
               className="group relative overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-md transition-all duration-300 hover:-translate-y-2 hover:shadow-xl"
             >
               <img
-                src="/images/solutions/restaurant.jpg"
+                src="/images/solutions/restaurant.JPG"
                 alt="Ресторанний бізнес"
                 className="h-56 w-full object-cover transition-transform duration-500 group-hover:scale-105"
               />
