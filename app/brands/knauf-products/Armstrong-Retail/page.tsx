@@ -18,6 +18,44 @@ export const metadata: Metadata = {
     "Armstrong Retail",
     "акустичні стелі",
   ],
+  alternates: {
+    canonical:
+      "https://buddecor.com.ua/brands/knauf-products/Armstrong-Retail",
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+  },
+
+  openGraph: {
+    title:
+      "ARMSTRONG Retail Board | Knauf Ceiling Solutions",
+    description:
+      "Стельова плита ARMSTRONG Retail Board 600×1200×12 мм. Вологостійкість до 90%, світловідбиття до 87%.",
+    url:
+      "https://buddecor.com.ua/brands/knauf-products/Armstrong-Retail",
+    siteName: "IPS",
+    locale: "uk_UA",
+    type: "website",
+    images: [
+      {
+        url: "https://buddecor.com.ua/images/products/knauf/Armstrong-Retail/Armstrong-Retail.jpg",
+        alt: "ARMSTRONG Retail Board",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title:
+      "ARMSTRONG Retail Board | Knauf Ceiling Solutions",
+    description:
+      "Стельова плита ARMSTRONG Retail Board 600×1200×12 мм.",
+    images: [
+      "https://buddecor.com.ua/images/products/knauf/Armstrong-Retail/Armstrong-Retail.jpg",
+    ],
+  },
 };
 
 const specifications = [
