@@ -18,6 +18,44 @@ export const metadata: Metadata = {
     "Thermatex Feinstratos",
     "підвісна стеля Т15",
   ],
+  alternates: {
+    canonical:
+      "https://buddecor.com.ua/brands/knauf-products/Thermatex-Feinstratos-Tegular",
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+  },
+
+  openGraph: {
+    title:
+      "THERMATEX Feinstratos Tegular 15 | Knauf Ceiling Solutions",
+    description:
+      "Мінеральна стельова плита THERMATEX Feinstratos Tegular 15 600×600×15 мм. Дрібнозерниста поверхня, вологостійкість до 95%, звукоізоляція 34 дБ.",
+    url:
+      "https://buddecor.com.ua/brands/knauf-products/Thermatex-Feinstratos-Tegular",
+    siteName: "IPS",
+    locale: "uk_UA",
+    type: "website",
+    images: [
+      {
+        url: "https://buddecor.com.ua/images/products/knauf/Thermatex-Feinstratos-Tegular/Thermatex-Feinstratos-Tegular.jpg",
+        alt: "THERMATEX Feinstratos Tegular 15",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title:
+      "THERMATEX Feinstratos Tegular 15 | Knauf Ceiling Solutions",
+    description:
+      "Стельова плита Feinstratos Tegular 15 600×600×15 мм.",
+    images: [
+      "https://buddecor.com.ua/images/products/knauf/Thermatex-Feinstratos-Tegular/Thermatex-Feinstratos-Tegular.jpg",
+    ],
+  },
 };
 
 const specifications = [
