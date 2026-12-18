@@ -18,6 +18,44 @@ export const metadata: Metadata = {
     "акустична стеля",
     "підвісна стеля AMF",
   ],
+  alternates: {
+    canonical:
+      "https://buddecor.com.ua/brands/knauf-products/KCS-AMF-ECOMIN-Filigran",
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+  },
+
+  openGraph: {
+    title:
+      "KCS AMF ECOMIN Filigran Board | Knauf Ceiling Solutions",
+    description:
+      "Стельова плита KCS AMF ECOMIN Filigran Board 600×600×13 мм. Мікроперфорація, звукопоглинання αw 0,55.",
+    url:
+      "https://buddecor.com.ua/brands/knauf-products/KCS-AMF-ECOMIN-Filigran",
+    siteName: "IPS",
+    locale: "uk_UA",
+    type: "website",
+    images: [
+      {
+        url: "https://buddecor.com.ua/images/products/knauf/KCS-AMF-ECOMIN-Filigran/KCS-AMF-ECOMIN-Filigran.jpg",
+        alt: "KCS AMF ECOMIN Filigran Board",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title:
+      "KCS AMF ECOMIN Filigran Board | Knauf Ceiling Solutions",
+    description:
+      "Акустична стельова плита ECOMIN Filigran Board 600×600×13 мм.",
+    images: [
+      "https://buddecor.com.ua/images/products/knauf/KCS-AMF-ECOMIN-Filigran/KCS-AMF-ECOMIN-Filigran.jpg",
+    ],
+  },
 };
 
 const specifications = [
