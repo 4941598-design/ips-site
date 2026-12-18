@@ -1,6 +1,5 @@
 import Image from "next/image";
 import type { Metadata } from "next";
-
 export const metadata: Metadata = {
   title:
     "Стельова плита ARMSTRONG Plain Board 600×600×15 мм | Knauf Ceiling Solutions",
@@ -18,6 +17,45 @@ export const metadata: Metadata = {
     "стельові плити",
     "акустичні стелі",
   ],
+
+  alternates: {
+    canonical:
+      "https://buddecor.com.ua/brands/knauf-products/Armstrong-Plain",
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+  },
+
+  openGraph: {
+    title:
+      "ARMSTRONG Plain Board | Knauf Ceiling Solutions",
+    description:
+      "Стельова плита ARMSTRONG Plain Board 600×600×15 мм. Гладка біла поверхня, вологостійкість до 95%, світловідбиття до 88%.",
+    url:
+      "https://buddecor.com.ua/brands/knauf-products/Armstrong-Plain",
+    siteName: "IPS",
+    locale: "uk_UA",
+    type: "website",
+    images: [
+      {
+        url: "https://buddecor.com.ua/images/products/knauf/Armstrong-Plain/Armstrong-Plain.jpg",
+        alt: "ARMSTRONG Plain Board",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title:
+      "ARMSTRONG Plain Board | Knauf Ceiling Solutions",
+    description:
+      "Стельова плита ARMSTRONG Plain Board 600×600×15 мм.",
+    images: [
+      "https://buddecor.com.ua/images/products/knauf/Armstrong-Plain/Armstrong-Plain.jpg",
+    ],
+  },
 };
 
 const specifications = [
