@@ -18,6 +18,44 @@ export const metadata: Metadata = {
     "акустична стеля",
     "Planet Board",
   ],
+  alternates: {
+    canonical:
+      "https://buddecor.com.ua/brands/knauf-products/KCS-AMF-Ecomin-Planet",
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+  },
+
+  openGraph: {
+    title:
+      "KCS AMF ECOMIN Planet Board | Knauf Ceiling Solutions",
+    description:
+      "Стельова плита KCS AMF ECOMIN Planet Board 600×600×13 мм. Фактурна поверхня, звукопоглинання αw 0,55.",
+    url:
+      "https://buddecor.com.ua/brands/knauf-products/KCS-AMF-Ecomin-Planet",
+    siteName: "IPS",
+    locale: "uk_UA",
+    type: "website",
+    images: [
+      {
+        url: "https://buddecor.com.ua/images/products/knauf/KCS-AMF-Ecomin-Planet/KCS-AMF-Ecomin-Planet.jpg",
+        alt: "KCS AMF ECOMIN Planet Board",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title:
+      "KCS AMF ECOMIN Planet Board | Knauf Ceiling Solutions",
+    description:
+      "Акустична стельова плита ECOMIN Planet Board 600×600×13 мм.",
+    images: [
+      "https://buddecor.com.ua/images/products/knauf/KCS-AMF-Ecomin-Planet/KCS-AMF-Ecomin-Planet.jpg",
+    ],
+  },
 };
 
 const specifications = [
