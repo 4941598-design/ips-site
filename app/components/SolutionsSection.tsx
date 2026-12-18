@@ -19,7 +19,7 @@ export default function SolutionsSection() {
     },
     {
   title: "Ресторанний бізнес",
-  image: "/images/solutions/restaurant.jpg",
+  image: "/images/solutions/restaurant.JPG",
   link: "/projects/horeca",
 },
 {
