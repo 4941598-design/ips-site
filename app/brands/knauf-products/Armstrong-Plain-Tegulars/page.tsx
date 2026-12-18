@@ -18,8 +18,46 @@ export const metadata: Metadata = {
     "підвісна стеля Armstrong",
     "акустичні стелі",
   ],
-};
 
+  alternates: {
+    canonical:
+      "https://buddecor.com.ua/brands/knauf-products/Armstrong-Plain-Tegulars",
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+  },
+
+  openGraph: {
+    title:
+      "ARMSTRONG Plain Tegular 24 | Knauf Ceiling Solutions",
+    description:
+      "Стельова плита ARMSTRONG Plain Tegular 24 600×600×15 мм зі ступінчастою кромкою. Вологостійкість до 95%, світловідбиття до 88%.",
+    url:
+      "https://buddecor.com.ua/brands/knauf-products/Armstrong-Plain-Tegulars",
+    siteName: "IPS",
+    locale: "uk_UA",
+    type: "website",
+    images: [
+      {
+        url: "https://buddecor.com.ua/images/products/knauf/Armstrong-Plain-Tegulars/Armstrong-Plain-Tegulars.jpg",
+        alt: "ARMSTRONG Plain Tegular 24",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title:
+      "ARMSTRONG Plain Tegular 24 | Knauf Ceiling Solutions",
+    description:
+      "Стельова плита ARMSTRONG Plain Tegular 24 600×600×15 мм.",
+    images: [
+      "https://buddecor.com.ua/images/products/knauf/Armstrong-Plain-Tegulars/Armstrong-Plain-Tegulars.jpg",
+    ],
+  },
+};
 const specifications = [
   ["Виробник / Бренд", "ARMSTRONG (Knauf Ceiling Solutions)"],
   ["Серія", "Plain Tegular 24"],
@@ -40,7 +78,6 @@ const specifications = [
   ["Вага плити", "≈ 3,6–4,0 кг/м²"],
   ["Кількість в упаковці", "14 або 16 плит залежно від партії"],
 ];
-
 export default function ArmstrongPlainTegularPage() {
   return (
     <main className="bg-white">
