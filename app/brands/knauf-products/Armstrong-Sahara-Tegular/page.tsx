@@ -18,6 +18,44 @@ export const metadata: Metadata = {
     "Armstrong Sahara",
     "підвісна стеля Т15",
   ],
+  alternates: {
+    canonical:
+      "https://buddecor.com.ua/brands/knauf-products/Armstrong-Sahara-Tegular",
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+  },
+
+  openGraph: {
+    title:
+      "ARMSTRONG Sahara Tegular 15 | Knauf Ceiling Solutions",
+    description:
+      "Акустична стельова плита ARMSTRONG Sahara Tegular 15 600×600×15 мм. Звукопоглинання αw 0,60, вологостійкість до 95%.",
+    url:
+      "https://buddecor.com.ua/brands/knauf-products/Armstrong-Sahara-Tegular",
+    siteName: "IPS",
+    locale: "uk_UA",
+    type: "website",
+    images: [
+      {
+        url: "https://buddecor.com.ua/images/products/knauf/Armstrong-Sahara-Tegular/Armstrong-Sahara-Tegular.jpg",
+        alt: "ARMSTRONG Sahara Tegular 15",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title:
+      "ARMSTRONG Sahara Tegular 15 | Knauf Ceiling Solutions",
+    description:
+      "Акустична стельова плита Sahara Tegular 15 600×600×15 мм.",
+    images: [
+      "https://buddecor.com.ua/images/products/knauf/Armstrong-Sahara-Tegular/Armstrong-Sahara-Tegular.jpg",
+    ],
+  },
 };
 
 const specifications = [
