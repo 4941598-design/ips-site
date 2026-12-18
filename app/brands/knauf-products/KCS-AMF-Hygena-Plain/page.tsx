@@ -18,6 +18,44 @@ export const metadata: Metadata = {
     "стельова плита 600x600",
     "чисті приміщення",
   ],
+  alternates: {
+    canonical:
+      "https://buddecor.com.ua/brands/knauf-products/KCS-AMF-Hygena-Plain",
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+  },
+
+  openGraph: {
+    title:
+      "KCS AMF THERMATEX Hygena Plain | Knauf Ceiling Solutions",
+    description:
+      "Гігієнічна стельова плита THERMATEX Hygena Plain 600×600×15 мм. Гладка поверхня, вологостійкість до 95%.",
+    url:
+      "https://buddecor.com.ua/brands/knauf-products/KCS-AMF-Hygena-Plain",
+    siteName: "IPS",
+    locale: "uk_UA",
+    type: "website",
+    images: [
+      {
+        url: "https://buddecor.com.ua/images/products/knauf/KCS-AMF-Hygena-Plain/KCS-AMF-Hygena-Plain.jpg",
+        alt: "KCS AMF THERMATEX Hygena Plain",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title:
+      "KCS AMF THERMATEX Hygena Plain | Knauf Ceiling Solutions",
+    description:
+      "Гігієнічна стельова плита Hygena Plain 600×600×15 мм.",
+    images: [
+      "https://buddecor.com.ua/images/products/knauf/KCS-AMF-Hygena-Plain/KCS-AMF-Hygena-Plain.jpg",
+    ],
+  },
 };
 
 const specifications = [
