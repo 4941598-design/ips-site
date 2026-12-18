@@ -18,6 +18,44 @@ export const metadata: Metadata = {
     "мінераловолокниста плита",
     "Antaris C",
   ],
+  alternates: {
+    canonical:
+      "https://buddecor.com.ua/brands/knauf-products/KCS-AMF-Thermatex-Antaris",
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+  },
+
+  openGraph: {
+    title:
+      "KCS AMF THERMATEX Antaris C Board | Knauf Ceiling Solutions",
+    description:
+      "Акустична стельова плита THERMATEX Antaris C Board 600×600×13 мм. Гладка флісова поверхня, звукопоглинання до αw 0,70.",
+    url:
+      "https://buddecor.com.ua/brands/knauf-products/KCS-AMF-Thermatex-Antaris",
+    siteName: "IPS",
+    locale: "uk_UA",
+    type: "website",
+    images: [
+      {
+        url: "https://buddecor.com.ua/images/products/knauf/KCS-AMF-Thermatex-Antaris/KCS-AMF-Thermatex-Antaris.jpg",
+        alt: "KCS AMF THERMATEX Antaris C Board",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title:
+      "KCS AMF THERMATEX Antaris C Board | Knauf Ceiling Solutions",
+    description:
+      "Акустична стельова плита Antaris C Board 600×600×13 мм.",
+    images: [
+      "https://buddecor.com.ua/images/products/knauf/KCS-AMF-Thermatex-Antaris/KCS-AMF-Thermatex-Antaris.jpg",
+    ],
+  },
 };
 
 const specifications = [
