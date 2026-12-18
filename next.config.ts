@@ -18,6 +18,11 @@ const nextConfig: NextConfig = {
         destination: "/projects/retail",
         permanent: true,
       },
+     {
+        source: "/projects/restaurants",
+        destination: "/projects/horeca",
+        permanent: true,
+      },
 
       // KRAFT
       {
