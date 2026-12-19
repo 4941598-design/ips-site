@@ -54,7 +54,7 @@ export default function AboutPage() {
               </p>
 
               <div className="mt-8 space-y-4 text-lg text-slate-700">
-                <div>✓ 25+ років досвіду</div>
+                <div>✓ 28+ років досвіду</div>
                 <div>✓ 700+ реалізованих проєктів</div>
                 <div>✓ Лікарні, офіси, освіта, ресторани та ТРЦ</div>
                 <div>✓ Технічна підтримка проєктів</div>
